@@ -469,14 +469,14 @@
   "buffer_x": "6b097e56062ed764a8170277",
   "x_url": "https://twitter.com/ThePakDaily/status/2126299506459197862",
   "x": {
-   "views": 334,
+   "views": 335,
    "likes": 14,
    "reposts": 0,
    "replies": 0,
    "quotes": 0,
    "score": 14
   },
-  "x_checked_h": 25.6,
+  "x_checked_h": 38.3,
   "ig": {
    "views": 249,
    "likes": 3,
@@ -500,14 +500,14 @@
   "buffer_x": "6b0996a618c8c6749bf16d7c",
   "x_url": "https://twitter.com/ThePakDaily/status/2126325628236444049",
   "x": {
-   "views": 165,
-   "likes": 11,
+   "views": 169,
+   "likes": 13,
    "reposts": 0,
    "replies": 0,
    "quotes": 0,
-   "score": 11
+   "score": 13
   },
-  "x_checked_h": 23.9,
+  "x_checked_h": 36.6,
   "ig": {
    "views": 1615,
    "likes": 37,
@@ -549,19 +549,53 @@
   "buffer_x": "6b0a48cd70e80ae8f1cafe72",
   "x_url": "https://twitter.com/ThePakDaily/status/2126516894794498369",
   "x": {
-   "views": 93,
-   "likes": 12,
+   "views": 117,
+   "likes": 13,
    "reposts": 0,
    "replies": 0,
    "quotes": 0,
-   "score": 12
+   "score": 13
   },
-  "x_checked_h": 11.2,
+  "x_checked_h": 23.9,
   "ig": {
    "views": 236,
    "likes": 2,
    "comments": 0,
    "score": 2
+  }
+ },
+ {
+  "date": "2026-11-28",
+  "run": "backfill",
+  "posted_ts": 1795846380,
+  "posted_hour_pkt": 11,
+  "format": "video",
+  "story": "CCTV shows hooded men trying to break into the home of a senior journalist in Islamabad's G-6",
+  "topic": "crime/press",
+  "hook": "CCTV shows hooded men trying to break into the home of a senior journalist",
+  "buffer_ig": "6b0a70d3cf6d917730046e7c",
+  "ig": {
+   "views": 2773,
+   "likes": 21,
+   "comments": 0,
+   "score": 21
+  }
+ },
+ {
+  "date": "2026-11-28",
+  "run": "backfill",
+  "posted_ts": 1795851720,
+  "posted_hour_pkt": 12,
+  "format": "video",
+  "story": "Police have arrested Asjad Mahmood, the son of JUI-F chief Maulana Fazlur Rehman (JUI-F claim; later denied by police)",
+  "topic": "politics/Fazl crackdown",
+  "hook": "Police have arrested Asjad Mahmood, the son of JUI-F chief Maulana Fazlur Rehman",
+  "buffer_ig": "6b0a852cfe7140cdac9c0c17",
+  "ig": {
+   "views": 3171,
+   "likes": 20,
+   "comments": 4,
+   "score": 28
   }
  },
  {
@@ -581,19 +615,36 @@
   "buffer_x": "6b0a89abd718580fbd6c119b",
   "x_url": "https://twitter.com/ThePakDaily/status/2126586547256377476",
   "x": {
-   "views": 279,
-   "likes": 10,
+   "views": 293,
+   "likes": 13,
    "reposts": 0,
    "replies": 0,
    "quotes": 0,
-   "score": 10
+   "score": 13
   },
-  "x_checked_h": 6.6,
+  "x_checked_h": 19.3,
   "ig": {
    "views": 294,
    "likes": 2,
    "comments": 0,
    "score": 2
+  }
+ },
+ {
+  "date": "2026-11-28",
+  "run": "backfill",
+  "posted_ts": 1795862580,
+  "posted_hour_pkt": 15,
+  "format": "video",
+  "story": "Field Marshal Asim Munir and the PM speak to astronaut Zeeshan Ali on Tiangong by live call",
+  "topic": "space/science",
+  "hook": "\"We are really proud of you.\" 🇵🇰🚀",
+  "buffer_ig": "6b0ab006e126bb75971ffa68",
+  "ig": {
+   "views": 3747,
+   "likes": 206,
+   "comments": 3,
+   "score": 212
   }
  },
  {
@@ -613,14 +664,14 @@
   "buffer_x": "6b0ad0460f9559e0ce12530f",
   "x_url": "https://twitter.com/ThePakDaily/status/2126662356776214608",
   "x": {
-   "views": 75,
-   "likes": 0,
+   "views": 132,
+   "likes": 4,
    "reposts": 0,
    "replies": 0,
    "quotes": 0,
-   "score": 0
+   "score": 4
   },
-  "x_checked_h": 1.6,
+  "x_checked_h": 14.3,
   "ig": {
    "views": 21,
    "likes": 0,
@@ -643,6 +694,38 @@
   "buffer_ig": "6b0ae8e8be536564e439aa23",
   "buffer_ig_story": "6b0ae8f3b793a21e71efcbf4",
   "buffer_x": "6b0ae8fbbe536564e439c439",
-  "x_url": "https://twitter.com/ThePakDaily/status/2126688909438423262"
+  "x_url": "https://twitter.com/ThePakDaily/status/2126688909438423262",
+  "x": {
+   "views": 377,
+   "likes": 10,
+   "reposts": 4,
+   "replies": 0,
+   "quotes": 0,
+   "score": 18
+  },
+  "x_checked_h": 12.5,
+  "ig": {
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "score": 0
+  }
+ },
+ {
+  "date": "2026-11-29",
+  "run": "morning-0808",
+  "posted_ts": 1795922491,
+  "posted_hour_pkt": 8,
+  "format": "carousel",
+  "story": "Hamid Mir says Indian media 'forced' him to watch Pakistani dramas; Dar-e-Nijaat finale to screen in cinemas across Pakistan; two Bengaluru fan screenings called off; Netflix's first Pakistani original due 4 Dec, AICWA asks Modi to bar it",
+  "topic": "culture/India",
+  "hook": "\"Indian media forced me to watch Pakistani TV dramas.\"",
+  "seconds": 0,
+  "source_account": "HamidMirPAK",
+  "source_heat": 136.2,
+  "buffer_ig": "6b0b9a3bc2c05b6cf4c37c2a",
+  "buffer_ig_story": "6b0b9a461a50ad40508cd9d7",
+  "buffer_x": "6b0b9a4fc2c05b6cf4c387b8",
+  "x_url": "https://twitter.com/ThePakDaily/status/2126879288897008121"
  }
 ]
