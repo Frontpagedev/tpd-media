@@ -476,7 +476,7 @@
    "quotes": 0,
    "score": 14
   },
-  "x_checked_h": 38.3,
+  "x_checked_h": 42.8,
   "ig": {
    "views": 249,
    "likes": 3,
@@ -507,7 +507,7 @@
    "quotes": 0,
    "score": 13
   },
-  "x_checked_h": 36.6,
+  "x_checked_h": 41.1,
   "ig": {
    "views": 1615,
    "likes": 37,
@@ -556,7 +556,7 @@
    "quotes": 0,
    "score": 13
   },
-  "x_checked_h": 23.9,
+  "x_checked_h": 28.4,
   "ig": {
    "views": 236,
    "likes": 2,
@@ -615,14 +615,14 @@
   "buffer_x": "6b0a89abd718580fbd6c119b",
   "x_url": "https://twitter.com/ThePakDaily/status/2126586547256377476",
   "x": {
-   "views": 293,
+   "views": 295,
    "likes": 13,
    "reposts": 0,
    "replies": 0,
    "quotes": 0,
    "score": 13
   },
-  "x_checked_h": 19.3,
+  "x_checked_h": 23.8,
   "ig": {
    "views": 294,
    "likes": 2,
@@ -664,14 +664,14 @@
   "buffer_x": "6b0ad0460f9559e0ce12530f",
   "x_url": "https://twitter.com/ThePakDaily/status/2126662356776214608",
   "x": {
-   "views": 132,
+   "views": 139,
    "likes": 4,
    "reposts": 0,
    "replies": 0,
    "quotes": 0,
    "score": 4
   },
-  "x_checked_h": 14.3,
+  "x_checked_h": 18.8,
   "ig": {
    "views": 21,
    "likes": 0,
@@ -696,14 +696,14 @@
   "buffer_x": "6b0ae8fbbe536564e439c439",
   "x_url": "https://twitter.com/ThePakDaily/status/2126688909438423262",
   "x": {
-   "views": 377,
+   "views": 408,
    "likes": 10,
    "reposts": 4,
    "replies": 0,
    "quotes": 0,
    "score": 18
   },
-  "x_checked_h": 12.5,
+  "x_checked_h": 17.0,
   "ig": {
    "views": 0,
    "likes": 0,
@@ -726,6 +726,38 @@
   "buffer_ig": "6b0b9a3bc2c05b6cf4c37c2a",
   "buffer_ig_story": "6b0b9a461a50ad40508cd9d7",
   "buffer_x": "6b0b9a4fc2c05b6cf4c387b8",
-  "x_url": "https://twitter.com/ThePakDaily/status/2126879288897008121"
+  "x_url": "https://twitter.com/ThePakDaily/status/2126879288897008121",
+  "x": {
+   "views": 116,
+   "likes": 0,
+   "reposts": 0,
+   "replies": 0,
+   "quotes": 0,
+   "score": 0
+  },
+  "x_checked_h": 4.4,
+  "ig": {
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "score": 0
+  }
+ },
+ {
+  "date": "2026-11-29",
+  "run": "clip-1247",
+  "posted_ts": 1795938917,
+  "posted_hour_pkt": 12,
+  "format": "clip",
+  "story": "Bilawal asks Deputy PM Ishaq Dar to personally look into the raid on Maulana Fazlur Rehman's Islamabad home during a government delegation's visit to Zardari House; then phones Fazl and condemns the sealing, per the PPP (Dawn, Geo, The News, Nukta)",
+  "topic": "politics/Fazl crackdown",
+  "hook": "\"I condemn the sealing of your residence and the harassment of your family.\"",
+  "seconds": 23,
+  "source_account": "MediaCellPPP",
+  "source_heat": 36.0,
+  "buffer_ig": "6b0bda49c7ca1e95efb468c9",
+  "buffer_ig_story": "6b0bda5416ff01c0e509c4bb",
+  "buffer_x": "6b0bda5e5d138ae0a84b25b4",
+  "x_url": "https://twitter.com/ThePakDaily/status/2126948095833395338"
  }
 ]
