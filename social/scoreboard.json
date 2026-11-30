@@ -1046,5 +1046,39 @@
   "buffer_ig_story": "6b0d75e6b4a6658092d1430b",
   "buffer_x": "6b0d75f14c6b24fbb02af2cd",
   "x_url": "https://x.com/ThePakDaily/status/2127390012136104124"
+ },
+ {
+  "date": "2026-11-30",
+  "run": "editor-order-1930",
+  "posted_hour_pkt": 19,
+  "format": "clip",
+  "topic": "Russia visit",
+  "posted_ts": 1796049297,
+  "story": "PM Shehbaz Sharif arrives in Moscow for a four-day official visit (30 Nov to 3 Dec); talks with Putin in the Kremlin on Tuesday (Dawn, TASS; editor's order, released first)",
+  "hook": "PM Shehbaz Sharif has landed in Moscow for a four-day official visit, to 3 December.",
+  "seconds": 30,
+  "source_account": "RT_Russia_",
+  "source_heat": null,
+  "buffer_ig": "6b0d8991f36df5fff1d60918",
+  "buffer_ig_story": "6b0d899ce3ada334c9d0fbcd",
+  "buffer_x": "6b0d89a7e3ada334c9d1075f",
+  "x_url": "https://x.com/ThePakDaily/status/2127411170860581168"
+ },
+ {
+  "date": "2026-11-30",
+  "run": "editor-order-1930",
+  "posted_hour_pkt": 19,
+  "format": "clip",
+  "topic": "Russia visit",
+  "posted_ts": 1796049443,
+  "story": "Field Marshal Asim Munir meets Russian Security Council Secretary Sergei Shoigu in Moscow; per TASS, Shoigu says the Iran issue should be resolved diplomatically and praises Pakistan's mediation (TASS text, Sputnik footage; editor's order from his own post)",
+  "hook": "Field Marshal Asim Munir has met Russia's Security Council Secretary Sergei Shoigu in Moscow.",
+  "seconds": 44,
+  "source_account": "HamzaAzhrSalam (Sputnik footage)",
+  "source_heat": null,
+  "buffer_ig": "6b0d8a0d6611c43af80a325c",
+  "buffer_ig_story": "6b0d8a18e1314b546fbdce25",
+  "buffer_x": "6b0d8a23f36df5fff1d66a58",
+  "x_url": "https://x.com/ThePakDaily/status/2127411698654953568"
  }
 ]
