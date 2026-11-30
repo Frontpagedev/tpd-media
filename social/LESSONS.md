@@ -17,6 +17,7 @@ Last rewritten: 30 Nov 2026, from 43 scoreboard posts (14 to 29 Nov; Instagram f
 8. The evening video opening on scene-setting or an institutional speech stays low on X and Instagram (Faiz recital 383, Shehbaz 236 on X); pick footage of an event people are already sharing (CCTV 4,019, Asjad arrest 3,648).
 ## From the editor
 - Pick stories already big on Instagram and X together. Keep the Story card at 75% width.
+- 30 Nov: state-agency footage (RT, Sputnik, IRNA) with a corner logo is fine when it is the only video and reuse with credit is allowed: crop the logo, credit the agency (PLAYBOOK).
 ## Today's experiment (change one thing only)
 - Story choice for the weak formats: put the carousel on a running story the audience already follows, within hours of the event (astronaut landing), instead of a fresh topic. Clip and evening runs: look first for clean footage of Zeeshan Ali after landing or his return home; no cards unless nothing else exists.
 ## Changed this run (one line per run, newest first, keep 8)
