@@ -65,12 +65,15 @@ def bite(im, t, y, items, name):
             for i, ln in enumerate(wrap_rich(f, s, W - 2 * M)): draw_rich(d, M, y + 78 + i * 68 + int(14 * (1 - k)), ln, f, INK, GOLD, k, TB)
 
 HEAD = ["WHAT PAKISTAN", "AND RUSSIA *SIGNED*", "AT THE *KREMLIN*"]
+HEAD1 = ["WHAT PAKISTAN AND RUSSIA", "*SIGNED* AT THE *KREMLIN*"]
+LOW1 = vgrad(H, .0, .92, 5.0)
 def s1(im, t, D):
-    foot(im, "a_hall", t); d = ImageDraw.Draw(im); f = AN(112); y = 1180 - len(HEAD) * 122 - 40
-    rl(d, y, HEAD, f, t, -.4, step=.08, dur=.5, lh=122)
-    yb = y + len(HEAD) * 122 + 24; d.rectangle([M, yb + 8, M + 10, yb + 50], fill=GOLD)
-    rl(d, yb, ["Shehbaz-Putin talks: the outcomes"], TX(44, "Bold"), t, .3, x=M + 28)
-    top(im); credit(im, "Video: Kremlin.ru")
+    foot(im, "a_hall", t, LOW1); d = ImageDraw.Draw(im); f = AN(70); y = 1096
+    rl(d, y, HEAD1, f, t, -.4, step=.08, dur=.5, lh=80)
+    rl(d, y + 168, ["Shehbaz-Putin talks: the outcomes"], TX(32, "Bold"), t, .3, col=SOFT)
+    top(im)
+    f2 = TX(21, "SemiBold"); s_ = "Video: Kremlin.ru"; w_ = tw(f2, s_); d = ImageDraw.Draw(im)
+    d.rounded_rectangle([W - M - w_ - 20, 120, W - M, 154], radius=6, fill=(0, 0, 0)); d.text((W - M - w_ - 10, 124), s_, font=f2, fill=(235, 235, 235))
 def s2(im, t, D):
     foot(im, "c_ss", t, vgrad(H, .0, .93, 1.7)); top(im)
     bite(im, t, 900, [(.2, 4.2, "“I would like to invite Your Excellency"), (4.2, 8.2, "to visit *Pakistan* at your convenience.”")], "SHEHBAZ SHARIF, to Putin")
@@ -94,7 +97,7 @@ def s4(im, t, D):
     f = TX(50, "Bold"); rl(d, y + 36, wl(f, "Closer *counter-terrorism* cooperation, and a call for action so *Afghan soil* is not used by terrorist groups."), f, t, .8, lh=64)
     top(im)
 def s5(im, t, D):
-    foot(im, "a_lead", 6 + t, vgrad(H, .55, .95, 1.0)); d = ImageDraw.Draw(im)
+    foot(im, "a_lead", 7.5 + t, vgrad(H, .55, .95, 1.0)); d = ImageDraw.Draw(im)
     rl(d, 250, ["TRADE"], AN(90), t, .1)
     k = back(seg(t, .3, .9)); fz = AN(int(210 * max(k, .01)))
     if k > 0: d.text((M, 350), "$5 BILLION", font=fz, fill=GOLD)
@@ -124,7 +127,7 @@ def s10(im, t, D):
     d = ImageDraw.Draw(im); c = ease(seg(t, .2, .8)); lg = LOGO_IM.resize((190, 190), Image.LANCZOS); y = 480 + int(30 * (1 - c))
     im.paste(fadeimg(lg, c), ((W - 190) // 2, y), fadeimg(lg, c)); f = HX(62); s_ = "thepakistandaily.com"
     d.text(((W - tw(f, s_)) // 2, y + 240), s_, font=f, fill=mix(ease(seg(t, .5, 1.1)), INK))
-SCENES = [("s1", 6.0, s1), ("s2", 8.2, s2), ("s3", 7.5, s3), ("s4", 7.0, s4), ("s5", 7.5, s5), ("s6", 8.8, s6),
+SCENES = [("s1", 7.5, s1), ("s2", 8.2, s2), ("s3", 7.5, s3), ("s4", 7.0, s4), ("s5", 7.5, s5), ("s6", 8.8, s6),
           ("s7", 6.5, s7), ("s8", 4.8, s8), ("s9", 7.4, s9), ("end", 3.4, s10)]
 SH = Show(SCENES)
 BITES = [(C, 0, 8.1, SH.start("s2") + .1), (C, 14.2, 22.9, SH.start("s6") + .05), (B, 16.7, 21.2, SH.start("s8") + .1)]
@@ -147,9 +150,27 @@ def story(cov, path):
     f = HX(48); s_ = "NEW VIDEO · thepakistandaily"; d.text(((SW - tw(f, s_)) // 2, y + ch + 60), s_, font=f, fill=INK)
     im.save(path)
 
+def render(out, cover_png):
+    import multiprocessing as mp
+    parts = [os.path.join(SCR, f"p{i}.mp4") for i in range(len(SCENES))]
+    with mp.Pool(4) as pool: pool.starmap(SH._scene, list(enumerate(parts)))
+    cp = os.path.join(SCR, "cover.mp4"); subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-loop", "1", "-i", cover_png, "-t", "0.6", "-vf", f"scale={W}:{H},fps={FPS}"] + ENC + [cp], check=True)
+    lst = os.path.join(SCR, "list.txt"); open(lst, "w").write("".join(f"file '{p}'\n" for p in parts + [cp]))
+    silent = os.path.join(SCR, "silent.mp4"); subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", lst, "-c", "copy", silent], check=True)
+    DUR = SH.DUR + .6; allb = BITES + AMB; ins = ["-i", silent, "-i", MUSIC]
+    for p_, *_ in allb: ins += ["-i", p_]
+    duck = "+".join(f"between(t,{a:.2f},{a + (b1 - b0):.2f})" for _, b0, b1, a in BITES)
+    fc = [f"[1:a]atrim=0:{DUR},asetpts=PTS-STARTPTS,aresample=44100,aformat=channel_layouts=stereo,volume='if({duck},0.10,0.42)':eval=frame,afade=t=out:st={DUR - 2.5}:d=2.5[m]"]
+    for i, (p_, b0, b1, a) in enumerate(allb):
+        vol = 1.3 if i < len(BITES) else 0.32
+        fc.append(f"[{2 + i}:a]atrim={b0}:{b1},asetpts=PTS-STARTPTS,aresample=44100,aformat=channel_layouts=stereo,dynaudnorm,volume={vol},afade=t=in:d=0.08,afade=t=out:st={b1 - b0 - .2:.2f}:d=0.2,adelay={int(a * 1000)}:all=1[b{i}]")
+    fc.append("[m]" + "".join(f"[b{i}]" for i in range(len(allb))) + f"amix=inputs={len(allb) + 1}:duration=first:normalize=0,atrim=0:{DUR},loudnorm=I=-15:TP=-1.5,aresample=44100:first_pts=0[a]")
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error"] + ins + ["-filter_complex", ";".join(fc), "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-ar", "44100", "-t", f"{DUR}", "-movflags", "+faststart", out], check=True)
+    print("done", round(DUR, 1), "thumbnailOffset_ms", int((SH.DUR + .3) * 1000))
+
 if __name__ == "__main__":
     os.makedirs(SCR, exist_ok=True)
     if sys.argv[1] == "stills": SH.stills(SCR, list(map(float, sys.argv[2:]))); sys.exit()
     if sys.argv[1] == "cover": cover(sys.argv[2]); sys.exit()
     if sys.argv[1] == "story": story(sys.argv[2], sys.argv[3]); sys.exit()
-    SH.render(sys.argv[2], sys.argv[3], SCR, MUSIC, BITES, AMB, mvol=(.07, .17))
+    render(sys.argv[2], sys.argv[3])
