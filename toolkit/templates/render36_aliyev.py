@@ -121,13 +121,13 @@ def s6(im, t, D):
     blurbg(im, .82); d = ImageDraw.Draw(im)
     rl(d, 250, ["THE CATCH"], AN(110), t, .1, col=GOLD); bar(d, M, 390, t, .4, w=200, h=8)
     f = TX(52, "Bold"); y = rl(d, 430, wl(f, "Only *Congress* can repeal the law itself. A president can only change how it is applied."), f, t, .7, lh=66)
-    fq = LORA(52); q = wl(fq, "“This is not peace, this is a payoff.”", W - 2 * M - 80)
+    fq = LORA(46); q = wl(fq, "Not another waiver: tell Congress that Baku has met the law’s conditions.", W - 2 * M - 80)
     a = ease(seg(t, 3.0, 3.5)); yy = y + 70; hh = 120 + len(q) * 66
     if a > 0:
-        yy += int(30 * (1 - a)); card(im, (M, yy, W - M, yy + hh), a, outline=RED); d = ImageDraw.Draw(im)
+        yy += int(30 * (1 - a)); card(im, (M, yy, W - M, yy + hh), a, outline=GOLD); d = ImageDraw.Draw(im)
         for j, ln in enumerate(q): d.text((M + 40, yy + 30 + j * 66), ln, font=fq, fill=mix(a, INK, CARD))
-        d.text((M + 40, yy + 40 + len(q) * 66), "Aram Hamparian, ANCA", font=TX(32, "Bold"), fill=mix(a, GOLD, CARD))
-    top(im); credit(im, "Sources: JAMnews, Political.org, ARFD")
+        d.text((M + 40, yy + 40 + len(q) * 66), "The plan, per Michael Doran in the WSJ", font=TX(32, "Bold"), fill=mix(a, GOLD, CARD))
+    top(im); credit(im, "Sources: JAMnews, Political.org, WSJ via Banker.az")
 def s7(im, t, D):
     photo(im, 1580, 650, 1.5, 1.62, t / D, vgrad(H, .55, .96, 1.0)); d = ImageDraw.Draw(im)
     rl(d, 330, ["WHY IT MATTERS", "FOR PAKISTAN"], AN(104), t, .1, lh=116)
@@ -145,7 +145,7 @@ def s9(im, t, D):
     d = ImageDraw.Draw(im); c = ease(seg(t, .2, .8)); lg = LOGO_IM.resize((190, 190), Image.LANCZOS); y = 480 + int(30 * (1 - c))
     im.paste(fadeimg(lg, c), ((W - 190) // 2, y), fadeimg(lg, c)); f = HX(62); s_ = "thepakistandaily.com"
     d.text(((W - tw(f, s_)) // 2, y + 240), s_, font=f, fill=mix(ease(seg(t, .5, 1.1)), INK))
-SCENES = [("s1", 5.5, s1), ("s2", 7.0, s2), ("s3", 7.5, s3), ("s4", 7.5, s4), ("s5", 8.0, s5), ("s6", 7.5, s6),
+SCENES = [("s1", 5.5, s1), ("s2", 7.0, s2), ("s3", 7.5, s3), ("s4", 7.5, s4), ("s5", 8.0, s5), ("s6", 8.5, s6),
           ("s7", 7.5, s7), ("s8", 6.5, s8), ("end", 3.4, s9)]
 SH = Show(SCENES)
 
