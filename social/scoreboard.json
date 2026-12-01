@@ -1352,5 +1352,20 @@
   "buffer_ig": "6b0ede1d8083b9c2f07bfb40",
   "buffer_x": "6b0ede32f3c1cbe2b73feb1d",
   "x_url": "https://twitter.com/ThePakDaily/status/2127776841989529606"
+ },
+ {
+  "date": "2026-12-01",
+  "run": "editor-order",
+  "posted_ts": 1796156033,
+  "format": "video",
+  "story": "Trump signs a determination ending the annual Section 907 waiver on aid to Azerbaijan and signs a strategic partnership charter with Aliyev at the White House (The National News Desk with AP, APA, Reuters, RFE/RL; footage The White House plus an arrival clip supplied by the editor)",
+  "topic": "Trump-Aliyev",
+  "hook": "Trump has signed a determination ending the annual waiver on US curbs on Azerbaijan, The National News Desk and AP report.",
+  "seconds": 60.0,
+  "source_account": "editor upload",
+  "source_heat": null,
+  "buffer_ig": "6b0f2a66306cdf2338ea4977",
+  "buffer_x": "6b0f2a70afe7d4ff7a890613",
+  "x_url": "https://x.com/1308843569906626561/status/2127858744197308834"
  }
 ]
