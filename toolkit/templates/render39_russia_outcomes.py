@@ -11,7 +11,7 @@ from tpdkit import _topmask
 SCR = "/tmp/claude-0/-home-claude/11b4cd18-534d-56c9-bc97-e5565d22bfa9/scratchpad/v39"
 FT = "/home/claude/footage/russia/"
 A, B, C = FT + "a.mov", FT + "b.mp4", FT + "c.mov"
-MUSIC = "/home/claude/tpd_video/audio/Impact_Andante.mp3"
+MUSIC = "/home/claude/tpd_video/audio/Crusade.mp3"
 FONTS = "/home/claude/tpd_video/fonts/"
 _fe = {}
 def AN(s):
@@ -20,7 +20,7 @@ def AN(s):
 M = 70; TB = (12, 14, 20)
 KICK = "KREMLIN · 1 DEC"
 SC = ",scale=1080:1350:flags=lanczos"
-VF = {"a_lead": (A, "crop=432:540:274:0" + SC), "a_tab": (A, "crop=432:540:200:0" + SC), "a_putin": (A, "crop=432:540:216:0" + SC),
+VF = {"a_hall": (A, "crop=432:540:264:0" + SC), "a_lead": (A, "crop=432:540:274:0" + SC), "a_tab": (A, "crop=432:540:200:0" + SC), "a_putin": (A, "crop=432:540:216:0" + SC),
       "c_ss": (C, "crop=864:1080:298:0" + SC), "b_putin": (B, "crop=506:632:464:86" + SC)}
 _c = {}
 def clip(key):
@@ -66,7 +66,7 @@ def bite(im, t, y, items, name):
 
 HEAD = ["WHAT PAKISTAN", "AND RUSSIA *SIGNED*", "AT THE *KREMLIN*"]
 def s1(im, t, D):
-    foot(im, "a_lead", 5 + t); d = ImageDraw.Draw(im); f = AN(112); y = 1180 - len(HEAD) * 122 - 40
+    foot(im, "a_hall", t); d = ImageDraw.Draw(im); f = AN(112); y = 1180 - len(HEAD) * 122 - 40
     rl(d, y, HEAD, f, t, -.4, step=.08, dur=.5, lh=122)
     yb = y + len(HEAD) * 122 + 24; d.rectangle([M, yb + 8, M + 10, yb + 50], fill=GOLD)
     rl(d, yb, ["Shehbaz-Putin talks: the outcomes"], TX(44, "Bold"), t, .3, x=M + 28)
@@ -94,7 +94,7 @@ def s4(im, t, D):
     f = TX(50, "Bold"); rl(d, y + 36, wl(f, "Closer *counter-terrorism* cooperation, and a call for action so *Afghan soil* is not used by terrorist groups."), f, t, .8, lh=64)
     top(im)
 def s5(im, t, D):
-    foot(im, "a_tab", 10.3 + t, vgrad(H, .55, .95, 1.0)); d = ImageDraw.Draw(im)
+    foot(im, "a_lead", 6 + t, vgrad(H, .55, .95, 1.0)); d = ImageDraw.Draw(im)
     rl(d, 250, ["TRADE"], AN(90), t, .1)
     k = back(seg(t, .3, .9)); fz = AN(int(210 * max(k, .01)))
     if k > 0: d.text((M, 350), "$5 BILLION", font=fz, fill=GOLD)
@@ -103,13 +103,13 @@ def s5(im, t, D):
     top(im); credit(im, "Sources: Dawn, Arab News, TASS · Video: Kremlin.ru")
 def s6(im, t, D):
     y = stage(im, pan("c"), 14.2 + t, "Video: Sputnik"); top(im)
-    bite(im, t, y + 56, [(.1, 4.3, "“I’d like to extend an invitation to you, a very warm invitation,"), (4.3, 8.7, "to attend the *SCO* conference next year in Pakistan.”")], "SHEHBAZ SHARIF")
+    bite(im, t, y + 56, [(.1, 4.3, "“I’d like to extend an invitation to you, a very warm invitation,"), (4.3, 8.7, "to attend *SCO* conference next year in Pakistan.”")], "SHEHBAZ SHARIF")
 def s7(im, t, D):
     foot(im, "a_putin", 17.8 + t, vgrad(H, .2, .94, 1.3)); d = ImageDraw.Draw(im); top(im)
     rl(d, 640, ["VLADIMIR PUTIN"], AN(100), t, .1, col=GOLD); bar(d, M, 788, t, .4, w=220, h=8)
-    f = TX(52, "Bold"); y = rl(d, 826, wl(f, "He called Pakistan a *“long-standing and reliable partner”*"), f, t, .7, lh=66) + 26
+    f = TX(52, "Bold"); y = rl(d, 826, wl(f, "He called Pakistan Russia’s *“long-standing partner”*"), f, t, .7, lh=66) + 26
     rl(d, y, wl(f, "and the package of agreements *“impressive”*."), f, t, 2.4, lh=66)
-    credit(im, "Sources: Arab News, Dawn · Video: Kremlin.ru")
+    credit(im, "Sources: APP, Arab News, Dawn · Video: Kremlin.ru")
 def s8(im, t, D):
     foot(im, "b_putin", 16.9 + t, vgrad(H, .0, .93, 1.7)); top(im)
     bite(im, t, 900, [(.1, 4.7, "“We would like to work together to promote *peace, prosperity and progress*.”")], "SHEHBAZ SHARIF, to Putin")
@@ -128,7 +128,7 @@ SCENES = [("s1", 6.0, s1), ("s2", 8.2, s2), ("s3", 7.5, s3), ("s4", 7.0, s4), ("
           ("s7", 6.5, s7), ("s8", 4.8, s8), ("s9", 7.4, s9), ("end", 3.4, s10)]
 SH = Show(SCENES)
 BITES = [(C, 0, 8.1, SH.start("s2") + .1), (C, 14.2, 22.9, SH.start("s6") + .05), (B, 16.7, 21.2, SH.start("s8") + .1)]
-AMB = [(A, 5, 11, 0), (B, 0, 7, SH.start("s4")), (A, 10.3, 17.8, SH.start("s5")), (A, 17.8, 24.3, SH.start("s7")), (C, 23.2, 30.6, SH.start("s9"))]
+AMB = [(B, 0, 7, SH.start("s4")), (C, 23.2, 30.6, SH.start("s9"))]
 
 def cover(path):
     im = Image.new("RGB", (W, H), BG); im.paste(clip("a_lead").frame(9), (0, 0)); im.paste(BGI, (0, 0), vgrad(H, .0, .92, 2.2))
