@@ -1360,7 +1360,7 @@
    "quotes": 0,
    "score": 18
   },
-  "x_checked_h": 94.0,
+  "x_checked_h": 95.6,
   "ig": {
    "views": 1690,
    "likes": 71,
@@ -1390,7 +1390,7 @@
    "quotes": 0,
    "score": 12
   },
-  "x_checked_h": 88.6,
+  "x_checked_h": 90.2,
   "ig": {
    "views": 440,
    "likes": 1,
@@ -1420,7 +1420,7 @@
    "quotes": 0,
    "score": 11
   },
-  "x_checked_h": 88.1,
+  "x_checked_h": 89.6,
   "ig": {
    "views": 1934,
    "likes": 56,
@@ -1453,7 +1453,7 @@
    "quotes": 0,
    "score": 18
   },
-  "x_checked_h": 81.5,
+  "x_checked_h": 83.1,
   "ig": {
    "views": 296,
    "likes": 2,
@@ -1485,7 +1485,7 @@
    "quotes": 0,
    "score": 12
   },
-  "x_checked_h": 76.9,
+  "x_checked_h": 78.5,
   "ig": {
    "views": 690,
    "likes": 8,
@@ -1518,7 +1518,7 @@
    "quotes": 0,
    "score": 11
   },
-  "x_checked_h": 71.8,
+  "x_checked_h": 73.4,
   "ig": {
    "views": 268,
    "likes": 1,
@@ -1548,12 +1548,12 @@
    "quotes": 0,
    "score": 11
   },
-  "x_checked_h": 70.1,
+  "x_checked_h": 71.7,
   "ig": {
-   "views": 8774,
-   "likes": 349,
+   "views": 8863,
+   "likes": 355,
    "comments": 15,
-   "score": 379
+   "score": 385
   }
  },
  {
@@ -1581,9 +1581,9 @@
    "quotes": 0,
    "score": 18
   },
-  "x_checked_h": 57.5,
+  "x_checked_h": 59.1,
   "ig": {
-   "views": 201,
+   "views": 204,
    "likes": 1,
    "comments": 0,
    "score": 1
@@ -1613,9 +1613,9 @@
    "quotes": 0,
    "score": 16
   },
-  "x_checked_h": 52.7,
+  "x_checked_h": 54.3,
   "ig": {
-   "views": 286,
+   "views": 291,
    "likes": 7,
    "comments": 0,
    "score": 7
@@ -1638,16 +1638,16 @@
   "buffer_x": "6b1166d666903f573abac4e2",
   "x_url": "https://x.com/ThePakDaily/status/2128473296077218270",
   "x": {
-   "views": 306,
+   "views": 309,
    "likes": 10,
    "reposts": 1,
    "replies": 0,
    "quotes": 1,
    "score": 14
   },
-  "x_checked_h": 47.9,
+  "x_checked_h": 49.5,
   "ig": {
-   "views": 531,
+   "views": 539,
    "likes": 2,
    "comments": 0,
    "score": 2
@@ -1677,9 +1677,9 @@
    "quotes": 0,
    "score": 10
   },
-  "x_checked_h": 46.2,
+  "x_checked_h": 47.8,
   "ig": {
-   "views": 343,
+   "views": 347,
    "likes": 12,
    "comments": 1,
    "score": 14
@@ -1703,16 +1703,16 @@
   "x_url": "https://x.com/ThePakDaily/status/2128691918355750926",
   "ig_url": "https://www.instagram.com/p/Dggu29Ajr4B/",
   "x": {
-   "views": 342,
+   "views": 343,
    "likes": 8,
    "reposts": 0,
    "replies": 0,
    "quotes": 0,
    "score": 8
   },
-  "x_checked_h": 33.4,
+  "x_checked_h": 35.0,
   "ig": {
-   "views": 171,
+   "views": 187,
    "likes": 3,
    "comments": 0,
    "score": 3
@@ -1740,9 +1740,9 @@
    "quotes": 0,
    "score": 10
   },
-  "x_checked_h": 28.8,
+  "x_checked_h": 30.4,
   "ig": {
-   "views": 305,
+   "views": 321,
    "likes": 4,
    "comments": 0,
    "score": 4
@@ -1773,9 +1773,9 @@
    "quotes": 0,
    "score": 15
   },
-  "x_checked_h": 23.8,
+  "x_checked_h": 25.4,
   "ig": {
-   "views": 180,
+   "views": 192,
    "likes": 6,
    "comments": 0,
    "score": 6
@@ -1803,9 +1803,9 @@
    "quotes": 0,
    "score": 12
   },
-  "x_checked_h": 21.9,
+  "x_checked_h": 23.5,
   "ig": {
-   "views": 183,
+   "views": 202,
    "likes": 0,
    "comments": 0,
    "score": 0
@@ -1834,7 +1834,13 @@
    "quotes": 0,
    "score": 14
   },
-  "x_checked_h": 9.5
+  "x_checked_h": 11.0,
+  "ig": {
+   "views": 579,
+   "likes": 5,
+   "comments": 0,
+   "score": 5
+  }
  },
  {
   "date": "2026-12-05",
@@ -1852,14 +1858,20 @@
   "buffer_x": "6b13c441a9e9f3efc013557b",
   "x_url": "https://x.com/ThePakDaily/status/2129123362802704827",
   "x": {
-   "views": 149,
+   "views": 156,
    "likes": 4,
    "reposts": 0,
    "replies": 1,
    "quotes": 0,
    "score": 6
   },
-  "x_checked_h": 4.8
+  "x_checked_h": 6.4,
+  "ig": {
+   "views": 176,
+   "likes": 1,
+   "comments": 0,
+   "score": 1
+  }
  },
  {
   "date": "2026-12-05",
@@ -1877,6 +1889,36 @@
   "buffer_ig_story": "6b14099df3705dcc30e0516a",
   "buffer_x": "6b1409911761efaf00317d7b",
   "x_url": "https://x.com/ThePakDaily/status/2129197781650669603",
-  "ig_url": "https://www.instagram.com/reel/DgkU5PzOdAj/"
+  "ig_url": "https://www.instagram.com/reel/DgkU5PzOdAj/",
+  "x": {
+   "views": 72,
+   "likes": 0,
+   "reposts": 0,
+   "replies": 1,
+   "quotes": 0,
+   "score": 2
+  },
+  "x_checked_h": 1.5,
+  "ig": {
+   "views": 71,
+   "likes": 1,
+   "comments": 0,
+   "score": 1
+  }
+ },
+ {
+  "date": "2026-12-05",
+  "run": "evening-1923",
+  "posted_ts": 1796481857,
+  "format": "video",
+  "story": "Balochistan CM Sarfraz Bugti, at a joint press conference in Quetta with Interior Minister Mohsin Naqvi (Sat 5 Dec), says the Reko Diq attackers have nothing to do with the Baloch and are 'only terrorists', blames an India-funded group, says over 90% of workers in Balochistan's mines are local and that Afghan soil is being used against Pakistan despite the Doha agreement; Naqvi: four militants killed so far, 950 brought to safety, some foreign nationals among the hostages, their safety first, operation continues; 5 dead and 14 injured per the Balochistan government (Express Urdu, WE News, 24NewsHD, BBC Urdu, Dawn; Bugti's own words on APP's video, transcribed). Footage: the clean inset of APP's social video, APP graphics cropped off. Left out, one source only: Naqvi 'no excuse will work' and dismissal of officers refusing Balochistan postings (Express), 'response bigger than the attack' (WE News)",
+  "topic": "security-balochistan",
+  "hook": "Balochistan Chief Minister Sarfraz Bugti says the Reko Diq attackers have nothing to do with the Baloch and are \"only terrorists\".",
+  "seconds": 68.1,
+  "source_account": "appcsocialmedia",
+  "source_heat": 225,
+  "buffer_ig": "6b142311d6128a66acb24108",
+  "buffer_x": "6b14231c2a341611cd670187",
+  "x_url": "https://x.com/ThePakDaily/status/2129225216807108777"
  }
 ]
