@@ -1920,5 +1920,21 @@
   "buffer_ig": "6b142311d6128a66acb24108",
   "buffer_x": "6b14231c2a341611cd670187",
   "x_url": "https://x.com/ThePakDaily/status/2129225216807108777"
+ },
+ {
+  "date": "2026-12-05",
+  "run": "editor-request-2000",
+  "posted_ts": 1796482515,
+  "format": "video",
+  "story": "Second cut of the Naqvi-Bugti Quetta presser on the Reko Diq attack, ordered by the editor: Naqvi says the hostages' safety and ending the operation well is the only priority, about 950 rescued, four militants killed, constant contact with the hostages' countries, full briefing soon; Bugti: attackers 'only terrorists'; about two dozen still held (Bugti via Dunya; AA). Sources: APP videos (both), HUM English, Dunya, 24NewsHD, AA",
+  "topic": "security-balochistan",
+  "hook": "Mohsin Naqvi: the hostages' safety is the only priority now.",
+  "seconds": 61.8,
+  "source_account": "appcsocialmedia",
+  "source_heat": null,
+  "buffer_ig": "6b1425d3ad82c0e4502715d1",
+  "buffer_ig_story": "6b1425e62a341611cd684c41",
+  "buffer_x": "6b1425f0d6128a66acb3af3c",
+  "x_url": "https://twitter.com/ThePakDaily/status/2129228253147636065"
  }
 ]
