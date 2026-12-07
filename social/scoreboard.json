@@ -2254,5 +2254,21 @@
   "x_url": "https://twitter.com/ThePakDaily/status/2129948865503605039",
   "ig_url": "https://www.instagram.com/reel/DgpqPUnhcom/",
   "buffer_ig_story": "6b16c4aa1aabade460d15891"
+ },
+ {
+  "date": "2026-12-07",
+  "run": "21:13 carousel",
+  "posted_ts": 1796660637,
+  "format": "carousel",
+  "story": "JAAC calls off six-month Rawalakot sit-ins (AJK)",
+  "topic": "AJK protest movement",
+  "hook": "After six months, the sit-ins around Rawalakot are over.",
+  "seconds": 0,
+  "source_account": "Express Tribune, HUM News, Pakistan Today",
+  "source_heat": null,
+  "buffer_ig": "6b16dd78cde26374dda796d1",
+  "buffer_ig_story": "6b16dd89d2b93f464ce63ffb",
+  "buffer_x": "6b16dd93d2b93f464ce647ab",
+  "x_url": null
  }
 ]
