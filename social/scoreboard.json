@@ -2417,5 +2417,21 @@
   "buffer_ig_story": "6b181783d6ac31bb0f3ff888",
   "buffer_x": "6b18178ec17a3df5f6a3dcfd",
   "x_url": "https://twitter.com/ThePakDaily/status/2130312338980893078"
+ },
+ {
+  "date": "2026-12-08",
+  "run": "21:13 carousel",
+  "posted_ts": 1796746664,
+  "format": "carousel",
+  "story": "Punjab smog season in numbers (PAQI November report, IQAir 2 Dec)",
+  "topic": "environment/smog",
+  "hook": "Lahore's air in November was worse than a year ago, and Multan's was worse still.",
+  "seconds": null,
+  "source_account": "Dawn, Daily Pakistan (PAQI Hawanama report)",
+  "source_heat": null,
+  "buffer_ig": "6b182d84ebda253c640472b9",
+  "buffer_ig_story": "6b182d951d5839df9695ed57",
+  "buffer_x": "6b182d9e5f2570310379ddc7",
+  "x_url": null
  }
 ]
