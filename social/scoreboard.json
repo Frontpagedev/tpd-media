@@ -2334,5 +2334,21 @@
   "buffer_ig_story": "6b179c42eec48920d0eca87a",
   "buffer_x": "6b179c4d94f7f1d40f74167b",
   "x_url": "https://twitter.com/ThePakDaily/status/2130179968814522402"
+ },
+ {
+  "date": "2026-12-08",
+  "run": "carousel-1313",
+  "posted_ts": 1796717821,
+  "format": "carousel",
+  "story": "Apple Pay goes live in Pakistan (Tue 8 Dec); IT Minister Shaza Fatima Khawaja welcomed it on X after Apple TV/Apple Music arrived in September; Faysal Bank (Debit, Noor, Prepaid), UBL, JazzCash (Mastercard debit), Meezan Bank named; reports of at least six banks in the first phase; device-specific number, Face ID/Touch ID/passcode. What we know / what we don't (full bank list, PayPak: reports differ). Sources: Business Recorder, Profit, Minute Mirror, 24 News, TechJuice. Left out as single-source: Zindigi Visa (24 News), Easypaisa (Profit), 337,000 POS terminals (TechJuice), SBP 13.2bn transactions (Minute Mirror)",
+  "topic": "tech/consumer",
+  "hook": "Apple Pay is now live in Pakistan.",
+  "seconds": null,
+  "source_account": "MoITT minister on X; ProPakistani, Business Recorder",
+  "source_heat": null,
+  "buffer_ig": "6b17bcdc6c663397ef2c29c0",
+  "buffer_ig_story": "6b17bce76c663397ef2c318a",
+  "buffer_x": "6b17bcf19f970713727beb6b",
+  "x_url": null
  }
 ]
