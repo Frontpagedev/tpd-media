@@ -2359,5 +2359,21 @@
   "buffer_ig_story": "6b17bce76c663397ef2c318a",
   "buffer_x": "6b17bcf19f970713727beb6b",
   "x_url": null
+ },
+ {
+  "date": "2026-12-08",
+  "run": "card-1613",
+  "posted_ts": 1796728588,
+  "format": "card",
+  "story": "Federal cabinet (chaired by PM Shehbaz Sharif) approves a two-month extension of governor's rule in KP on Tue 8 Dec, effective 11 Dec once a joint sitting of Parliament approves it (sitting summoned for 8 Dec, sole agenda item); imposed 11 Oct under Arts 232/234, endorsed by Parliament 15 Oct. Sources: Business Recorder, Pakistan Times, 24 News. Static key-number + timeline card. Left out as single-source: Dar's 'PPP will not oppose', BAP support (24 News only), 214 votes on 15 Oct (Pakistan Observer only). Joint-sitting outcome not yet reported at posting.",
+  "topic": "politics",
+  "hook": "Governor's rule in Khyber Pakhtunkhwa could run two more months.",
+  "seconds": 0,
+  "source_account": "",
+  "source_heat": null,
+  "buffer_ig": "6b17e6e0f8ddceb224c77a32",
+  "buffer_ig_story": "6b17e6eb8962363c2504d261",
+  "buffer_x": "6b17e6f68d4c04cb21f1b373",
+  "x_url": ""
  }
 ]
