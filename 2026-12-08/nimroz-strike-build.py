@@ -35,7 +35,7 @@ def frame(k,t):
         g.rectangle((40,TOP+20,330,TOP+62),fill=(200,30,40,230)); g.text((56,TOP+24),'STRIKE FOOTAGE · NIMROZ',font=OS(26),fill='white')
         y=TOP+FH+44; kick(g,'OPERATION GHAZAB LIL HAQ',1,y); y+=66
         if t<7.6:
-            y=para(g,y,'Pakistan strikes Reko Diq attack planners inside Afghanistan',AN(70),WHITE,1,84)
+            y=para(g,y,'Pakistan says it hit Reko Diq attack planners in Afghanistan',AN(70),WHITE,1,84)
             para(g,y+14,'Over three dozen terrorists killed in Nimroz overnight, the government says',OS(38),GREY,1,52)
         else:
             q=pr(t,7.6,8.0)
