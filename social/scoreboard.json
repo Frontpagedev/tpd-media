@@ -2317,5 +2317,22 @@
    "score": 7
   },
   "x_checked_h": 2.6
+ },
+ {
+  "date": "2026-12-08",
+  "run": "clip-1247",
+  "posted_ts": 1796709453,
+  "posted_hour_pkt": 10,
+  "format": "card",
+  "story": "Afghan officials (Nimroz Information and Culture Directorate) say Pakistani jets bombed a security post in Nimroz province on Monday night 7 Dec, killing 3 security personnel and injuring 4; Pakistan had not commented (Reuters). Sources: Reuters (via The Star), BBC Urdu, TOLOnews. 9 s animated key-number card with a locator map of Nimroz.",
+  "topic": "security / Pakistan-Afghanistan",
+  "hook": "Afghan officials say Pakistani jets bombed a security post in Nimroz province on Monday night, killing three security personnel and injuring four.",
+  "seconds": 9,
+  "source_account": "BBCUrdu",
+  "source_heat": 127.7,
+  "buffer_ig": "6b179c387206e7ff620a2d59",
+  "buffer_ig_story": "6b179c42eec48920d0eca87a",
+  "buffer_x": "6b179c4d94f7f1d40f74167b",
+  "x_url": "https://twitter.com/ThePakDaily/status/2130179968814522402"
  }
 ]
