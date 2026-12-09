@@ -2618,5 +2618,21 @@
   "buffer_ig": "6b1924c3a408a7127a8bfd5c",
   "buffer_x": "6b1924e05f26c0863ee3100b",
   "x_url": "https://twitter.com/ThePakDaily/status/2130601494479086029"
+ },
+ {
+  "date": "2026-12-09",
+  "run": "card-1613",
+  "posted_ts": 1765278969,
+  "format": "card",
+  "story": "DRAP: conventional (reusable) syringes to be phased out by 31 Dec 2026; from 1 Jan 2027 only auto-lock/reuse-prevention syringes allowed; Drap repeated the plan at the Senate Standing Committee on Health (Dawn 9 Dec); aim: stop reuse and HIV spread. Sources: Dawn (9 Dec), ARY News (DRAP notification, 18 Jul), Bloom Pakistan (4 Jul). 8 s animated countdown card (31->22 days). Left out: insulin-syringe exemption and under-10cc scope (ARY only), Karachi hospital needle-box anecdote (Dawn only), hepatitis (Bloom only).",
+  "topic": "health",
+  "hook": "22 days left: from 1 January 2027, only syringes that lock after a single injection will be allowed in Pakistan",
+  "seconds": 8,
+  "source_account": "dawn.com",
+  "source_heat": null,
+  "buffer_ig": "6b19385f0c15b93086675d05",
+  "buffer_ig_story": "6b19386fd814485e6b4643cc",
+  "buffer_x": "6b193879d814485e6b465091",
+  "x_url": "https://twitter.com/ThePakDaily/status/2130622536635334931"
  }
 ]
