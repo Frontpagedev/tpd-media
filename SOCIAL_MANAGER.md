@@ -94,3 +94,9 @@ Keep each run lean: no polling, no second passes, stop researching once the choi
 4. Send the editor a short report with SendUserMessage: the live links, why this story was picked (its
    numbers), and one line on what our own numbers showed. PushNotification on the morning run (with the
    trend line), the evening video and on failures.
+
+## Editor's standing order, 9 December 2026: real pictures first
+- Videos and carousels: prioritise real, licensable photos and footage of the event being covered. Animations and text cards support the pictures; they do not replace them. Aim for real visuals in at least half the shots.
+- Website featured images: use a real photo of the exact subject. Order of preference: (1) official handouts (PID, APP, ISPR, PM Office, ministries, foreign governments); (2) Wikimedia Commons under CC BY, CC BY-SA or public domain, credited as "Photo: <author> via Wikimedia Commons, <licence>" (API: commons.wikimedia.org/w/api.php, at least 1600 px wide; pause between downloads, it rate-limits); (3) a relevant image already in The Pakistan Daily media library (wp-json/wp/v2/media?search=...); (4) only as a last resort, a text card.
+- Never send the editor's email or any personal data in request headers or URLs.
+- Still no photos of public figures downloaded from the web unless they are official handouts or supplied by the editor; no other channel's watermark.
