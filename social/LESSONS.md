@@ -6,7 +6,6 @@ Last rewritten: 9 Dec 2026 08:20 PKT, from 91 scoreboard posts (Instagram from B
 - Trend (heat.py trend): views 5,001 a day this week against 15,732 the week before (-68%); engagement 149 a day against 374 (-60%). The fall has stopped: 7 Dec 2,352, 8 Dec 3,695 (maturing). Still far below the 28-30 Nov peak.
 - Format median IG views, 8 days: video 650 (11), clip 376 (12), carousel 217 (11), card 205 (5).
 - 8 Dec experiment (entertainment carousel, Netflix): IG 206 views, 2 comments: below the 500/5 bar, so mornings do NOT switch to culture. But X 1,023 views, our best X carousel in the window: X rewards it, Instagram does not.
-- The best carousel of the week was breaking hard news, not an explainer: Reko Diq attack 882 IG (5 Dec).
 ## Standing rules (each backed by at least 3 posts)
 1. Open on a famous named figure's own strongest first-person line, on video (8,979, 3,386, 1,555, 1,184). A quote on a card does not work (559, 381, 258).
 2. Real video beats cards and carousels (medians 650 against 217 and 205). A card is a last resort.
