@@ -2684,5 +2684,20 @@
   "buffer_ig_story": "6b1966ee7bca07b7db033a56",
   "buffer_x": "6b1966f91cbe600c37d091a7",
   "x_url": "https://twitter.com/ThePakDaily/status/2130672478661881982"
+ },
+ {
+  "date": "2026-12-09",
+  "run": "21:13 carousel",
+  "posted_ts": 1796832987,
+  "format": "carousel",
+  "story": "US Under Secretary Allison Hooker meets PM Shehbaz ahead of 10 Dec Pakistan-US Bilateral Political Consultations",
+  "topic": "diplomacy",
+  "hook": "US Under Secretary of State Allison Hooker met PM Shehbaz Sharif in Islamabad on Wednesday, a day before the Pakistan-US Bilateral Political Consultations",
+  "seconds": 0,
+  "source_account": "PM Office handout",
+  "source_heat": null,
+  "buffer_ig": "6b197edb966940b13a6214c5",
+  "buffer_x": "6b197ef0966940b13a622aa0",
+  "x_url": null
  }
 ]
