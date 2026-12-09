@@ -2578,5 +2578,21 @@
   "buffer_ig_story": "6b18ed48e1411cd0877f975b",
   "buffer_x": "6b18ed53ee4647a4ea61ccb9",
   "x_url": "https://twitter.com/ThePakDaily/status/2130541846245900714"
+ },
+ {
+  "date": "2026-12-09",
+  "run": "13:13 carousel",
+  "posted_ts": 1796804231,
+  "format": "carousel",
+  "story": "Reko Diq attack: reactions roundup (who condemned, Pakistan's claim vs India's denial)",
+  "topic": "security/diplomacy",
+  "hook": "Eight hostages were killed when militants stormed the Reko Diq mining camp in Chagai, Balochistan, on the night of 4-5 December",
+  "seconds": 0,
+  "source_account": "",
+  "source_heat": null,
+  "buffer_ig": "6b190e6215c75033616e8501",
+  "buffer_ig_story": "6b190e74329a6542f16f9917",
+  "buffer_x": "6b190e7fb43ca8bee3a74ea6",
+  "x_url": ""
  }
 ]
