@@ -25,7 +25,7 @@ Every day, publish **1 carousel, 2 simple clips and 1 produced video**, each pos
 - Every news claim is confirmed by **at least 2 independent sources**. Estimates are labelled as estimates. Claims made by a party are attributed ("JUI-F says…", "a petition claims…").
 - Journalistic and story-led: explain *why*, not just *who*.
 - Credit every clip and photo on screen (e.g. "Video: <account> on X"). Use real footage. Avoid copyright problems.
-- State news agency footage (RT, Sputnik, TASS, IRNA and the like) with a small corner logo may be used when it is the only moving picture of the event and there are no copyright problems: the agency must allow reuse with credit (check its terms, or use footage it released for free use), and nothing in it may come from a third party. Crop the logo off and credit the agency on screen ("Video: RT"). If in doubt about the rights, do not use it. TV channels with tickers or lower-thirds (Geo, ARY, Samaa, Dunya, CGTN broadcasts) stay off limits. Editor's decision, 30 Nov 2026.
+- Editor's order, 10 Dec 2026 (supersedes the 30 Nov rule): footage and photos posted by other outlets, TV channels and accounts (ARY, Geo, Pakistan Connect, journalists on X) may be used, with the source credited on screen and in the caption; do not crop out their watermark. Official handouts remain first choice. See the standing order at the top of SOCIAL_MANAGER.md.
 - Captions: engaging, at most **4 hashtags**, same caption on Instagram and X. If the caption is longer than 280 characters, shorten it for X and keep the same opening line and hashtags.
 - Quality must improve with every piece. Don't reuse a layout unchanged two days running.
 

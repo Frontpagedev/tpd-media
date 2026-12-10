@@ -13,8 +13,38 @@ schedule, the chain of command, the story choice and the learning loop, and wins
 | Run (PKT) | Makes | Posts |
 |---|---|---|
 | 08:08 morning | Carousel on the morning's biggest story; rewrites the lessons file | At once |
-| 12:47 and 17:47 clip | One simple clip | At once |
+| 10:47, 14:47, 17:47 clip | One simple clip of real footage | At once |
+| 13:13 and 21:13 carousel, 16:13 single | A real-photo carousel, or one real-photo post or short real clip | At once |
 | 19:23 evening | The day's produced video, on the story travelling hardest right now | As soon as ready, by 20:15 |
+
+## EDITOR'S STANDING ORDER, 10 December 2026 (wins over everything below and in PLAYBOOK.md)
+Reach has collapsed because we post simple animations and text cards with no real pictures, on stories chosen
+for being safe rather than for being watched. From now on:
+1. **Copy what is working elsewhere.** Before choosing, every run checks what the big Pakistani accounts are
+   posting and which of their posts are travelling: Pakistan Connect (Instagram `pakistan_connect_buzz`),
+   ARY News, Geo News, Murtaza Ali Shah, Nukta, Propergaanda, Siasat.pk. Instagram cannot be read from the
+   cloud, so read their X accounts (fxtwitter + `heat.py score`) and `social/ig_scout.json` when it is fresh.
+   Pick the stories that are doing best for them and make something similar, in the format that worked for
+   them (a clip of the speech, the CCTV video, the photo set).
+2. **Use their real pictures and video, with credit.** Take the video or photos that outlet or account
+   posted, and credit it on screen ("Video: ARY News", "Photos: @account on X") and in the caption. This
+   replaces the earlier bans on other channels' footage, watermarked footage and web photos of public
+   figures. Do not crop out their watermark. Official handouts (ISPR, PID, PM Office) are still first choice
+   when they exist. Animations and text cards only support real pictures; a card on its own is the last
+   resort, and a story with no picture or video loses to a story that has them.
+3. **Field Marshal Asim Munir: post every update.** Any meeting, speech, visit, statement or ISPR release
+   about the army chief is posted the same day, using the ISPR photos or video. This overrides rule 4
+   (institutional announcements) and the 48-hour repeat limit. Missed on 9 Dec (Hooker at GHQ); never again.
+4. **Human stories travel.** Prioritise what people share: crimes, kidnappings, accidents, ordinary people
+   in trouble or doing something remarkable, viral incidents with pictures or video on social media (missed:
+   the businessman kidnapped in central Islamabad). Two sources still apply; attribute police and family
+   claims. Never name minors or victims of sexual crimes; name other victims only if police or family have.
+5. **Fewer weak pieces.** 7 to 8 pieces a day is the target, but each must have real virality potential,
+   judged by what the same story is doing on other accounts. If a slot has nothing good, make a new piece on
+   the day's best-performing story (fresh footage, new angle) rather than a filler card.
+6. **Learn and push what works.** Each run looks at our top and bottom posts (`heat.py top`), says in one line
+   why the top ones worked, and makes more of that kind of story and format. Repeat what works; drop what
+   does not, quickly.
 
 ## Chain of command
 - **The editor (Hamza) is the chairman.** He orders and advises. Questions to him are welcome when a choice
@@ -70,9 +100,9 @@ Keep each run lean: no polling, no second passes, stop researching once the choi
 - **Clip runs:** the best 1 to 2 minutes of a speech or event, logo, one headline strip, footage credit.
   `python3 toolkit/clip.py --src in.mp4 --start S --dur D --headline "..." --credit "Video: @account on X" --out YYYY-MM-DD/slug`
   writes the 4:5 video, the cover and the Story image, and prints `thumbnailOffset_ms` for Buffer.
-  Start on the strongest moment, not the beginning of the speech. No footage carrying another channel's
-  watermark, no show soundtrack.
-- **No usable footage?** Still produce: make an animated quote or key-number card (6 to 10 s) on the story.
+  Start on the strongest moment, not the beginning of the speech. Footage from other outlets and accounts is
+  fine with credit (standing order); no show soundtrack.
+- **No usable footage?** Take the next hot story that has real footage or photos. A card is the last resort.
 - **Morning run:** carousel to the PLAYBOOK specs.
 - **Evening run:** the produced video to the PLAYBOOK specs, in under about 10 minutes of production. Fable
   writes the plan first (opening fact, scene order, footage per scene, text); Opus builds it; Fable checks the
@@ -99,4 +129,4 @@ Keep each run lean: no polling, no second passes, stop researching once the choi
 - Videos and carousels: prioritise real, licensable photos and footage of the event being covered. Animations and text cards support the pictures; they do not replace them. Aim for real visuals in at least half the shots.
 - Website featured images: use a real photo of the exact subject. Order of preference: (1) official handouts (PID, APP, ISPR, PM Office, ministries, foreign governments); (2) Wikimedia Commons under CC BY, CC BY-SA or public domain, credited as "Photo: <author> via Wikimedia Commons, <licence>" (API: commons.wikimedia.org/w/api.php, at least 1600 px wide; pause between downloads, it rate-limits); (3) a relevant image already in The Pakistan Daily media library (wp-json/wp/v2/media?search=...); (4) only as a last resort, a text card.
 - Never send the editor's email or any personal data in request headers or URLs.
-- Still no photos of public figures downloaded from the web unless they are official handouts or supplied by the editor; no other channel's watermark.
+- (Superseded 10 Dec: photos and footage from other outlets and accounts may be used with credit; see the standing order at the top.)
