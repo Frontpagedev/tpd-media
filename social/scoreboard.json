@@ -2750,5 +2750,21 @@
    "comments": 0,
    "score": 0
   }
+ },
+ {
+  "date": "2026-12-10",
+  "run": "08:08 carousel",
+  "posted_ts": 1796872739,
+  "format": "carousel",
+  "story": "Karachi police arrest 6 over anti-Pakistan slogans/arson (29 Nov Fawara Chowk rally; 6 Dec Jinnah Circle Boat Basin flags; 6 Dec Nishan-e-Pakistan Sea View clash/arson); 13 identified on CCTV, 7 sought; MQM-P protests Sat 12 Dec 4pm in 6 areas. Sources: Express Tribune (2644850, 2644490), ARY News (2 stories), 24 News. Left out: suspects' names, Sharjeel Memon's 'stoking ethnic fires' remarks (Tribune only), Darakhshan PS case, Sindh Meri Maan/STP rally detail (ARY only), Canada interference story (aggregators only).",
+  "topic": "public order/Karachi politics",
+  "hook": "Police in Karachi have arrested six people over anti-Pakistan slogans and arson in three incidents on 29 November and 6 December.",
+  "seconds": 0,
+  "source_account": "HamidMirPAK",
+  "source_heat": 43,
+  "buffer_ig": "6b1a1a0e40c646cba989e9c7",
+  "buffer_ig_story": "6b1a1a19bb66ce25c4688d5c",
+  "buffer_x": "6b1a1a2340c646cba989ec81",
+  "x_url": "https://twitter.com/ThePakDaily/status/2130864835139076211"
  }
 ]
