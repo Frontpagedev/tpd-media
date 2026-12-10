@@ -2868,5 +2868,21 @@
   "buffer_ig_story": "6b1a823dd98350be77ae6689",
   "buffer_x": "6b1a8247d9fea6d03830abaa",
   "x_url": ""
+ },
+ {
+  "date": "2026-12-10",
+  "run": "single 16:13",
+  "posted_ts": 1796901618,
+  "format": "clip",
+  "story": "First snow of the winter in Skardu (Dawn News footage, 10 Dec); context: first snowfall on Galiyat hills and upper Neelum, light snow forecast for Murree tonight (Express Tribune).",
+  "topic": "weather/snow",
+  "hook": "Skardu has had its first snow of the winter.",
+  "seconds": 45.6,
+  "source_account": "Dawn_News",
+  "source_heat": 0,
+  "buffer_ig": "6b1a8af2fefc5be05b5a6b11",
+  "buffer_ig_story": "6b1a8b02087961fbf2a71f05",
+  "buffer_x": "6b1a8b0cfefc5be05b5a95bb",
+  "x_url": "https://twitter.com/ThePakDaily/status/2130986087287799824"
  }
 ]
