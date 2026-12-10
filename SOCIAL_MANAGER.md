@@ -130,3 +130,10 @@ Keep each run lean: no polling, no second passes, stop researching once the choi
 - Website featured images: use a real photo of the exact subject. Order of preference: (1) official handouts (PID, APP, ISPR, PM Office, ministries, foreign governments); (2) Wikimedia Commons under CC BY, CC BY-SA or public domain, credited as "Photo: <author> via Wikimedia Commons, <licence>" (API: commons.wikimedia.org/w/api.php, at least 1600 px wide; pause between downloads, it rate-limits); (3) a relevant image already in The Pakistan Daily media library (wp-json/wp/v2/media?search=...); (4) only as a last resort, a text card.
 - Never send the editor's email or any personal data in request headers or URLs.
 - (Superseded 10 Dec: photos and footage from other outlets and accounts may be used with credit; see the standing order at the top.)
+
+
+## Standing order, 10 Dec 2026: sources and footage
+- Do not use footage from private TV channels (ARY, Geo, Samaa and others), and do not lean on their reports as a main source.
+- Prefer primary and wire material: official handouts (PM Office, PID, ISPR, embassies, party media cells), APP (credit "APP"), court and government documents, agency reports, and footage the editor supplies.
+- Build on that material with our own reporting angle: context, dates, numbers, what is not yet known.
+- Instagram learning from 3 to 9 Dec: Reels and carousels reach about 500 people on average; Stories reach about 17. Strong quotes, human stories and big breaking news travel furthest. Routine statements and follow-up clips do not.
