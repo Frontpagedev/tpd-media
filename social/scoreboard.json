@@ -2212,7 +2212,8 @@
       "views": 207,
       "likes": 1,
       "comments": 0,
-      "score": 1
+      "score": 1,
+      "reach": 160
     }
   },
   {
@@ -2244,7 +2245,8 @@
       "views": 255,
       "likes": 2,
       "comments": 0,
-      "score": 2
+      "score": 2,
+      "reach": 171
     }
   },
   {
@@ -2276,7 +2278,8 @@
       "views": 201,
       "likes": 6,
       "comments": 0,
-      "score": 6
+      "score": 6,
+      "reach": 171
     }
   },
   {
@@ -2298,7 +2301,8 @@
       "views": 114,
       "likes": 2,
       "comments": 1,
-      "score": 4
+      "score": 4,
+      "reach": 45
     },
     "x": {
       "views": 158,
@@ -2339,7 +2343,8 @@
       "views": 258,
       "likes": 2,
       "comments": 0,
-      "score": 2
+      "score": 2,
+      "reach": 125
     }
   },
   {
@@ -2371,7 +2376,8 @@
       "views": 97,
       "likes": 1,
       "comments": 0,
-      "score": 1
+      "score": 1,
+      "reach": 52
     }
   },
   {
@@ -2393,7 +2399,8 @@
       "views": 164,
       "likes": 0,
       "comments": 0,
-      "score": 0
+      "score": 0,
+      "reach": 74
     },
     "x": {
       "views": 198,
@@ -2424,7 +2431,8 @@
       "views": 36,
       "likes": 0,
       "comments": 0,
-      "score": 0
+      "score": 0,
+      "reach": 20
     },
     "x": {
       "views": 189,
@@ -2465,7 +2473,8 @@
       "views": 1602,
       "likes": 21,
       "comments": 0,
-      "score": 21
+      "score": 21,
+      "reach": 1310
     }
   },
   {
@@ -2496,7 +2505,8 @@
       "views": 277,
       "likes": 2,
       "comments": 0,
-      "score": 2
+      "score": 2,
+      "reach": 215
     }
   },
   {
@@ -2518,7 +2528,8 @@
       "views": 114,
       "likes": 1,
       "comments": 0,
-      "score": 1
+      "score": 1,
+      "reach": 35
     },
     "x": {
       "views": 126,
@@ -2559,7 +2570,8 @@
       "views": 164,
       "likes": 3,
       "comments": 0,
-      "score": 3
+      "score": 3,
+      "reach": 64
     }
   },
   {
@@ -2591,7 +2603,8 @@
       "views": 278,
       "likes": 3,
       "comments": 0,
-      "score": 3
+      "score": 3,
+      "reach": 183
     }
   },
   {
@@ -2613,7 +2626,8 @@
       "views": 127,
       "likes": 5,
       "comments": 0,
-      "score": 5
+      "score": 5,
+      "reach": 53
     }
   },
   {
@@ -2643,7 +2657,8 @@
       "views": 218,
       "likes": 0,
       "comments": 0,
-      "score": 0
+      "score": 0,
+      "reach": 148
     }
   },
   {
@@ -2665,7 +2680,8 @@
       "views": 139,
       "likes": 1,
       "comments": 0,
-      "score": 1
+      "score": 1,
+      "reach": 119
     },
     "x": {
       "views": 62,
@@ -2705,7 +2721,8 @@
       "views": 139,
       "likes": 2,
       "comments": 0,
-      "score": 2
+      "score": 2,
+      "reach": 114
     }
   },
   {
@@ -2736,7 +2753,8 @@
       "views": 197,
       "likes": 3,
       "comments": 0,
-      "score": 3
+      "score": 3,
+      "reach": 155
     }
   },
   {
@@ -2757,7 +2775,8 @@
       "views": 107,
       "likes": 0,
       "comments": 0,
-      "score": 0
+      "score": 0,
+      "reach": 47
     }
   },
   {
@@ -2816,5 +2835,22 @@
     "buffer_ig_story": "6b1a606cdaef79825d897a81",
     "buffer_x": "6b1a6077eaf8fcd7acb2d606",
     "x_url": "https://twitter.com/ThePakDaily/status/2130940349602206155"
+  },
+  {
+    "date": "2026-12-10",
+    "run": "clip-1450",
+    "posted_ts": 1796896875,
+    "posted_hour_pkt": 15,
+    "format": "card",
+    "story": "Rain and snow across Pakistan, 9-10 Dec: Kalam -6C, Upper Dir -2C, Chitral -1C, Lahore 13C; snow at Haji Pir Pass, Neza Pir, Mahmood Gali; rain in Lahore, Quetta; PMD: rain/snow likely two more days (Dunya News 10 Dec, The Nation/NNI 10 Dec). Animated key-number + temperature-ladder card, 10 s. Dropped: PPP-opposition talks on Monday (Geo + Daily Pakistan citing Jang, same group, so only one independent source; Samaa unreadable); no clean Skardu snow footage (Dawn News branding)",
+    "topic": "weather",
+    "hook": "\u22126\u00b0C in Kalam. Rain and snow are sweeping Pakistan, and the north has dropped below freezing.",
+    "seconds": 10,
+    "source_account": "",
+    "source_heat": null,
+    "buffer_ig": "6b1a786b1c984e8abe1a8c06",
+    "buffer_ig_story": "6b1a787cf8bdb4a1b1c92212",
+    "buffer_x": "6b1a78875249862a5495f2a9",
+    "x_url": "https://twitter.com/ThePakDaily/status/2130966193641058763"
   }
 ]
