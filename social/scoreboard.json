@@ -3756,5 +3756,21 @@
   "buffer_ig": "6b1f84f84e5641fbcc07c316 (error: Meta outage; story 6b1f84fbbee0e9daae251614 also failed)",
   "buffer_x": "6b1f84ff409ff95798b4433d",
   "x_url": "https://x.com/1308843569906626561/status/2132353968940437927"
+ },
+ {
+  "date": "2026-12-14",
+  "run": "13:13 carousel",
+  "posted_ts": 1797236274,
+  "format": "carousel",
+  "story": "Gansu/Ningxia earthquake, NW China, Mon 14 Dec 05:13: at least 61 dead (59 Gansu, 2 Ningxia), M5.8 CENC / 5.4 USGS, Huining county; 1,000+ rescuers; Xi orders all-out rescue",
+  "topic": "world disaster",
+  "hook": "At least 61 people have been killed by an earthquake in northwest China, Chinese state media report",
+  "seconds": 0,
+  "source_account": "@XHNews (video stills), Reuters via Aaj News",
+  "source_heat": "XHNews video 20,610 views / 74 likes",
+  "buffer_ig": "6b1fa6125f81751efe5a1d57",
+  "buffer_ig_story": "6b1fa61d5f81751efe5a1f56",
+  "buffer_x": "6b1fa6285f81751efe5a2602",
+  "x_url": null
  }
 ]
