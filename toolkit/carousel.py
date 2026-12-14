@@ -36,7 +36,7 @@ def slide(n, N, s, out):
     c.paste(Image.new("RGB", (W, 170), (0, 0, 0)), (0, 0), grad(170, True).point(lambda v: int(v * .75)))
     d = ImageDraw.Draw(c)
     c.paste(LOGO_IM.resize((54, 54), Image.LANCZOS), (M, M - 10)); d.text((M + 68, M - 2), "THE PAKISTAN DAILY", font=HX(28), fill=INK)
-    d.text((W - M - tw(TX(24, "Bold"), f"{n}/{N}"), M + 2), f"{n}/{N}", font=TX(24, "Bold"), fill=INK)
+    if N > 1: d.text((W - M - tw(TX(24, "Bold"), f"{n}/{N}"), M + 2), f"{n}/{N}", font=TX(24, "Bold"), fill=INK)
     cr = s.get("credit", "")
     if cr:
         fc = TX(17); cw = tw(fc, cr) + 22; d.rectangle([W - cw, PH - 190, W, PH - 162], fill=(0, 0, 0)); d.text((W - cw + 11, PH - 186), cr, font=fc, fill=(220, 220, 220))
