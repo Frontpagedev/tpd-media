@@ -1,0 +1,42 @@
+[
+ {
+  "img": "2026-12-15/gujrat-jeep/ary-cctv.jpg",
+  "fy": 0.5,
+  "kick": "LALA MUSA, GUJRAT",
+  "head": "Four killed as a jeep is driven into people outside a wedding marquee",
+  "body": "A fight between two groups outside the marquee ended with a jeep driven into people. Two more were injured.",
+  "credit": "Image: ARY News (screen grab)"
+ },
+ {
+  "img": "2026-12-15/gujrat-jeep/dunya-front.jpg",
+  "fy": 0.45,
+  "kick": "WHAT POLICE SAY",
+  "head": "Two killed, then two more hit as it fled",
+  "body": "Police say the jeep first hit members of the rival group, then ran over two people on a motorcycle while escaping.",
+  "credit": "Photo: Dunya News"
+ },
+ {
+  "img": "2026-12-15/gujrat-jeep/dunya-full.jpg",
+  "contain": true,
+  "kick": "CAUGHT ON CAMERA",
+  "head": "The moment is on video",
+  "body": "ARY News reports a video circulating on social media shows the jeep also hitting two people on a motorcycle.",
+  "credit": "Photos: Dunya News"
+ },
+ {
+  "img": "2026-12-15/gujrat-jeep/dunya-rear.jpg",
+  "fy": 0.45,
+  "kick": "THE INVESTIGATION",
+  "head": "Jeep impounded, suspects still at large",
+  "body": "The Gujrat DPO ordered the vehicle impounded and police teams formed to arrest those involved.",
+  "credit": "Photo: Dunya News"
+ },
+ {
+  "img": "2026-12-15/gujrat-jeep/ary-cctv.jpg",
+  "fy": 0.5,
+  "kick": "NOT YET KNOWN",
+  "head": "What started the fight, and who was at the wheel",
+  "body": "Police have not named the suspects or said what started the row. What should happen next? Tell us below.",
+  "credit": "Image: ARY News (screen grab)"
+ }
+]
