@@ -4482,5 +4482,21 @@
   ],
   "buffer_x": "6b23b43a0d84800b18c5b0fa",
   "x_url": "https://x.com/ThePakDaily/status/2133504204316516385"
+ },
+ {
+  "date": "2026-12-17",
+  "run": "16:13 single",
+  "posted_ts": 1797506281,
+  "format": "single",
+  "story": "Winter break dates by province, 17 Dec: Islamabad federal institutions 25 Dec-1 Jan, reopen 4 Jan (FDE notification; Dunya+ARY); Sindh 19 Dec-3 Jan (ARY+Geo); Punjab 24 Dec-17 Jan, reopen 18 Jan (Geo+Daily Pakistan); KP plains 1-15 Jan, hilly zone 16 Dec-28 Feb (Geo+Radio Pakistan)",
+  "topic": "education/service",
+  "hook": "Winter break is here, and the dates depend on where you live.",
+  "seconds": 0,
+  "source_account": "Dunya/ARY/Geo/Samaa/Express (Islamabad notification); Pakistan Connect web posts on Punjab and KP breaks",
+  "source_heat": null,
+  "buffer_ig": "6b23c4c9f2bd8d8bcf9b0c3e",
+  "buffer_ig_story": "6b23c4d486cd4483c072439c",
+  "buffer_x": "6b23c4dc86cd4483c0724a81",
+  "x_url": null
  }
 ]
