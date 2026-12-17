@@ -1,0 +1,86 @@
+{
+ "p1-dar-berlin": {
+  "file": "p1-dar-berlin-photo.jpg",
+  "shows": "The German Federal Foreign Office building in Berlin (file photo)",
+  "credit": "Photo: Magnus Bäck, Wikimedia Commons, Public domain",
+  "source_page": "https://commons.wikimedia.org/wiki/File:Ausw%C3%A4rtige_Amt,_Berlin_(Franz%C3%B6sische_Stra%C3%9Fe).jpg"
+ },
+ "p2-matiari": {
+  "file": "p2-matiari-photo.jpg",
+  "shows": "An irrigation canal west of Kotri Barrage near Hyderabad, Sindh (file photo)",
+  "credit": "Photo: Farhan from Karachi, Pakistan, Wikimedia Commons, CC BY 2.0",
+  "source_page": "https://commons.wikimedia.org/wiki/File:Canal_west_of_Kotri_Barrage_PK_2008-03-29.jpg"
+ },
+ "p3-nwaziristan": {
+  "file": "p3-nwaziristan-photo.jpg",
+  "shows": "A dusty bazaar street in Digan village on the Miran Shah–Data Khel road, North Waziristan, with hills behind (file photo)",
+  "credit": "Photo: Rizwan Ullah Wazir, Wikimedia Commons, CC BY 3.0",
+  "source_page": "https://commons.wikimedia.org/wiki/File:Digan_Village_-_Miran_Shah_to_Data_Khil_and_Shawal_road,_North_Waziristan,_Pakistan_-_panoramio_(2).jpg"
+ },
+ "p4-sc-fauji": {
+  "file": "p4-sc-fauji-photo.jpg",
+  "shows": "The Supreme Court of Pakistan building in Islamabad (file photo)",
+  "credit": "Photo: Usman.pg, Wikimedia Commons, CC BY-SA 3.0",
+  "source_page": "https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Pakistan,_Islamabad_by_Usman_Ghani.jpg"
+ },
+ "p5-punjab-rolls": {
+  "file": "p5-punjab-rolls-photo.jpg",
+  "shows": "A voter casting a ballot at a polling station in Karachi's NA-250 constituency (file photo)",
+  "credit": "Photo: Juvaria, Wikimedia Commons, CC BY-SA 3.0",
+  "source_page": "https://commons.wikimedia.org/wiki/File:A_women_voter_casts_her_ballot_in_a_polling_station_in_NA-250.jpg"
+ },
+ "p6-unga": {
+  "file": "p6-unga-photo.jpg",
+  "shows": "The United Nations General Assembly Hall in New York (file photo)",
+  "credit": "Photo: Basil D Soufi, Wikimedia Commons, CC BY-SA 3.0",
+  "source_page": "https://commons.wikimedia.org/wiki/File:United_Nations_General_Assembly_Hall_(2).jpg"
+ },
+ "b1-imf": {
+  "file": "b1-imf-photo.jpg",
+  "shows": "The International Monetary Fund headquarters building in Washington, D.C. (file photo)",
+  "credit": "Photo: International Monetary Fund, Wikimedia Commons, Public domain",
+  "source_page": "https://commons.wikimedia.org/wiki/File:IMF_building_HR.jpg"
+ },
+ "b2-pvara": {
+  "file": "b2-pvara-photo.jpg",
+  "shows": "A physical bitcoin coin resting on a laptop keyboard (file photo)",
+  "credit": "Photo: Satheesh Sankaran, Wikimedia Commons, CC BY 2.0",
+  "source_page": "https://commons.wikimedia.org/wiki/File:Bitcoin_on_Laptop_Keyboard.jpg"
+ },
+ "w1-eu-india": {
+  "file": "w1-eu-india-photo.jpg",
+  "shows": "The Berlaymont building, headquarters of the European Commission in Brussels (file photo)",
+  "credit": "Photo: KenSwe72, Wikimedia Commons, CC BY 4.0",
+  "source_page": "https://commons.wikimedia.org/wiki/File:Berlaymont_building_Brussels.jpg"
+ },
+ "w2-syria-peacekeepers": {
+  "file": "w2-syria-peacekeepers-photo.jpg",
+  "shows": "A UN vehicle on the UNDOF mission in the Golan Heights (file photo)",
+  "credit": "Photo: Spaceboyjosh, Wikimedia Commons, CC BY-SA 4.0",
+  "source_page": "https://commons.wikimedia.org/wiki/File:UNDOF_Golan_Heights_vehicle.JPG"
+ },
+ "s1-bcci-bans": {
+  "file": "s1-bcci-bans-photo.jpg",
+  "shows": "A cricket match in progress at Wankhede Stadium, Mumbai, a leading Indian Premier League venue (file photo)",
+  "credit": "Photo: Sports Fan, Wikimedia Commons, Public domain",
+  "source_page": "https://commons.wikimedia.org/wiki/File:Wankhede-1.JPG"
+ },
+ "s2-bairstow": {
+  "file": "s2-bairstow-photo.jpg",
+  "shows": "Spectator enclosures at the National Cricket Stadium, Karachi (file photo)",
+  "credit": "Photo: Nomi887 at English Wikipedia, Wikimedia Commons, CC BY-SA 3.0",
+  "source_page": "https://commons.wikimedia.org/wiki/File:Enclosures_at_National_Cricket_Stadium,_Karachi_01.jpg"
+ },
+ "e1-bond": {
+  "file": "e1-jani-photo.jpg",
+  "shows": "Rows of seats in a cinema auditorium (file photo)",
+  "credit": "Photo: Elijah Flores, Wikimedia Commons, CC0",
+  "source_page": "reused from tpd-media/2026-12-15"
+ },
+ "col": {
+  "file": "col-photo.jpg",
+  "shows": "An oil tanker moored at a jetty in Karachi port (file photo)",
+  "credit": "Photo: Shayanshaukat, Wikimedia Commons, CC BY-SA 3.0",
+  "source_page": "https://commons.wikimedia.org/wiki/File:Freightliner_at_the_Karachi_dock.jpg"
+ }
+}
