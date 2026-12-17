@@ -4436,5 +4436,24 @@
    "score": 2
   },
   "x_checked_h": 2.6
+ },
+ {
+  "date": "2026-12-17",
+  "run": "13:13 carousel",
+  "posted_ts": 1797495420,
+  "format": "carousel",
+  "story": "Punjab fog, Thu 17 Dec: Motorway Police close M-2 Lahore-Kot Momin, M-3 Faizpur-Samundri, M-4 Pindi Bhattian-Faisalabad, M-11 Lahore-Sambrial and Lahore Eastern Bypass; advise travel 10am-6pm (Dunya + The Nation + ARY)",
+  "topic": "weather/commuters",
+  "hook": "Dense fog has shut sections of four motorways and Lahore's Eastern Bypass this Thursday, Motorway Police say.",
+  "seconds": 0,
+  "source_account": "Dunya News / The Nation / ARY News (sites)",
+  "source_heat": null,
+  "buffer_ig": [
+   "6b239a503e7e970c1427c5fa",
+   "6b239a62c363a28e9466482c"
+  ],
+  "buffer_x": "6b239a6b7a2057807fda2abd",
+  "x_url": "https://twitter.com/ThePakDaily/status/2133476476716564958",
+  "ig_url": "https://www.instagram.com/p/DhCun1RFQJ2/"
  }
 ]
