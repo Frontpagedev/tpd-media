@@ -5110,5 +5110,22 @@
   "buffer_ig_story": "6b27e6fac7a6e541bd406832",
   "buffer_x": "6b27e704ba690c34a150fb32",
   "x_url": null
+ },
+ {
+  "date": "2026-12-20",
+  "run": "21:13 carousel",
+  "posted_ts": 1797783420,
+  "format": "carousel",
+  "story": "Lahore, two viral beating videos with arrests: Manawan couple beaten with sticks and iron rods, police say main suspect Umar (private-society security guard) arrested, raids for accomplices (Express + jano.pk, DIG Ops spokesman); Ghazi Abad cricket-ball beating, suspects Shahzad and Yasir arrested (Express + jano.pk)",
+  "topic": "crime/human",
+  "hook": "Two beatings caught on camera in Lahore, and police say they have made arrests in both.",
+  "seconds": null,
+  "source_account": "Express News (img.express.pk video + arrest photo)",
+  "source_heat": null,
+  "buffer_ig": "6b27ff65cdca2b4c2a97f63c",
+  "buffer_ig_story": null,
+  "buffer_x": null,
+  "x_url": null,
+  "note": "Buffer 30-day API limit hit after the IG post: no X post, no Story"
  }
 ]
