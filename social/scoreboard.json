@@ -5176,5 +5176,21 @@
   "buffer_ig": null,
   "buffer_x": null,
   "x_url": null
+ },
+ {
+  "date": "2026-12-21",
+  "run": "17:47 clip",
+  "posted_ts": null,
+  "status": "not_posted_buffer_limit",
+  "format": "clip",
+  "story": "Swat, Kalam: glacier slide at Lal Glacier near Mahodand Lake (Sun 20 Dec); 8 people rescued, Rescue 1122 and local volunteers recovered the bodies of the two missing on Mon 21 Dec, search ended; Kalam-Mahodand road blocked (ARY + 24NewsHD; Abb Takk agrees). Built from stills of Kamran Ali's night rescue video; supersedes the unposted 08:08 'everyone safe' carousel.",
+  "topic": "accident/human",
+  "hook": "Two people died in Sunday's glacier slide near Mahodand Lake in Kalam, Swat.",
+  "seconds": 14.6,
+  "source_account": "akamran111",
+  "source_heat": null,
+  "buffer_ig": null,
+  "buffer_x": null,
+  "x_url": null
  }
 ]
