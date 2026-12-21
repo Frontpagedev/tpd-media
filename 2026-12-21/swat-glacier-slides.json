@@ -1,22 +1,42 @@
 [
- {"img": "2026-12-21/swat-glacier-a.png", "fy": 0.5, "kick": "SWAT · KALAM",
+ {
+  "img": "2026-12-21/swat-glacier-a.png",
+  "fy": 0.5,
+  "kick": "SWAT · KALAM",
   "head": "A glacier fell on the road near Saifullah Lake, trapping tourists",
   "body": "It came down in the Ushu Baloga area of Kalam on Sunday. Rescue 1122 says about 12 people were caught in it.",
-  "credit": "Video: Kamran Ali (@akamran111) on X"},
- {"img": "2026-12-21/swat-glacier-b.png", "fy": 0.55, "kick": "THE RESCUE",
+  "credit": "Video: Kamran Ali (@akamran111) on X"
+ },
+ {
+  "img": "2026-12-21/swat-glacier-b.png",
+  "fy": 0.55,
+  "kick": "THE RESCUE",
   "head": "25 rescuers from three towns",
   "body": "Rescue 1122 teams from Kalam, Bahrain and Khwazakhela were sent to the site, the service said.",
-  "credit": "Video: Kamran Ali (@akamran111) on X"},
- {"img": "2026-12-21/swat-glacier-c.png", "fy": 0.5, "kick": "WHAT WE KNOW",
-  "head": "At least 8 brought out safe",
-  "body": "Rescue 1122 said on Sunday that eight people had been recovered and moved to a safe place. Later reports put the number higher.",
-  "credit": "Video: Kamran Ali (@akamran111) on X"},
- {"img": "2026-12-21/swat-glacier-d.png", "fy": 0.5, "kick": "WHAT WE DON'T KNOW",
-  "head": "Is everyone out?",
-  "body": "Overnight reports differ on whether anyone is still missing. Snow has also closed the Mahodand road. We will update when officials give a final count.",
-  "credit": "Video: Kamran Ali (@akamran111) on X"},
- {"img": "2026-12-21/swat-glacier-e.png", "fy": 0.45, "kick": "YOUR CALL",
+  "credit": "Video: Kamran Ali (@akamran111) on X"
+ },
+ {
+  "img": "2026-12-21/swat-glacier-c.png",
+  "fy": 0.5,
+  "kick": "THE OUTCOME",
+  "head": "Everyone was brought out safe",
+  "body": "Rescue 1122's director general said the operation at Ushu Baloga is complete and all those caught were evacuated. The district administration put the number at 11.",
+  "credit": "Video: Kamran Ali (@akamran111) on X"
+ },
+ {
+  "img": "2026-12-21/swat-glacier-d.png",
+  "fy": 0.5,
+  "kick": "THE ROAD",
+  "head": "The Kalam-Mahodand road is still closed",
+  "body": "The administration shut it after the glacier fall and heavy snow. Officials are telling visitors not to attempt the route without snow chains.",
+  "credit": "Video: Kamran Ali (@akamran111) on X"
+ },
+ {
+  "img": "2026-12-21/swat-glacier-e.png",
+  "fy": 0.45,
+  "kick": "YOUR CALL",
   "head": "Would you drive to Kalam in this snow?",
   "body": "Tell us in the comments.",
-  "credit": "Video: Kamran Ali (@akamran111) on X"}
+  "credit": "Video: Kamran Ali (@akamran111) on X"
+ }
 ]
