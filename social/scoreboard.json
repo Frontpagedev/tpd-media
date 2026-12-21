@@ -4580,7 +4580,7 @@
    "quotes": 0,
    "score": 12
   },
-  "x_checked_h": 78.6,
+  "x_checked_h": 83.2,
   "ig": {
    "views": 160,
    "likes": 2,
@@ -4608,14 +4608,14 @@
   "buffer_x": "6b24caca081fd37b14a584a3",
   "x_url": "https://twitter.com/ThePakDaily/status/2133803297936961722",
   "x": {
-   "views": 88,
+   "views": 89,
    "likes": 2,
    "reposts": 0,
    "replies": 0,
    "quotes": 0,
    "score": 2
   },
-  "x_checked_h": 75.9,
+  "x_checked_h": 80.5,
   "ig": {
    "views": 1012,
    "likes": 9,
@@ -4664,14 +4664,14 @@
   "buffer_x": "6b25030547b7af460676182f",
   "x_url": "https://x.com/ThePakDaily/status/2133863682387943650",
   "x": {
-   "views": 157586,
-   "likes": 260,
+   "views": 159758,
+   "likes": 264,
    "reposts": 15,
    "replies": 3,
    "quotes": 0,
-   "score": 296
+   "score": 300
   },
-  "x_checked_h": 71.9,
+  "x_checked_h": 76.5,
   "ig": {
    "views": 1765,
    "likes": 16,
@@ -4722,14 +4722,14 @@
   "buffer_x": "6b252d9c897aab219c5be2ed",
   "x_url": "https://twitter.com/ThePakDaily/status/2133909410304975003",
   "x": {
-   "views": 219,
+   "views": 220,
    "likes": 10,
    "reposts": 0,
    "replies": 0,
    "quotes": 0,
    "score": 10
   },
-  "x_checked_h": 68.9,
+  "x_checked_h": 73.5,
   "ig": {
    "views": 187,
    "likes": 6,
@@ -4760,7 +4760,7 @@
    "quotes": 0,
    "score": 8
   },
-  "x_checked_h": 65.5,
+  "x_checked_h": 70.1,
   "ig": {
    "views": 258,
    "likes": 1,
@@ -4792,7 +4792,7 @@
    "quotes": 0,
    "score": 9
   },
-  "x_checked_h": 54.6,
+  "x_checked_h": 59.1,
   "ig": {
    "views": 100,
    "likes": 2,
@@ -4816,14 +4816,14 @@
   "buffer_x": "6b261dcd87352906be03048b",
   "x_url": "https://twitter.com/ThePakDaily/status/2134167312353685729",
   "x": {
-   "views": 205,
+   "views": 207,
    "likes": 5,
    "reposts": 0,
    "replies": 0,
    "quotes": 0,
    "score": 5
   },
-  "x_checked_h": 51.8,
+  "x_checked_h": 56.4,
   "ig": {
    "views": 194,
    "likes": 3,
@@ -4869,14 +4869,14 @@
   "x_url": "https://twitter.com/ThePakDaily/status/2134226945046978594",
   "posted_hour_pkt": 14,
   "x": {
-   "views": 329,
+   "views": 331,
    "likes": 8,
    "reposts": 3,
    "replies": 0,
    "quotes": 0,
    "score": 14
   },
-  "x_checked_h": 47.9,
+  "x_checked_h": 52.4,
   "ig": {
    "views": 242,
    "likes": 2,
@@ -4922,14 +4922,14 @@
   "buffer_x": "6b267ee6d0c4ec9f2a5f7266",
   "x_url": "https://twitter.com/ThePakDaily/status/2134271572957384980",
   "x": {
-   "views": 1186,
+   "views": 1207,
    "likes": 23,
    "reposts": 8,
    "replies": 4,
    "quotes": 2,
    "score": 51
   },
-  "x_checked_h": 44.9,
+  "x_checked_h": 49.5,
   "ig": {
    "views": 38,
    "likes": 1,
@@ -4953,14 +4953,14 @@
   "buffer_x": "6b2697c4bd21f8f7dd243d88",
   "x_url": "https://twitter.com/ThePakDaily/status/2134298280221696430",
   "x": {
-   "views": 354,
+   "views": 359,
    "likes": 10,
    "reposts": 0,
    "replies": 0,
    "quotes": 0,
    "score": 10
   },
-  "x_checked_h": 43.1,
+  "x_checked_h": 47.7,
   "ig": {
    "views": 0,
    "likes": 0,
@@ -5006,14 +5006,14 @@
   "buffer_x": "6b2747bc8853afb10b033766",
   "x_url": "https://x.com/ThePakDaily/status/2134487207079465287",
   "x": {
-   "views": 297,
+   "views": 298,
    "likes": 8,
    "reposts": 0,
    "replies": 0,
    "quotes": 0,
    "score": 8
   },
-  "x_checked_h": 30.6
+  "x_checked_h": 35.2
  },
  {
   "date": "2026-12-20",
@@ -5188,6 +5188,21 @@
   "hook": "Two people died in Sunday's glacier slide near Mahodand Lake in Kalam, Swat.",
   "seconds": 14.6,
   "source_account": "akamran111",
+  "source_heat": null,
+  "buffer_ig": null,
+  "buffer_x": null,
+  "x_url": null
+ },
+ {
+  "date": "2026-12-21",
+  "run": "19:23 evening",
+  "posted_ts": null,
+  "format": "video",
+  "story": "Sheikhupura, Ahmadpura (Tahir Siddiqui Road): tuition centre roof collapses Mon 21 Dec; 4 children and a female teacher dead, up to 15 inside, one child on ventilator, no official cause yet (24NewsHD + Daily Pakistan; Pakistan Observer, Samaa agree). NOT POSTED: Buffer locked; pending/2026-12-21-1923.md",
+  "topic": "accident",
+  "hook": "Four children and their teacher were killed when the roof of a tuition centre collapsed in Sheikhupura on Monday.",
+  "seconds": 57.6,
+  "source_account": "Daily Pakistan / Pakistan Observer photos",
   "source_heat": null,
   "buffer_ig": null,
   "buffer_x": null,
