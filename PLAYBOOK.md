@@ -1,3 +1,5 @@
+> **Read first: the BUFFER BUDGET RULE of 21 December 2026 at the top of SOCIAL_MANAGER.md.** Only `create_post`, at most 3 per run; no `list_channels`, no `list_posts`; stop on 429.
+
 # The Pakistan Daily: daily social loop
 
 **Read `SOCIAL_MANAGER.md` first: it sets the four daily runs, the chain of command (Fable 5.2 directs, Opus and Sonnet do delegated work), the growth goal and the learning loop, and wins where this file differs.** This file holds the format specs and standing rules.

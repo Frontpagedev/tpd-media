@@ -17,6 +17,30 @@ schedule, the chain of command, the story choice and the learning loop, and wins
 | 13:13 and 21:13 carousel, 16:13 single | A real-photo carousel, or one real-photo post or short real clip | At once |
 | 19:23 evening | The day's produced video, on the story travelling hardest right now | As soon as ready, by 20:15 |
 
+## BUFFER BUDGET RULE, 21 December 2026 (editor's order; wins over everything, including the task prompts)
+Buffer allows 2,000 API calls per 30 days, shared by every Pakistan Daily task and the editor's own chat.
+On 20 December the allowance ran out and nothing could be posted for four days. To stay under about 55 calls
+a day, every scheduled run follows these rules, even where its prompt, this file or PLAYBOOK.md says otherwise:
+1. **The only Buffer call a run makes is `create_post`**: at most 3 per run (Instagram post or Reel, Instagram
+   Story, X), plus ONE retry if the Story returns "unknown error". Nothing else.
+2. **Do not call `list_channels`, `get_account`, `get_channel`, `get_post`, `edit_post` or `list_assets`.** The
+   channel IDs never change: Instagram `6b059ac98541f09ecb8a4615`, X `6b059c8f8541f09ecb8a6123`, organization
+   `6b0597292e5fe8a4a8ab0daf`. Posting to those exact IDs is the safety check. Ignore "call list_channels first".
+3. **Do not call `list_posts` to see what we posted.** Read `social/scoreboard.json` and `x_posted.json` instead.
+   The one exception: the 08:08 morning run may make ONE `list_posts` call with `includeMetrics: true` for the
+   numbers. No other run refreshes Instagram numbers from Buffer (section 1 step 2 is morning-only now);
+   `heat.py own` (X numbers, no Buffer) is still fine. Never backfill from Buffer.
+4. **Read the `rateLimit` in every Buffer reply.** The entry with the longest `resetSeconds` is the 30-day
+   allowance. If its `remaining` is under 120, this run posts nothing more through Buffer (the rest is kept for
+   the editor's own reports): follow rule 6.
+5. **On a 429 or "Too many requests": stop. No retry, no other Buffer call in this run.** If the reply says the
+   monthly or plan limit is hit, write `social/BUFFER_LOCKED.json` as `{"until": "<ISO time the limit resets>"}`.
+   At the start of every run, read that file: if `until` is in the future, make no Buffer call at all.
+6. **When Buffer cannot be used** (rule 4, rule 5 or the lock file): still make the piece, push the media, and
+   write the caption, the X text and the media links to `social/pending/<date>-<slot>.md`. Send the editor ONE
+   short message with those links so it can be posted by hand or through his browser. Do not send repeated alerts.
+7. Never buy Buffer credits or a plan (free tools only), and never use Zapier for The Pakistan Daily.
+
 ## EDITOR'S STANDING ORDER, 10 December 2026 (wins over everything below and in PLAYBOOK.md)
 Reach has collapsed because we post simple animations and text cards with no real pictures, on stories chosen
 for being safe rather than for being watched. From now on:
