@@ -4573,14 +4573,14 @@
   "buffer_x": "6b24a4bd1944729d88a60fcb",
   "x_url": "https://twitter.com/ThePakDaily/status/2133762434494079395",
   "x": {
-   "views": 255,
+   "views": 256,
    "likes": 12,
    "reposts": 0,
    "replies": 0,
    "quotes": 0,
    "score": 12
   },
-  "x_checked_h": 71.9,
+  "x_checked_h": 78.6,
   "ig": {
    "views": 160,
    "likes": 2,
@@ -4615,7 +4615,7 @@
    "quotes": 0,
    "score": 2
   },
-  "x_checked_h": 69.2,
+  "x_checked_h": 75.9,
   "ig": {
    "views": 1012,
    "likes": 9,
@@ -4664,14 +4664,14 @@
   "buffer_x": "6b25030547b7af460676182f",
   "x_url": "https://x.com/ThePakDaily/status/2133863682387943650",
   "x": {
-   "views": 154487,
-   "likes": 252,
+   "views": 157586,
+   "likes": 260,
    "reposts": 15,
    "replies": 3,
    "quotes": 0,
-   "score": 288
+   "score": 296
   },
-  "x_checked_h": 65.2,
+  "x_checked_h": 71.9,
   "ig": {
    "views": 1765,
    "likes": 16,
@@ -4722,14 +4722,14 @@
   "buffer_x": "6b252d9c897aab219c5be2ed",
   "x_url": "https://twitter.com/ThePakDaily/status/2133909410304975003",
   "x": {
-   "views": 217,
+   "views": 219,
    "likes": 10,
    "reposts": 0,
    "replies": 0,
    "quotes": 0,
    "score": 10
   },
-  "x_checked_h": 62.2,
+  "x_checked_h": 68.9,
   "ig": {
    "views": 187,
    "likes": 6,
@@ -4760,7 +4760,7 @@
    "quotes": 0,
    "score": 8
   },
-  "x_checked_h": 58.8,
+  "x_checked_h": 65.5,
   "ig": {
    "views": 258,
    "likes": 1,
@@ -4785,14 +4785,14 @@
   "x_url": "https://twitter.com/ThePakDaily/status/2134125469389775269",
   "posted_hour_pkt": 8,
   "x": {
-   "views": 224,
+   "views": 225,
    "likes": 9,
    "reposts": 0,
    "replies": 0,
    "quotes": 0,
    "score": 9
   },
-  "x_checked_h": 47.9,
+  "x_checked_h": 54.6,
   "ig": {
    "views": 100,
    "likes": 2,
@@ -4816,14 +4816,14 @@
   "buffer_x": "6b261dcd87352906be03048b",
   "x_url": "https://twitter.com/ThePakDaily/status/2134167312353685729",
   "x": {
-   "views": 199,
+   "views": 205,
    "likes": 5,
    "reposts": 0,
    "replies": 0,
    "quotes": 0,
    "score": 5
   },
-  "x_checked_h": 45.1,
+  "x_checked_h": 51.8,
   "ig": {
    "views": 194,
    "likes": 3,
@@ -4869,14 +4869,14 @@
   "x_url": "https://twitter.com/ThePakDaily/status/2134226945046978594",
   "posted_hour_pkt": 14,
   "x": {
-   "views": 322,
-   "likes": 7,
+   "views": 329,
+   "likes": 8,
    "reposts": 3,
    "replies": 0,
    "quotes": 0,
-   "score": 13
+   "score": 14
   },
-  "x_checked_h": 41.2,
+  "x_checked_h": 47.9,
   "ig": {
    "views": 242,
    "likes": 2,
@@ -4922,14 +4922,14 @@
   "buffer_x": "6b267ee6d0c4ec9f2a5f7266",
   "x_url": "https://twitter.com/ThePakDaily/status/2134271572957384980",
   "x": {
-   "views": 1150,
-   "likes": 20,
+   "views": 1186,
+   "likes": 23,
    "reposts": 8,
-   "replies": 3,
+   "replies": 4,
    "quotes": 2,
-   "score": 46
+   "score": 51
   },
-  "x_checked_h": 38.2,
+  "x_checked_h": 44.9,
   "ig": {
    "views": 38,
    "likes": 1,
@@ -4953,14 +4953,14 @@
   "buffer_x": "6b2697c4bd21f8f7dd243d88",
   "x_url": "https://twitter.com/ThePakDaily/status/2134298280221696430",
   "x": {
-   "views": 345,
-   "likes": 7,
+   "views": 354,
+   "likes": 10,
    "reposts": 0,
    "replies": 0,
    "quotes": 0,
-   "score": 7
+   "score": 10
   },
-  "x_checked_h": 36.4,
+  "x_checked_h": 43.1,
   "ig": {
    "views": 0,
    "likes": 0,
@@ -5006,14 +5006,14 @@
   "buffer_x": "6b2747bc8853afb10b033766",
   "x_url": "https://x.com/ThePakDaily/status/2134487207079465287",
   "x": {
-   "views": 288,
-   "likes": 5,
+   "views": 297,
+   "likes": 8,
    "reposts": 0,
    "replies": 0,
    "quotes": 0,
-   "score": 5
+   "score": 8
   },
-  "x_checked_h": 23.9
+  "x_checked_h": 30.6
  },
  {
   "date": "2026-12-20",
@@ -5141,6 +5141,22 @@
   "source_account": "akamran111",
   "source_heat": null,
   "source_views": 2327,
+  "buffer_ig": null,
+  "buffer_x": null,
+  "x_url": null
+ },
+ {
+  "date": "2026-12-21",
+  "run": "14:47 clip",
+  "posted_ts": null,
+  "status": "not_posted_buffer_limit",
+  "format": "clip",
+  "story": "Pakistan women win maiden ODI series in West Indies, 2-1; beat WI by 46 runs in 3rd ODI at Windsor Park, Dominica (Sun 20 Dec), defending 209, spinners took all 10, WI 163 all out; Umm-e-Hani 4-21 (career best), Tuba Hassan 3-44; Pakistan second in ICC Women's Championship (Geo + Aaj English; Dawn)",
+  "topic": "sport/cricket",
+  "hook": "Pakistan's women have won their first ODI series in the West Indies",
+  "seconds": 10.6,
+  "source_account": "PCB (photo via Aaj/Geo)",
+  "source_heat": null,
   "buffer_ig": null,
   "buffer_x": null,
   "x_url": null
