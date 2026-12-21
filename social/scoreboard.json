@@ -5160,5 +5160,21 @@
   "buffer_ig": null,
   "buffer_x": null,
   "x_url": null
+ },
+ {
+  "date": "2026-12-21",
+  "run": "16:13 single",
+  "posted_ts": null,
+  "status": "not_posted_buffer_limit",
+  "format": "single",
+  "story": "Lower Kohistan, Ganga Conservancy (Dubair Valley): Pakistani national Syed Muhammad Murtaza Zaidi hunts 42-inch Kashmir markhor for $11,550 (~Rs3.33m), 80% to local communities, 20% govt (KP Wildlife via Dunya + Daily Pakistan). Contrast: American Brian Paul Austin's Toshi Shasha, Chitral permit $320,600 (ARY + Pakistan Observer). 'First Pakistani' claim left out (Daily Pakistan only).",
+  "topic": "wildlife/human",
+  "hook": "A Pakistani hunter paid $11,550 to hunt a Kashmir markhor. Earlier this month, an American paid $320,600 for one.",
+  "seconds": null,
+  "source_account": "Daily Pakistan (photo); markhor topic: @CNNnews18 263k views, @rubabbx 125k views",
+  "source_heat": 4.6,
+  "buffer_ig": null,
+  "buffer_x": null,
+  "x_url": null
  }
 ]
