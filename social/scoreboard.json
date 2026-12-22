@@ -5267,5 +5267,21 @@
   "buffer_ig": null,
   "buffer_x": null,
   "x_url": null
+ },
+ {
+  "date": "2026-12-22",
+  "run": "16:13 single",
+  "posted_ts": null,
+  "format": "single",
+  "story": "Reko Diq: Barrick force majeure notice (dated 18 Dec) after the 4 Dec attack that killed nine; all operations suspended; Talal Chaudhry on Geo: halt temporary, work to resume in coming days; OGDCL PSX filing",
+  "topic": "economy/security",
+  "hook": "All work at Reko Diq, one of the world's largest undeveloped copper-gold deposits, remains suspended",
+  "seconds": null,
+  "source_account": "Reuters via Geo News",
+  "source_heat": null,
+  "buffer_ig": null,
+  "buffer_x": null,
+  "x_url": null,
+  "status": "not posted: Buffer lock; social/pending/2026-12-22-1613.md"
  }
 ]
