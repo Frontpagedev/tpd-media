@@ -4760,7 +4760,7 @@
    "quotes": 0,
    "score": 8
   },
-  "x_checked_h": 92.5,
+  "x_checked_h": 94.1,
   "ig": {
    "views": 258,
    "likes": 1,
@@ -4792,7 +4792,7 @@
    "quotes": 0,
    "score": 9
   },
-  "x_checked_h": 81.6,
+  "x_checked_h": 83.1,
   "ig": {
    "views": 100,
    "likes": 2,
@@ -4823,7 +4823,7 @@
    "quotes": 0,
    "score": 5
   },
-  "x_checked_h": 78.8,
+  "x_checked_h": 80.4,
   "ig": {
    "views": 194,
    "likes": 3,
@@ -4876,7 +4876,7 @@
    "quotes": 0,
    "score": 14
   },
-  "x_checked_h": 74.9,
+  "x_checked_h": 76.4,
   "ig": {
    "views": 242,
    "likes": 2,
@@ -4922,14 +4922,14 @@
   "buffer_x": "6b267ee6d0c4ec9f2a5f7266",
   "x_url": "https://twitter.com/ThePakDaily/status/2134271572957384980",
   "x": {
-   "views": 1257,
+   "views": 1259,
    "likes": 23,
    "reposts": 8,
    "replies": 4,
    "quotes": 2,
    "score": 51
   },
-  "x_checked_h": 71.9,
+  "x_checked_h": 73.5,
   "ig": {
    "views": 38,
    "likes": 1,
@@ -4953,14 +4953,14 @@
   "buffer_x": "6b2697c4bd21f8f7dd243d88",
   "x_url": "https://twitter.com/ThePakDaily/status/2134298280221696430",
   "x": {
-   "views": 365,
+   "views": 367,
    "likes": 10,
    "reposts": 0,
    "replies": 0,
    "quotes": 0,
    "score": 10
   },
-  "x_checked_h": 70.1,
+  "x_checked_h": 71.7,
   "ig": {
    "views": 0,
    "likes": 0,
@@ -5013,7 +5013,7 @@
    "quotes": 0,
    "score": 8
   },
-  "x_checked_h": 57.6
+  "x_checked_h": 59.2
  },
  {
   "date": "2026-12-20",
@@ -5299,5 +5299,21 @@
   "buffer_x": null,
   "x_url": null,
   "status": "not posted: Buffer lock; social/pending/2026-12-22-1747.md"
+ },
+ {
+  "date": "2026-12-22",
+  "run": "19:23 evening",
+  "posted_ts": null,
+  "format": "video",
+  "story": "Steve Smith agrees three-year Multan Sultans deal for PSL 2027-2029, reported A$4.5m (7NEWS Tom Morris; Dawn citing franchise sources; Express, Daily Pakistan agree); Travis Head reportedly offered record deal from 2028; no official announcement yet",
+  "topic": "cricket/PSL",
+  "hook": "Steve Smith has agreed a three-year deal to keep playing for Multan Sultans, covering PSL 2027, 2028 and 2029.",
+  "seconds": 62.4,
+  "source_account": "@tommorris32 (7NEWS) on X",
+  "source_heat": "186,036 views, 2,558 likes, 259 reposts in ~9 h",
+  "buffer_ig": null,
+  "buffer_x": null,
+  "x_url": null,
+  "status": "not posted: Buffer lock; social/pending/2026-12-22-1923.md"
  }
 ]
