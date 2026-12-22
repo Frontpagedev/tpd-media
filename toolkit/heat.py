@@ -56,7 +56,7 @@ def main():
         print(f"refreshed {n} of {len(board)} posts")
     elif cmd == "top":
         days = float(sys.argv[2]) if len(sys.argv) > 2 else 7
-        rows = [p for p in load() if time.time() - p.get("posted_ts", 0) < days * 86400]
+        rows = [p for p in load() if time.time() - (p.get("posted_ts") or 0) < days * 86400]
         total = lambda p: (p.get("x") or {}).get("score", 0) + (p.get("ig") or {}).get("score", 0)
         rows.sort(key=lambda p: -total(p))
         for p in rows:
