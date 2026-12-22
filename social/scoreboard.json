@@ -4664,14 +4664,14 @@
   "buffer_x": "6b25030547b7af460676182f",
   "x_url": "https://x.com/ThePakDaily/status/2133863682387943650",
   "x": {
-   "views": 168807,
-   "likes": 280,
+   "views": 170146,
+   "likes": 282,
    "reposts": 16,
    "replies": 3,
    "quotes": 0,
-   "score": 318
+   "score": 320
   },
-  "x_checked_h": 91.9,
+  "x_checked_h": 95.9,
   "ig": {
    "views": 1765,
    "likes": 16,
@@ -4729,7 +4729,7 @@
    "quotes": 0,
    "score": 10
   },
-  "x_checked_h": 88.9,
+  "x_checked_h": 92.9,
   "ig": {
    "views": 187,
    "likes": 6,
@@ -4760,7 +4760,7 @@
    "quotes": 0,
    "score": 8
   },
-  "x_checked_h": 85.5,
+  "x_checked_h": 89.5,
   "ig": {
    "views": 258,
    "likes": 1,
@@ -4792,7 +4792,7 @@
    "quotes": 0,
    "score": 9
   },
-  "x_checked_h": 74.6,
+  "x_checked_h": 78.6,
   "ig": {
    "views": 100,
    "likes": 2,
@@ -4816,14 +4816,14 @@
   "buffer_x": "6b261dcd87352906be03048b",
   "x_url": "https://twitter.com/ThePakDaily/status/2134167312353685729",
   "x": {
-   "views": 208,
+   "views": 209,
    "likes": 5,
    "reposts": 0,
    "replies": 0,
    "quotes": 0,
    "score": 5
   },
-  "x_checked_h": 71.8,
+  "x_checked_h": 75.8,
   "ig": {
    "views": 194,
    "likes": 3,
@@ -4869,14 +4869,14 @@
   "x_url": "https://twitter.com/ThePakDaily/status/2134226945046978594",
   "posted_hour_pkt": 14,
   "x": {
-   "views": 337,
+   "views": 340,
    "likes": 8,
    "reposts": 3,
    "replies": 0,
    "quotes": 0,
    "score": 14
   },
-  "x_checked_h": 67.9,
+  "x_checked_h": 71.9,
   "ig": {
    "views": 242,
    "likes": 2,
@@ -4922,14 +4922,14 @@
   "buffer_x": "6b267ee6d0c4ec9f2a5f7266",
   "x_url": "https://twitter.com/ThePakDaily/status/2134271572957384980",
   "x": {
-   "views": 1249,
+   "views": 1253,
    "likes": 23,
    "reposts": 8,
    "replies": 4,
    "quotes": 2,
    "score": 51
   },
-  "x_checked_h": 64.9,
+  "x_checked_h": 68.9,
   "ig": {
    "views": 38,
    "likes": 1,
@@ -4960,7 +4960,7 @@
    "quotes": 0,
    "score": 10
   },
-  "x_checked_h": 63.1,
+  "x_checked_h": 67.1,
   "ig": {
    "views": 0,
    "likes": 0,
@@ -5013,7 +5013,7 @@
    "quotes": 0,
    "score": 8
   },
-  "x_checked_h": 50.6
+  "x_checked_h": 54.6
  },
  {
   "date": "2026-12-20",
@@ -5248,6 +5248,21 @@
   "hook": "Rescue 1122 workers dug through the rubble after the roof of a tuition centre in Sheikhupura caved in on Monday, killing four children and their teacher.",
   "seconds": 72.6,
   "source_account": "ARYNEWSOFFICIAL",
+  "source_heat": 0.1,
+  "buffer_ig": null,
+  "buffer_x": null,
+  "x_url": null
+ },
+ {
+  "date": "2026-12-22",
+  "run": "14:47",
+  "posted_ts": null,
+  "format": "clip",
+  "story": "Lahore, Shahdara Town police station: the viral video itself of Naseebo Lal singing 'Kadi Te Hans Bol Ve' beside her husband; husband and son held over a Shahdara firing incident; police act against the officer involved (NOT POSTED, Buffer lock)",
+  "topic": "viral/police",
+  "hook": "Naseebo Lal sang one of her best-loved songs inside a Lahore police station, sitting beside her husband.",
+  "seconds": 48.6,
+  "source_account": "farhanfak",
   "source_heat": 0.1,
   "buffer_ig": null,
   "buffer_x": null,
