@@ -5315,5 +5315,22 @@
   "buffer_x": null,
   "x_url": null,
   "status": "not posted: Buffer lock; social/pending/2026-12-22-1923.md"
+ },
+ {
+  "date": "2026-12-22",
+  "run": "21:13 carousel",
+  "posted_ts": null,
+  "format": "carousel",
+  "story": "Punjab sugar standoff ends: mills agree to resume crushing after Punjab notifies cane minimum Rs400-425 per 40 kg (Daily Pakistan + 24NewsHD; Samaa, Pakistan Times agree)",
+  "topic": "economy/farmers",
+  "hook": "Punjab's sugar mills have agreed to start crushing cane again after the provincial government issued a new minimum price of Rs400 to Rs425 per 40 kg",
+  "seconds": null,
+  "source_account": "24NewsHD, Daily Pakistan",
+  "source_heat": null,
+  "buffer_ig": null,
+  "buffer_x": null,
+  "x_url": null,
+  "status": "pending: Buffer locked",
+  "pending": "social/pending/2026-12-22-2113.md"
  }
 ]
