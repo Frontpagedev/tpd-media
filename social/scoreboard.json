@@ -1,23 +1,5 @@
 [
  {
-  "date": "2026-11-16",
-  "run": "backfill",
-  "posted_ts": 1794818947,
-  "posted_hour_pkt": 13,
-  "format": "video",
-  "story": "D-8 Secretary-General Amb. Sohail Mahmood joined 102 leaders from 95 countries at the Antalya Leaders’ Summit, calling for accessible climate finance, technolog",
-  "topic": "diplomacy/D-8",
-  "hook": "D-8 Secretary-General Amb. Sohail Mahmood joined 102 leaders from 95 countries at the Antalya Leaders’ Summit, calling for accessible climat",
-  "buffer_ig": "6b059acc432c6e55b17e56cd",
-  "ig": {
-   "views": 143,
-   "reach": 113,
-   "likes": 1,
-   "comments": 0,
-   "score": 1
-  }
- },
- {
   "date": "2026-11-17",
   "run": "backfill",
   "posted_ts": 1794907509,
@@ -4924,7 +4906,7 @@
    "quotes": 0,
    "score": 10
   },
-  "x_checked_h": 94.1,
+  "x_checked_h": 95.7,
   "ig": {
    "views": 0,
    "likes": 0,
@@ -4977,7 +4959,7 @@
    "quotes": 0,
    "score": 8
   },
-  "x_checked_h": 81.6
+  "x_checked_h": 83.2
  },
  {
   "date": "2026-12-20",
@@ -5387,6 +5369,21 @@
   "seconds": 8.5,
   "source_account": "@TararAttaullah",
   "source_heat": "70.2k views, 980 likes, 330 reposts in ~5 h",
+  "buffer_ig": null,
+  "buffer_x": null,
+  "x_url": null
+ },
+ {
+  "date": "2026-12-23",
+  "run": "19:23",
+  "posted_ts": null,
+  "format": "video",
+  "story": "Islamabad IG confirms JUI-F's Abdul Ghafoor Haideri held under 3-MPO after NA protest and Speaker's earlier denial; JUI-F protest 25 Dec; ATC extends remand of Mufti Awais (Dawn + Express; Dunya for remand) (NOT POSTED, Buffer lock; pending/2026-12-23-1923.md)",
+  "topic": "politics",
+  "hook": "Islamabad's police chief has confirmed it: JUI-F secretary general Maulana Abdul Ghafoor Haideri is in preventive custody under Section 3 of the MPO.",
+  "seconds": 74.6,
+  "source_account": "Express News / JUI-F video; Bilawal Bhutto Zardari on X",
+  "source_heat": "Bilawal post ~70k views, 1.7k likes (from 14:47 run)",
   "buffer_ig": null,
   "buffer_x": null,
   "x_url": null
