@@ -1,0 +1,36 @@
+[
+ {
+  "img": "2026-12-23/fog-nhmp-dunya-photo.jpg",
+  "fy": 0.45,
+  "kick": "DENSE FOG · WEDNESDAY 23 DEC",
+  "head": "Fog shuts motorway sections in Punjab, M-11 included",
+  "body": "Motorway Police say the closures are to protect lives in poor visibility.",
+  "credit": "Photo: Dunya News"
+ },
+ {
+  "img": "2026-12-23/fog-road-express-photo.jpg",
+  "fy": 0.55,
+  "kick": "WHAT POLICE ADVISE",
+  "head": "Skip any trip you don't need",
+  "body": "If you must travel, go between 10am and 6pm, when visibility is usually better: Syed Imran Ahmed, Motorway Police Central Region spokesperson.",
+  "credit": "Photo: Express News"
+ },
+ {
+  "img": "2026-12-23/fog-road-express-photo.jpg",
+  "fy": 0.25,
+  "kick": "IF YOU ARE ON THE ROAD",
+  "head": "Slow down. Keep your distance.",
+  "body": "Stay in your lane. No needless overtaking, no sudden braking.",
+  "credit": "Photo: Express News",
+  "contain": true
+ },
+ {
+  "img": "2026-12-23/fog-nhmp-dunya-photo.jpg",
+  "fy": 0.3,
+  "contain": true,
+  "kick": "WHAT WE DON'T KNOW YET",
+  "head": "When the closed sections reopen",
+  "body": "Check Motorway Police updates before you set out, and follow us for the latest.",
+  "credit": "Photo: Dunya News"
+ }
+]
