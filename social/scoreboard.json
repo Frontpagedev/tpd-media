@@ -1,23 +1,5 @@
 [
  {
-  "date": "2026-11-14",
-  "run": "backfill",
-  "posted_ts": 1794652304,
-  "posted_hour_pkt": 15,
-  "format": "video",
-  "story": "Should Pakistan be cut into more provinces? 🇵🇰 “Sindh is our mother, and it will not be divided.” That was Faryal Talpur in the Sindh Assembly, and the PPP isn’",
-  "topic": "politics/provinces",
-  "hook": "Should Pakistan be cut into more provinces? 🇵🇰",
-  "buffer_ig": "6b059acc432c6e55b17e56bb",
-  "ig": {
-   "views": 1824,
-   "reach": 1545,
-   "likes": 14,
-   "comments": 5,
-   "score": 24
-  }
- },
- {
   "date": "2026-11-15",
   "run": "backfill",
   "posted_ts": 1794749585,
@@ -5393,6 +5375,21 @@
   "seconds": 118.6,
   "source_account": "Express News (express.pk video)",
   "source_heat": "top story on Express Urdu, Dunya and Daily Pakistan latest pages; arrest video plus Bilawal, Gohar and PPP reaction stories (no X numbers taken)",
+  "buffer_ig": null,
+  "buffer_x": null,
+  "x_url": null
+ },
+ {
+  "date": "2026-12-23",
+  "run": "16:13 single",
+  "posted_ts": null,
+  "format": "single",
+  "story": "Mayfung winter festival in Skardu, Baltistan: torches, bonfires and dancing in the snow on the year's longest night (Arab News/AFP + WE News) (NOT POSTED, Buffer lock)",
+  "topic": "culture",
+  "hook": "Torches in the snow: as snow fell over Skardu, residents of Baltistan carried flaming wooden torches",
+  "seconds": null,
+  "source_account": "AFP via Arab News (photo); WE News",
+  "source_heat": "AFP wire story carried by Arab News 21 Dec; WE News photo report 22 Dec (no X numbers taken)",
   "buffer_ig": null,
   "buffer_x": null,
   "x_url": null
