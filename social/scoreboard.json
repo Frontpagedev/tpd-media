@@ -4869,14 +4869,14 @@
   "x_url": "https://twitter.com/ThePakDaily/status/2134226945046978594",
   "posted_hour_pkt": 14,
   "x": {
-   "views": 347,
+   "views": 348,
    "likes": 8,
    "reposts": 3,
    "replies": 0,
    "quotes": 0,
    "score": 14
   },
-  "x_checked_h": 91.9,
+  "x_checked_h": 95.9,
   "ig": {
    "views": 242,
    "likes": 2,
@@ -4922,14 +4922,14 @@
   "buffer_x": "6b267ee6d0c4ec9f2a5f7266",
   "x_url": "https://twitter.com/ThePakDaily/status/2134271572957384980",
   "x": {
-   "views": 1426,
+   "views": 1482,
    "likes": 23,
    "reposts": 8,
    "replies": 4,
    "quotes": 2,
    "score": 51
   },
-  "x_checked_h": 88.9,
+  "x_checked_h": 92.9,
   "ig": {
    "views": 38,
    "likes": 1,
@@ -4960,7 +4960,7 @@
    "quotes": 0,
    "score": 10
   },
-  "x_checked_h": 87.1,
+  "x_checked_h": 91.1,
   "ig": {
    "views": 0,
    "likes": 0,
@@ -5013,7 +5013,7 @@
    "quotes": 0,
    "score": 8
   },
-  "x_checked_h": 74.6
+  "x_checked_h": 78.6
  },
  {
   "date": "2026-12-20",
@@ -5378,6 +5378,21 @@
   "seconds": null,
   "source_account": "@TararAttaullah",
   "source_heat": "15,213 views, 375 likes, 154 reposts in ~70 min",
+  "buffer_ig": null,
+  "buffer_x": null,
+  "x_url": null
+ },
+ {
+  "date": "2026-12-23",
+  "run": "14:47 clip",
+  "posted_ts": null,
+  "format": "clip",
+  "story": "JUI-F secretary general Abdul Ghafoor Haideri detained in Islamabad under 3 MPO, taken to I-9 police station (police/JUI-F sources, Express + Dunya); NA Speaker Ayaz Sadiq says he was not arrested; video from inside his car as he is stopped (NOT POSTED, Buffer lock)",
+  "topic": "politics",
+  "hook": "JUI-F secretary general Maulana Abdul Ghafoor Haideri was detained in Islamabad on Wednesday under Section 3 of the Maintenance of Public Or",
+  "seconds": 118.6,
+  "source_account": "Express News (express.pk video)",
+  "source_heat": "top story on Express Urdu, Dunya and Daily Pakistan latest pages; arrest video plus Bilawal, Gohar and PPP reaction stories (no X numbers taken)",
   "buffer_ig": null,
   "buffer_x": null,
   "x_url": null
