@@ -1,0 +1,43 @@
+[
+ {
+  "img": "paktika-blast.png",
+  "kick": "PAKTIKA, AFGHANISTAN \u00b7 23 DEC",
+  "head": "Pakistan strikes militant camps inside Afghanistan",
+  "body": "Information Minister Attaullah Tarar released this strike footage on X this morning.",
+  "credit": "Video: @TararAttaullah on X",
+  "fy": 0.5
+ },
+ {
+  "img": "paktika-impact.png",
+  "fy": 0.5,
+  "kick": "WHAT PAKISTAN SAYS",
+  "head": "19 killed, including wanted commanders",
+  "body": "Tarar says over a dozen were killed; initial reports put the toll at 19, from Fitna al-Khawarij.",
+  "credit": "Video: @TararAttaullah on X"
+ },
+ {
+  "img": "paktika-before-full.png",
+  "fy": 0.5,
+  "kick": "THE TARGETS",
+  "head": "Two hideouts, including 'Rehman Markaz'",
+  "body": "Weapons and ammunition stored there were destroyed, he says, adding that every precaution was taken to spare civilians.",
+  "credit": "Video: @TararAttaullah on X",
+  "contain": true
+ },
+ {
+  "img": "dunya-balochistan-file.jpg",
+  "fy": 0.45,
+  "kick": "SAME DAY, BALOCHISTAN",
+  "head": "20 more killed in Kech and Harnai",
+  "body": "ISPR says 5 died in Kech on 19 Dec and 15 in Harnai on 20-21 Dec; 7.55 tonnes of narcotics seized.",
+  "credit": "File photo: Dunya News"
+ },
+ {
+  "img": "paktika-smoke.png",
+  "fy": 0.5,
+  "kick": "WHAT WE DON'T KNOW",
+  "head": "No independent count yet",
+  "body": "Neither toll has been verified independently. Islamabad says Operation Ghazab lil Haq will go on 'at full pace'.",
+  "credit": "Video: @TararAttaullah on X"
+ }
+]
