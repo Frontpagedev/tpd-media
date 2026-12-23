@@ -5366,5 +5366,20 @@
   "x_url": null,
   "status": "pending: Buffer locked",
   "pending": "social/pending/2026-12-23-1047.md"
+ },
+ {
+  "date": "2026-12-23",
+  "run": "13:13 carousel",
+  "posted_ts": null,
+  "format": "carousel",
+  "story": "Pakistan strikes two Fitna al-Khawarij hideouts incl. Rehman Markaz in Paktika, Afghanistan; Tarar: initial reports 19 killed incl. wanted commanders; ISPR: 20 killed in Kech/Harnai, Balochistan (NOT POSTED, Buffer lock)",
+  "topic": "security",
+  "hook": "Pakistan says it has struck two militant hideouts in Afghanistan's Paktika province, and Information Minister Attaullah Tarar has released t",
+  "seconds": null,
+  "source_account": "@TararAttaullah",
+  "source_heat": "15,213 views, 375 likes, 154 reposts in ~70 min",
+  "buffer_ig": null,
+  "buffer_x": null,
+  "x_url": null
  }
 ]
