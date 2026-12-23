@@ -4823,7 +4823,7 @@
    "quotes": 0,
    "score": 5
   },
-  "x_checked_h": 93.2,
+  "x_checked_h": 95.8,
   "ig": {
    "views": 194,
    "likes": 3,
@@ -4876,7 +4876,7 @@
    "quotes": 0,
    "score": 14
   },
-  "x_checked_h": 89.2,
+  "x_checked_h": 91.9,
   "ig": {
    "views": 242,
    "likes": 2,
@@ -4922,14 +4922,14 @@
   "buffer_x": "6b267ee6d0c4ec9f2a5f7266",
   "x_url": "https://twitter.com/ThePakDaily/status/2134271572957384980",
   "x": {
-   "views": 1391,
+   "views": 1426,
    "likes": 23,
    "reposts": 8,
    "replies": 4,
    "quotes": 2,
    "score": 51
   },
-  "x_checked_h": 86.3,
+  "x_checked_h": 88.9,
   "ig": {
    "views": 38,
    "likes": 1,
@@ -4960,7 +4960,7 @@
    "quotes": 0,
    "score": 10
   },
-  "x_checked_h": 84.5,
+  "x_checked_h": 87.1,
   "ig": {
    "views": 0,
    "likes": 0,
@@ -5013,7 +5013,7 @@
    "quotes": 0,
    "score": 8
   },
-  "x_checked_h": 72.0
+  "x_checked_h": 74.6
  },
  {
   "date": "2026-12-20",
@@ -5349,5 +5349,22 @@
   "x_url": null,
   "status": "pending: Buffer locked",
   "pending": "social/pending/2026-12-23-0808.md"
+ },
+ {
+  "date": "2026-12-23",
+  "run": "10:47 clip",
+  "posted_ts": null,
+  "format": "clip",
+  "story": "PM Shehbaz Sharif to Pakistanis in Oman (Tue 22 Dec): Pakistan still trying to stop the Iran-US war; Hormuz shipping difficulties, firing resumed in Bab el-Mandeb; Islamabad MoU recalled (PMO video + Dunya)",
+  "topic": "diplomacy/Iran-US war",
+  "hook": "PM Shehbaz Sharif says Pakistan is still trying to stop the Iran-US war.",
+  "seconds": 122.5,
+  "source_account": "PakPMO",
+  "source_heat": 8.1,
+  "buffer_ig": null,
+  "buffer_x": null,
+  "x_url": null,
+  "status": "pending: Buffer locked",
+  "pending": "social/pending/2026-12-23-1047.md"
  }
 ]
