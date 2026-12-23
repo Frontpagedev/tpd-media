@@ -1,23 +1,5 @@
 [
  {
-  "date": "2026-11-15",
-  "run": "backfill",
-  "posted_ts": 1794749585,
-  "posted_hour_pkt": 18,
-  "format": "image",
-  "story": "Five men, one top spot. But who really holds the power? 👑 The Muslim 500 has ranked PM Shehbaz Sharif and Field Marshal Asim Munir No. 1 among the world’s most ",
-  "topic": "politics",
-  "hook": "Five men, one top spot. But who really holds the power? 👑",
-  "buffer_ig": "6b059acc432c6e55b17e56f9",
-  "ig": {
-   "views": 1775,
-   "reach": 1546,
-   "likes": 17,
-   "comments": 2,
-   "score": 21
-  }
- },
- {
   "date": "2026-11-16",
   "run": "backfill",
   "posted_ts": 1794818947,
@@ -4904,14 +4886,14 @@
   "buffer_x": "6b267ee6d0c4ec9f2a5f7266",
   "x_url": "https://twitter.com/ThePakDaily/status/2134271572957384980",
   "x": {
-   "views": 1482,
+   "views": 1521,
    "likes": 23,
    "reposts": 8,
    "replies": 4,
-   "quotes": 2,
-   "score": 51
+   "quotes": 3,
+   "score": 53
   },
-  "x_checked_h": 92.9,
+  "x_checked_h": 95.9,
   "ig": {
    "views": 38,
    "likes": 1,
@@ -4942,7 +4924,7 @@
    "quotes": 0,
    "score": 10
   },
-  "x_checked_h": 91.1,
+  "x_checked_h": 94.1,
   "ig": {
    "views": 0,
    "likes": 0,
@@ -4995,7 +4977,7 @@
    "quotes": 0,
    "score": 8
   },
-  "x_checked_h": 78.6
+  "x_checked_h": 81.6
  },
  {
   "date": "2026-12-20",
@@ -5390,6 +5372,21 @@
   "seconds": null,
   "source_account": "AFP via Arab News (photo); WE News",
   "source_heat": "AFP wire story carried by Arab News 21 Dec; WE News photo report 22 Dec (no X numbers taken)",
+  "buffer_ig": null,
+  "buffer_x": null,
+  "x_url": null
+ },
+ {
+  "date": "2026-12-23",
+  "run": "17:47",
+  "posted_ts": null,
+  "format": "clip",
+  "story": "Defence Minister Khawaja Asif outside Parliament House (Wed 23 Dec): terrorists will be hit wherever they are, even across the border; 19 killed in the Paktika strikes, operations will continue (Express + WE News + 24 News); Tarar's strike footage (NOT POSTED, Buffer lock; pending/2026-12-23-1747.md)",
+  "topic": "security",
+  "hook": "\"The blood of Pakistan's forces and civilians is not so cheap that anyone can come from across the border and spill it,\" Defence Minister Khawaja Asif said on Wednesday, after Pakistan struck militant hideouts in Paktika, Afghanistan.",
+  "seconds": 8.5,
+  "source_account": "@TararAttaullah",
+  "source_heat": "70.2k views, 980 likes, 330 reposts in ~5 h",
   "buffer_ig": null,
   "buffer_x": null,
   "x_url": null
