@@ -1,23 +1,5 @@
 [
  {
-  "date": "2026-11-20",
-  "run": "backfill",
-  "posted_ts": 1795185541,
-  "posted_hour_pkt": 19,
-  "format": "carousel",
-  "story": "“Ahmad knows everything I think and everything I say.” 👁️ A tweet by Hamza Azhar Salam on the political and tribal psychology of President Asif Ali Zardari, as ",
-  "topic": "politics/PTI",
-  "hook": "“Ahmad knows everything I think and everything I say.” 👁️",
-  "buffer_ig": "6b059acc432c6e55b17e56d5",
-  "ig": {
-   "views": 31643,
-   "reach": 18836,
-   "likes": 279,
-   "comments": 10,
-   "score": 299
-  }
- },
- {
   "date": "2026-11-22",
   "run": "backfill",
   "posted_ts": 1795335794,
@@ -5369,6 +5351,21 @@
   "seconds": 80.6,
   "source_account": "@NAofPakistan (NATV)",
   "source_heat": "NAofPakistan 1,331 views in 1.6 h (heat 2.5); Haideri on Dawn, Dunya, Nation, HUM, Daily Times latest pages",
+  "buffer_ig": null,
+  "buffer_x": null,
+  "x_url": null
+ },
+ {
+  "date": "2026-12-24",
+  "run": "16:13",
+  "posted_ts": null,
+  "format": "single",
+  "story": "Naseebo Lal breaks silence on Shahdara Town police station video: says no official asked her to sing, sang of her own free will on seeing husband and son well, police not at fault (Express News + 24 News + Pakistan Connect) (NOT POSTED, Buffer lock; pending/2026-12-24-1613.md)",
+  "topic": "viral/human",
+  "hook": "Folk singer Naseebo Lal says no police official asked her to sing.",
+  "seconds": null,
+  "source_account": "Pakistan Connect / Express News",
+  "source_heat": null,
   "buffer_ig": null,
   "buffer_x": null,
   "x_url": null
