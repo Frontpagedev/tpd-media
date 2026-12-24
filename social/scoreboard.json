@@ -1,23 +1,5 @@
 [
  {
-  "date": "2026-11-18",
-  "run": "backfill",
-  "posted_ts": 1795005218,
-  "posted_hour_pkt": 17,
-  "format": "video",
-  "story": "The Pakistan Daily’s Editor, Mr Hamza Azhar Salam spoke to India’s Major (R) Gaurav Arya about the debate on new provinces in Pakistan and other bilateral issue",
-  "topic": "India",
-  "hook": "The Pakistan Daily’s Editor, Mr Hamza Azhar Salam spoke to India’s Major (R) Gaurav Arya about the debate on new provinces in Pakistan and o",
-  "buffer_ig": "6b059acc432c6e55b17e56df",
-  "ig": {
-   "views": 831,
-   "reach": 690,
-   "likes": 4,
-   "comments": 0,
-   "score": 4
-  }
- },
- {
   "date": "2026-11-19",
   "run": "backfill",
   "posted_ts": 1795085862,
@@ -5378,6 +5360,21 @@
   "seconds": null,
   "source_account": "Dunya News / Daily Pakistan / Express News video",
   "source_heat": "running story: Bilawal post on Haideri ~70k views, 1.7k likes (23 Dec); production order was the overnight development on Express, Dunya, Daily Pakistan and 24 News latest pages (no fresh X numbers: X search returned only old posts)",
+  "buffer_ig": null,
+  "buffer_x": null,
+  "x_url": null
+ },
+ {
+  "date": "2026-12-24",
+  "run": "10:47 clip",
+  "posted_ts": null,
+  "format": "clip",
+  "story": "Karachi: Pakistan Rangers Sindh arrest 9 suspects from two alleged robbery gangs in Surjani Town and Baldia Town; 3 pistols, car, 2 motorcycles, 8 phones, cash recovered (Dunya News + Express News) (NOT POSTED, Buffer lock; pending/2026-12-24-1047.md)",
+  "topic": "crime",
+  "hook": "Nine suspects from two alleged robbery gangs have been arrested in Karachi, Pakistan Rangers Sindh said on Thursday.",
+  "seconds": 26.1,
+  "source_account": "Express News video (Rangers footage), Dunya News text",
+  "source_heat": "no X numbers: X search returned only old posts; story on Express video page and Dunya/Express latest pages",
   "buffer_ig": null,
   "buffer_x": null,
   "x_url": null
