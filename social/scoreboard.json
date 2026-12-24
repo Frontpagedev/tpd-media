@@ -1,23 +1,5 @@
 [
  {
-  "date": "2026-11-19",
-  "run": "backfill",
-  "posted_ts": 1795085862,
-  "posted_hour_pkt": 15,
-  "format": "image",
-  "story": "5 minutes instead of 18. That’s what speed changes. 🚀 The Pakistan Army has test-fired the Fatah-3 supersonic cruise missile. ISPR says it can strike long-range",
-  "topic": "defence",
-  "hook": "5 minutes instead of 18. That’s what speed changes. 🚀",
-  "buffer_ig": "6b059acc432c6e55b17e56c9",
-  "ig": {
-   "views": 1510,
-   "reach": 1282,
-   "likes": 22,
-   "comments": 1,
-   "score": 24
-  }
- },
- {
   "date": "2026-11-20",
   "run": "backfill",
   "posted_ts": 1795163268,
@@ -5375,6 +5357,21 @@
   "seconds": 26.1,
   "source_account": "Express News video (Rangers footage), Dunya News text",
   "source_heat": "no X numbers: X search returned only old posts; story on Express video page and Dunya/Express latest pages",
+  "buffer_ig": null,
+  "buffer_x": null,
+  "x_url": null
+ },
+ {
+  "date": "2026-12-24",
+  "run": "13:13 carousel",
+  "posted_ts": null,
+  "format": "carousel",
+  "story": "Khyber: bomb blast during funeral prayers in Qambar Khel, Bara; at least 14 killed, 20+ wounded (Express Tribune + Dunya News + 24 News + Daily Pakistan) (NOT POSTED, Buffer lock; pending/2026-12-24-1313.md)",
+  "topic": "terrorism/breaking",
+  "hook": "A bomb exploded during funeral prayers in Qambar Khel, in Bara tehsil of Khyber district, on Thursday, killing at least 14 people and wounding more than 20, police and officials said.",
+  "seconds": null,
+  "source_account": "Dunya News photo, Express Tribune photo",
+  "source_heat": "day's top story on every outlet latest page; PresOfPakistan condemnation 1,940 views in 0.5 h (heat 9.7)",
   "buffer_ig": null,
   "buffer_x": null,
   "x_url": null
