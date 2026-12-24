@@ -2,24 +2,6 @@
  {
   "date": "2026-11-18",
   "run": "backfill",
-  "posted_ts": 1794991792,
-  "posted_hour_pkt": 13,
-  "format": "video",
-  "story": "بلاول بمقابلہ اسٹیبلشمنٹ؟ 🔥 “اگر کل میرا سافٹ ویئر اپڈیٹ ہو جائے اور میں پارٹی کو سندھ کی تقسیم پر ووٹ دینے کا کہوں، تو میرے خلاف بغاوت ہو جائے گی۔” کراچی پریس ",
-  "topic": "politics/PPP",
-  "hook": "بلاول بمقابلہ اسٹیبلشمنٹ؟ 🔥",
-  "buffer_ig": "6b059acc432c6e55b17e56c5",
-  "ig": {
-   "views": 445,
-   "reach": 326,
-   "likes": 5,
-   "comments": 0,
-   "score": 5
-  }
- },
- {
-  "date": "2026-11-18",
-  "run": "backfill",
   "posted_ts": 1795005218,
   "posted_hour_pkt": 17,
   "format": "video",
@@ -4934,14 +4916,14 @@
   "buffer_x": "6b2747bc8853afb10b033766",
   "x_url": "https://x.com/ThePakDaily/status/2134487207079465287",
   "x": {
-   "views": 302,
+   "views": 303,
    "likes": 8,
    "reposts": 0,
    "replies": 0,
    "quotes": 0,
    "score": 8
   },
-  "x_checked_h": 83.2
+  "x_checked_h": 95.9
  },
  {
   "date": "2026-12-20",
@@ -5381,6 +5363,21 @@
   "seconds": null,
   "source_account": "Daily Pakistan photo",
   "source_heat": null,
+  "buffer_ig": null,
+  "buffer_x": null,
+  "x_url": null
+ },
+ {
+  "date": "2026-12-24",
+  "run": "08:08 morning",
+  "posted_ts": null,
+  "format": "carousel",
+  "story": "NA Speaker Ayaz Sadiq issues production orders for detained JUI-F secretary general Abdul Ghafoor Haideri, police told to bring him to Thursday's session; Speaker complained to Islamabad IG he was not informed (sources) (Daily Pakistan + 24 News + Dunya + Express) (NOT POSTED, Buffer lock; pending/2026-12-24-0808.md)",
+  "topic": "politics",
+  "hook": "National Assembly Speaker Ayaz Sadiq has ordered police to bring detained JUI-F leader Maulana Abdul Ghafoor Haideri to today's Assembly session.",
+  "seconds": null,
+  "source_account": "Dunya News / Daily Pakistan / Express News video",
+  "source_heat": "running story: Bilawal post on Haideri ~70k views, 1.7k likes (23 Dec); production order was the overnight development on Express, Dunya, Daily Pakistan and 24 News latest pages (no fresh X numbers: X search returned only old posts)",
   "buffer_ig": null,
   "buffer_x": null,
   "x_url": null

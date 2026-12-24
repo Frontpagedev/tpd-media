@@ -1,0 +1,43 @@
+[
+ {
+  "img": "2026-12-24/haideri-speaker-dunya-photo.jpg",
+  "fy": 0.4,
+  "kick": "NATIONAL ASSEMBLY · THURSDAY 24 DEC",
+  "head": "Speaker orders police to bring detained Haideri to the Assembly today",
+  "body": "Ayaz Sadiq signed production orders for the JUI-F leader on Wednesday night.",
+  "credit": "Photo: Dunya News"
+ },
+ {
+  "img": "2026-12-24/haideri-car-express-still.jpg",
+  "fy": 0.45,
+  "kick": "WEDNESDAY · ISLAMABAD",
+  "head": "Held under the public-order law",
+  "body": "In the House the Speaker said Haideri was not arrested. Within hours Islamabad's IG confirmed he was held under the MPO.",
+  "credit": "Video still: Express News"
+ },
+ {
+  "img": "2026-12-24/speaker-ayaz-sadiq-dailypakistan-photo.jpg",
+  "fy": 0.35,
+  "kick": "THE ORDER",
+  "head": "Production orders, signed by the Speaker",
+  "body": "The National Assembly Secretariat told police to bring Haideri to the session, Daily Pakistan and 24 News report.",
+  "credit": "Photo: Daily Pakistan"
+ },
+ {
+  "img": "2026-12-24/speaker-ayaz-sadiq-dailypakistan-photo.jpg",
+  "fy": 0.35,
+  "kick": "BEHIND CLOSED DOORS",
+  "head": "Speaker: my office was not told",
+  "body": "Ayaz Sadiq complained to the Islamabad IG that he was not informed before the arrest, sources told Dunya News and 24 News.",
+  "credit": "Photo: Daily Pakistan",
+  "contain": true
+ },
+ {
+  "img": "2026-12-24/haideri-speaker-dunya-photo.jpg",
+  "contain": true,
+  "kick": "WHAT WE DON'T KNOW YET",
+  "head": "Will Haideri be in the House today?",
+  "body": "Still open: whether police produce him at today's session, and how long his MPO detention will last.",
+  "credit": "Photo: Dunya News"
+ }
+]
