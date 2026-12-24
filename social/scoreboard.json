@@ -1,23 +1,5 @@
 [
  {
-  "date": "2026-11-22",
-  "run": "backfill",
-  "posted_ts": 1795335794,
-  "posted_hour_pkt": 13,
-  "format": "image",
-  "story": "Pakistan’s first minister in India since the May 2025 war. Federal Minister Dr Musadik Malik led Pakistan’s delegation at the first SCO Civilisational Dialogue ",
-  "topic": "India",
-  "hook": "Pakistan’s first minister in India since the May 2025 war.",
-  "buffer_ig": "6b059acc432c6e55b17e56ff",
-  "ig": {
-   "views": 1920,
-   "reach": 1687,
-   "likes": 60,
-   "comments": 0,
-   "score": 60
-  }
- },
- {
   "date": "2026-11-23",
   "run": "backfill",
   "posted_ts": 1795422868,
@@ -5365,6 +5347,21 @@
   "hook": "Folk singer Naseebo Lal says no police official asked her to sing.",
   "seconds": null,
   "source_account": "Pakistan Connect / Express News",
+  "source_heat": null,
+  "buffer_ig": null,
+  "buffer_x": null,
+  "x_url": null
+ },
+ {
+  "date": "2026-12-24",
+  "run": "17:47 clip",
+  "posted_ts": 1798116948,
+  "format": "clip",
+  "story": "Khyber: Bara (Qambar Khel) funeral-prayer suicide attack toll rises to 27, 50+ injured (Dunya + Daily Pakistan); Express scene video of mourners fleeing. NOT POSTED: Buffer lock, social/pending/2026-12-24-1747.md",
+  "topic": "security",
+  "hook": "The moment after the blast: mourners run from a funeral ground in Bara, Khyber",
+  "seconds": 49.1,
+  "source_account": "Express News (express.pk)",
   "source_heat": null,
   "buffer_ig": null,
   "buffer_x": null,
