@@ -2,24 +2,6 @@
  {
   "date": "2026-11-20",
   "run": "backfill",
-  "posted_ts": 1795163268,
-  "posted_hour_pkt": 13,
-  "format": "video",
-  "story": "BISP has launched a new digital payment system, and more than 10 million deserving women and their families stand to benefit directly. Digital wallets have alre",
-  "topic": "economy",
-  "hook": "BISP has launched a new digital payment system, and more than 10 million deserving women and their families stand to benefit directly. Digit",
-  "buffer_ig": "6b059acc432c6e55b17e56c3",
-  "ig": {
-   "views": 250,
-   "reach": 188,
-   "likes": 2,
-   "comments": 0,
-   "score": 2
-  }
- },
- {
-  "date": "2026-11-20",
-  "run": "backfill",
   "posted_ts": 1795185541,
   "posted_hour_pkt": 19,
   "format": "carousel",
@@ -5372,6 +5354,21 @@
   "seconds": null,
   "source_account": "Dunya News photo, Express Tribune photo",
   "source_heat": "day's top story on every outlet latest page; PresOfPakistan condemnation 1,940 views in 0.5 h (heat 9.7)",
+  "buffer_ig": null,
+  "buffer_x": null,
+  "x_url": null
+ },
+ {
+  "date": "2026-12-24",
+  "run": "14:47 clip",
+  "posted_ts": null,
+  "format": "clip",
+  "story": "Interior Minister Mohsin Naqvi in NA: JUI-F's Abdul Ghafoor Haideri detained under MPO for calling nationwide highway blockades on 25 Dec (Christmas, Quaid Day); Speaker issued production orders (Dawn + Dunya News) (NOT POSTED, Buffer lock; pending/2026-12-24-1447.md)",
+  "topic": "politics/Haideri",
+  "hook": "Interior Minister Mohsin Naqvi told the National Assembly on Thursday why JUI-F secretary general Abdul Ghafoor Haideri was detained",
+  "seconds": 80.6,
+  "source_account": "@NAofPakistan (NATV)",
+  "source_heat": "NAofPakistan 1,331 views in 1.6 h (heat 2.5); Haideri on Dawn, Dunya, Nation, HUM, Daily Times latest pages",
   "buffer_ig": null,
   "buffer_x": null,
   "x_url": null
