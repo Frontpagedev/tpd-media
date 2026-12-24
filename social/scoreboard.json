@@ -1,23 +1,5 @@
 [
  {
-  "date": "2026-11-23",
-  "run": "backfill",
-  "posted_ts": 1795422868,
-  "posted_hour_pkt": 13,
-  "format": "video",
-  "story": "“The day I respond, that minister won’t be able to show his face.” 👀 Interior Minister Mohsin Naqvi named no one, but everyone in Islamabad knows who he means. ",
-  "topic": "politics",
-  "hook": "“The day I respond, that minister won’t be able to show his face.” 👀",
-  "buffer_ig": "6b059acc432c6e55b17e56b9",
-  "ig": {
-   "views": 1863,
-   "reach": 1623,
-   "likes": 12,
-   "comments": 0,
-   "score": 12
-  }
- },
- {
   "date": "2026-11-24",
   "run": "backfill",
   "posted_ts": 1795511048,
@@ -5365,6 +5347,22 @@
   "source_heat": null,
   "buffer_ig": null,
   "buffer_x": null,
+  "x_url": null
+ },
+ {
+  "date": "2026-12-24",
+  "run": "19:23 evening",
+  "posted_ts": 1766587118,
+  "format": "video",
+  "story": "Khyber: suicide attack on funeral prayers in Qambar Khel, Bara tehsil; 27 killed, 50+ injured, toll rose from 14 through the day (Dunya News + Daily Pakistan; Tribune for early 14). Express News scene video + Dunya and Tribune photos. POSTED 19:38 PKT.",
+  "topic": "security/terror",
+  "hook": "27 killed at a funeral: a suicide attack hit funeral prayers in Qambar Khel, Bara tehsil, Khyber, on Thursday.",
+  "seconds": 61.2,
+  "source_account": "Express News (video), Dunya News, Express Tribune (photos)",
+  "source_heat": null,
+  "buffer_ig": "6b2d2e5a7d6a8c0c2272aeeb",
+  "buffer_ig_story": "6b2d2e6e67f0b78078971b06",
+  "buffer_x": "6b2d2e77bc1a406ff0a21cae",
   "x_url": null
  }
 ]
