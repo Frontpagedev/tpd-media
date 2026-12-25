@@ -2,24 +2,6 @@
  {
   "date": "2026-11-26",
   "run": "backfill",
-  "posted_ts": 1795692756,
-  "posted_hour_pkt": 16,
-  "format": "video",
-  "story": "India has cancelled two screenings of a Pakistani drama. 🎬 What happened: posters for two Dar-e-Nijaat fan watch parties in Bengaluru went viral. One was a dinn",
-  "topic": "India",
-  "hook": "India has cancelled two screenings of a Pakistani drama. 🎬",
-  "buffer_ig": "6b08082bd8848786e0d7808d",
-  "ig": {
-   "views": 1948,
-   "reach": 1641,
-   "likes": 21,
-   "comments": 4,
-   "score": 29
-  }
- },
- {
-  "date": "2026-11-26",
-  "run": "backfill",
   "posted_ts": 1795705456,
   "posted_hour_pkt": 20,
   "format": "video",
@@ -5441,6 +5423,22 @@
   "buffer_ig": "6b2e811820526577bb60ab58",
   "buffer_ig_story": "6b2e812a20526577bb60acfd",
   "buffer_x": "6b2e813320526577bb60af25",
+  "x_url": null
+ },
+ {
+  "date": "2026-12-25",
+  "run": "21:13 carousel",
+  "posted_ts": 1798215472,
+  "format": "carousel",
+  "story": "Dense fog shuts M-2 Islamabad-Lahore and M-4 Pindi Bhattian-Faisalabad on Christmas night (Dunya + Express + Jang); NHMP helpline/numbers (Dunya + Express); Met Office rain/snow in upper KP incl. Swat 25-27 Dec (24 News + Geo). 5 slides, outlet file photos credited.",
+  "topic": "weather/travel",
+  "hook": "Dense fog has shut the M-2 motorway between Islamabad and Lahore on Christmas night, and the M-4 is closed from Pindi Bhattian to Faisalabad.",
+  "seconds": 0,
+  "source_account": "Dunya News / Express / Jang / 24 News",
+  "source_heat": null,
+  "buffer_ig": "6b2e97071190b2fe84a6dbae",
+  "buffer_ig_story": "6b2e971a20526577bb685094",
+  "buffer_x": "6b2e972473b72b98a4bd36ad",
   "x_url": null
  }
 ]
