@@ -2,24 +2,6 @@
  {
   "date": "2026-11-26",
   "run": "backfill",
-  "posted_ts": 1795672850,
-  "posted_hour_pkt": 11,
-  "format": "video",
-  "story": "Only 47%. Interior Minister Mohsin Naqvi says social media platforms acted on fewer than half of the counter-terrorism complaints Pakistan's CTDs sent them, and",
-  "topic": "government",
-  "hook": "Only 47%. Interior Minister Mohsin Naqvi says social media platforms acted on fewer than half of the counter-terrorism complaints Pakistan's",
-  "buffer_ig": "6b07b1d2d4eda4b659d7f446",
-  "ig": {
-   "views": 153,
-   "reach": 124,
-   "likes": 0,
-   "comments": 0,
-   "score": 0
-  }
- },
- {
-  "date": "2026-11-26",
-  "run": "backfill",
   "posted_ts": 1795685508,
   "posted_hour_pkt": 14,
   "format": "carousel",
@@ -5447,6 +5429,22 @@
   "buffer_ig": "6b2e3f0e1190b2fe8488b154",
   "buffer_ig_story": "6b2e3f216a8dfd2bf7b8534a",
   "buffer_x": "6b2e3f2c1190b2fe8488bf69",
+  "x_url": null
+ },
+ {
+  "date": "2026-12-25",
+  "run": "16:13 single",
+  "posted_ts": 1798197463,
+  "format": "single",
+  "story": "Field Marshal Asim Munir joins Christmas celebrations at St Joseph's Catholic Cathedral, Rawalpindi; cuts cake with church leaders; says protecting minority rights is a fundamental pillar of Pakistan's ideology; praises Christian members of the armed forces (Dunya News + Daily Pakistan + 24 News + Pakistan Connect). Photos: Dunya News (cake), Daily Pakistan (lectern). POSTED 16:17 PKT.",
+  "topic": "Asim Munir / Christmas",
+  "hook": "Field Marshal Asim Munir joined the Christian community for Christmas at Saint Joseph's Catholic Cathedral in Rawalpindi on Friday",
+  "seconds": 0,
+  "source_account": "Dunya News / Daily Pakistan / Pakistan Connect",
+  "source_heat": null,
+  "buffer_ig": "6b2e50b41444d0e1aa42dfd6",
+  "buffer_story": "6b2e50c53b7750b7ea8532f3",
+  "buffer_x": "6b2e50cdb153ef714d21e83c",
   "x_url": null
  }
 ]
