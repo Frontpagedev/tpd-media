@@ -2,24 +2,6 @@
  {
   "date": "2026-11-26",
   "run": "backfill",
-  "posted_ts": 1795687292,
-  "posted_hour_pkt": 15,
-  "format": "carousel",
-  "story": "Opposition leader Mahmood Khan Achakzai wants a \"national government\" and a \"constitutional and dignified exit from politics\" for the military. PTI is trying to",
-  "topic": "politics/opposition",
-  "hook": "Opposition leader Mahmood Khan Achakzai wants a \"national government\" and a \"constitutional and dignified exit from politics\" for the milita",
-  "buffer_ig": "6b07b2359f6dda31ccc17f1d",
-  "ig": {
-   "views": 182,
-   "reach": 72,
-   "likes": 3,
-   "comments": 0,
-   "score": 3
-  }
- },
- {
-  "date": "2026-11-26",
-  "run": "backfill",
   "posted_ts": 1795692756,
   "posted_hour_pkt": 16,
   "format": "video",
@@ -5443,6 +5425,22 @@
   "buffer_ig": "6b2e67ed20526577bb58056a",
   "buffer_ig_story": "6b2e6800b153ef714d297bb3",
   "buffer_x": "6b2e68089150bd720a3e66b2",
+  "x_url": null
+ },
+ {
+  "date": "2026-12-25",
+  "run": "evening-1923",
+  "posted_ts": 1798209860,
+  "format": "video",
+  "story": "Pakistan orders Al Jazeera's Islamabad office shut: BOI letter dated 24 Dec says 2016/2017 permits lapsed; follows 9 Dec Information Ministry notice over Reko Diq attack coverage ('fighters', 'separatists')",
+  "topic": "media/government",
+  "hook": "Pakistan has ordered Al Jazeera's Islamabad office shut.",
+  "seconds": 66.6,
+  "source_account": "Arab News + HUM News (24 News, Express, GTV, SAMAA also carry it)",
+  "source_heat": null,
+  "buffer_ig": "6b2e811820526577bb60ab58",
+  "buffer_ig_story": "6b2e812a20526577bb60acfd",
+  "buffer_x": "6b2e813320526577bb60af25",
   "x_url": null
  }
 ]
