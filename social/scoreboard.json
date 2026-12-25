@@ -4877,7 +4877,13 @@
   "buffer_ig": "6b27cffecdca2b4c2a858b81",
   "buffer_ig_story": "6b27d010544619e1600ad803",
   "buffer_x": "6b27d01acdca2b4c2a859391",
-  "x_url": null
+  "x_url": null,
+  "ig": {
+   "views": 1004,
+   "likes": 8,
+   "comments": 1,
+   "score": 10
+  }
  },
  {
   "date": "2026-12-20",
@@ -4893,7 +4899,13 @@
   "buffer_ig": "6b27e6ef67ef00e858518e10",
   "buffer_ig_story": "6b27e6fac7a6e541bd406832",
   "buffer_x": "6b27e704ba690c34a150fb32",
-  "x_url": null
+  "x_url": null,
+  "ig": {
+   "views": 536,
+   "likes": 11,
+   "comments": 0,
+   "score": 11
+  }
  },
  {
   "date": "2026-12-20",
@@ -4910,12 +4922,18 @@
   "buffer_ig_story": null,
   "buffer_x": null,
   "x_url": null,
-  "note": "Buffer 30-day API limit hit after the IG post: no X post, no Story"
+  "note": "Buffer 30-day API limit hit after the IG post: no X post, no Story",
+  "ig": {
+   "views": 358,
+   "likes": 2,
+   "comments": 0,
+   "score": 2
+  }
  },
  {
   "date": "2026-12-21",
   "run": "08:08 carousel",
-  "posted_ts": null,
+  "posted_ts": 1797845719,
   "status": "not_posted_buffer_limit",
   "format": "carousel",
   "story": "Swat, Kalam (Ushu Baloga, near Saifullah Lake): glacier falls on road Sun 20 Dec, ~12 people caught, 25 Rescue 1122 staff, at least 8 out safe; final count disputed (ARY + Arab News citing Rescue 1122; WE News)",
@@ -4927,12 +4945,18 @@
   "source_views": 2327,
   "buffer_ig": null,
   "buffer_x": null,
-  "x_url": null
+  "x_url": null,
+  "ig": {
+   "views": 150,
+   "likes": 1,
+   "comments": 0,
+   "score": 1
+  }
  },
  {
   "date": "2026-12-21",
   "run": "14:47 clip",
-  "posted_ts": null,
+  "posted_ts": 1797931996,
   "status": "not_posted_buffer_limit",
   "format": "clip",
   "story": "Pakistan women win maiden ODI series in West Indies, 2-1; beat WI by 46 runs in 3rd ODI at Windsor Park, Dominica (Sun 20 Dec), defending 209, spinners took all 10, WI 163 all out; Umm-e-Hani 4-21 (career best), Tuba Hassan 3-44; Pakistan second in ICC Women's Championship (Geo + Aaj English; Dawn)",
@@ -4943,12 +4967,18 @@
   "source_heat": null,
   "buffer_ig": null,
   "buffer_x": null,
-  "x_url": null
+  "x_url": null,
+  "ig": {
+   "views": 148,
+   "likes": 3,
+   "comments": 0,
+   "score": 3
+  }
  },
  {
   "date": "2026-12-21",
   "run": "16:13 single",
-  "posted_ts": null,
+  "posted_ts": 1797933382,
   "status": "not_posted_buffer_limit",
   "format": "single",
   "story": "Lower Kohistan, Ganga Conservancy (Dubair Valley): Pakistani national Syed Muhammad Murtaza Zaidi hunts 42-inch Kashmir markhor for $11,550 (~Rs3.33m), 80% to local communities, 20% govt (KP Wildlife via Dunya + Daily Pakistan). Contrast: American Brian Paul Austin's Toshi Shasha, Chitral permit $320,600 (ARY + Pakistan Observer). 'First Pakistani' claim left out (Daily Pakistan only).",
@@ -4959,12 +4989,18 @@
   "source_heat": 4.6,
   "buffer_ig": null,
   "buffer_x": null,
-  "x_url": null
+  "x_url": null,
+  "ig": {
+   "views": 338,
+   "likes": 3,
+   "comments": 0,
+   "score": 3
+  }
  },
  {
   "date": "2026-12-21",
   "run": "17:47 clip",
-  "posted_ts": null,
+  "posted_ts": 1797933462,
   "status": "not_posted_buffer_limit",
   "format": "clip",
   "story": "Swat, Kalam: glacier slide at Lal Glacier near Mahodand Lake (Sun 20 Dec); 8 people rescued, Rescue 1122 and local volunteers recovered the bodies of the two missing on Mon 21 Dec, search ended; Kalam-Mahodand road blocked (ARY + 24NewsHD; Abb Takk agrees). Built from stills of Kamran Ali's night rescue video; supersedes the unposted 08:08 'everyone safe' carousel.",
@@ -4975,7 +5011,13 @@
   "source_heat": null,
   "buffer_ig": null,
   "buffer_x": null,
-  "x_url": null
+  "x_url": null,
+  "ig": {
+   "views": 226,
+   "likes": 3,
+   "comments": 0,
+   "score": 3
+  }
  },
  {
   "date": "2026-12-21",
@@ -4995,7 +5037,7 @@
  {
   "date": "2026-12-21",
   "run": "21:13 carousel",
-  "posted_ts": null,
+  "posted_ts": 1797933472,
   "format": "carousel",
   "story": "Lahore, Sundar: domestic worker steals 4 tolas gold and Rs50,000, sets house on fire as she leaves; CCTV; owner had told her not to talk to a young man; DIG Ops Faisal Kamran took notice, one suspect arrested, others sought (Express + 24NewsHD; Daily Pakistan, jano.pk agree). NOT POSTED: Buffer locked; pending/2026-12-21-2113.md",
   "topic": "crime",
@@ -5005,12 +5047,18 @@
   "source_heat": null,
   "buffer_ig": null,
   "buffer_x": null,
-  "x_url": null
+  "x_url": null,
+  "ig": {
+   "views": 386,
+   "likes": 1,
+   "comments": 0,
+   "score": 1
+  }
  },
  {
   "date": "2026-12-22",
   "run": "08:08",
-  "posted_ts": null,
+  "posted_ts": 1797933507,
   "format": "carousel",
   "story": "Lahore, Shahdara Town police station: viral video of Naseebo Lal singing for officers; station officer booked and locked up on DIG Ops Faisal Kamran's order (NOT POSTED, Buffer lock)",
   "topic": "viral/police",
@@ -5020,12 +5068,18 @@
   "source_heat": 0.1,
   "buffer_ig": null,
   "buffer_x": null,
-  "x_url": null
+  "x_url": null,
+  "ig": {
+   "views": 397,
+   "likes": 4,
+   "comments": 1,
+   "score": 6
+  }
  },
  {
   "date": "2026-12-22",
   "run": "10:47",
-  "posted_ts": null,
+  "posted_ts": 1797933561,
   "format": "clip",
   "story": "Sheikhupura, Ahmadpura: tuition-centre roof collapse (Mon 21 Dec), 4 children and their teacher killed; Rescue 1122 rescue footage (NOT POSTED, Buffer lock; replaces unposted 21 Dec 19:23 video)",
   "topic": "accident/human",
@@ -5035,7 +5089,13 @@
   "source_heat": 0.1,
   "buffer_ig": null,
   "buffer_x": null,
-  "x_url": null
+  "x_url": null,
+  "ig": {
+   "views": 163,
+   "likes": 2,
+   "comments": 0,
+   "score": 2
+  }
  },
  {
   "date": "2026-12-22",
@@ -5055,7 +5115,7 @@
  {
   "date": "2026-12-22",
   "run": "16:13 single",
-  "posted_ts": null,
+  "posted_ts": 1798012142,
   "format": "single",
   "story": "Reko Diq: Barrick force majeure notice (dated 18 Dec) after the 4 Dec attack that killed nine; all operations suspended; Talal Chaudhry on Geo: halt temporary, work to resume in coming days; OGDCL PSX filing",
   "topic": "economy/security",
@@ -5066,12 +5126,18 @@
   "buffer_ig": null,
   "buffer_x": null,
   "x_url": null,
-  "status": "not posted: Buffer lock; social/pending/2026-12-22-1613.md"
+  "status": "not posted: Buffer lock; social/pending/2026-12-22-1613.md",
+  "ig": {
+   "views": 155,
+   "likes": 0,
+   "comments": 0,
+   "score": 0
+  }
  },
  {
   "date": "2026-12-22",
   "run": "17:47 clip",
-  "posted_ts": null,
+  "posted_ts": 1798012210,
   "format": "clip",
   "story": "Field Marshal Asim Munir chairs 278th Corps Commanders' Conference at GHQ; forum vows all behind Reko Diq attack will be held to account, says immediate retaliatory action taken (ISPR); Munir on self-reliance in AI, cyber/EW, drones, quantum",
   "topic": "military/Munir",
@@ -5082,12 +5148,18 @@
   "buffer_ig": null,
   "buffer_x": null,
   "x_url": null,
-  "status": "not posted: Buffer lock; social/pending/2026-12-22-1747.md"
+  "status": "not posted: Buffer lock; social/pending/2026-12-22-1747.md",
+  "ig": {
+   "views": 309,
+   "likes": 2,
+   "comments": 0,
+   "score": 2
+  }
  },
  {
   "date": "2026-12-22",
   "run": "19:23 evening",
-  "posted_ts": null,
+  "posted_ts": 1798012235,
   "format": "video",
   "story": "Steve Smith agrees three-year Multan Sultans deal for PSL 2027-2029, reported A$4.5m (7NEWS Tom Morris; Dawn citing franchise sources; Express, Daily Pakistan agree); Travis Head reportedly offered record deal from 2028; no official announcement yet",
   "topic": "cricket/PSL",
@@ -5098,12 +5170,18 @@
   "buffer_ig": null,
   "buffer_x": null,
   "x_url": null,
-  "status": "not posted: Buffer lock; social/pending/2026-12-22-1923.md"
+  "status": "not posted: Buffer lock; social/pending/2026-12-22-1923.md",
+  "ig": {
+   "views": 162,
+   "likes": 4,
+   "comments": 0,
+   "score": 4
+  }
  },
  {
   "date": "2026-12-22",
   "run": "21:13 carousel",
-  "posted_ts": null,
+  "posted_ts": 1798012255,
   "format": "carousel",
   "story": "Punjab sugar standoff ends: mills agree to resume crushing after Punjab notifies cane minimum Rs400-425 per 40 kg (Daily Pakistan + 24NewsHD; Samaa, Pakistan Times agree)",
   "topic": "economy/farmers",
@@ -5115,7 +5193,13 @@
   "buffer_x": null,
   "x_url": null,
   "status": "pending: Buffer locked",
-  "pending": "social/pending/2026-12-22-2113.md"
+  "pending": "social/pending/2026-12-22-2113.md",
+  "ig": {
+   "views": 162,
+   "likes": 0,
+   "comments": 0,
+   "score": 0
+  }
  },
  {
   "date": "2026-12-23",
@@ -5137,7 +5221,7 @@
  {
   "date": "2026-12-23",
   "run": "10:47 clip",
-  "posted_ts": null,
+  "posted_ts": 1798012348,
   "format": "clip",
   "story": "PM Shehbaz Sharif to Pakistanis in Oman (Tue 22 Dec): Pakistan still trying to stop the Iran-US war; Hormuz shipping difficulties, firing resumed in Bab el-Mandeb; Islamabad MoU recalled (PMO video + Dunya)",
   "topic": "diplomacy/Iran-US war",
@@ -5149,7 +5233,13 @@
   "buffer_x": null,
   "x_url": null,
   "status": "pending: Buffer locked",
-  "pending": "social/pending/2026-12-23-1047.md"
+  "pending": "social/pending/2026-12-23-1047.md",
+  "ig": {
+   "views": 168,
+   "likes": 3,
+   "comments": 0,
+   "score": 3
+  }
  },
  {
   "date": "2026-12-23",
