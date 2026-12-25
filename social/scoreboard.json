@@ -1,22 +1,5 @@
 [
  {
-  "date": "2026-11-24",
-  "run": "backfill",
-  "posted_ts": 1795530794,
-  "posted_hour_pkt": 19,
-  "format": "video",
-  "story": "\"I regret to say that right now, I am under a state siege.\" 🚨 JUI-F chief Maulana Fazlur Rehman says police and roadblocks stopped him from leaving his Lahore r",
-  "topic": "politics/JUI-F",
-  "hook": "\"I regret to say that right now, I am under a state siege.\" 🚨",
-  "buffer_ig": "6b059f680f65343838db3701",
-  "ig": {
-   "views": 14450,
-   "likes": 184,
-   "comments": 38,
-   "score": 260
-  }
- },
- {
   "date": "2026-11-25",
   "run": "backfill",
   "posted_ts": 1795586436,
@@ -5451,6 +5434,22 @@
   "buffer_ig": "6b2d471abc1a406ff0abf0ad",
   "buffer_ig_story": "6b2d472f17c09749fe068780",
   "buffer_x": "6b2d473861e424a9f8a37a0d",
+  "x_url": null
+ },
+ {
+  "date": "2026-12-25",
+  "run": "08:08 carousel",
+  "posted_ts": 1798168407,
+  "format": "carousel",
+  "story": "Mahnoor Safdar (Maryam Nawaz's daughter) mehndi at Jati Umra, Lahore, Thu 24 Dec; nikah with Azaan Jabbar 12 Sep; rukhsati 26 Dec, walima 28 Dec (Daily Pakistan + Pakistan Connect + Dunya News). Photos: Daily Pakistan. POSTED 08:12 PKT.",
+  "topic": "human/wedding",
+  "hook": "Emerald green and gold: Punjab CM Maryam Nawaz's daughter Mahnoor Safdar at her mehndi in Lahore on Thursday night.",
+  "seconds": null,
+  "source_account": "Daily Pakistan / Pakistan Connect",
+  "source_heat": null,
+  "buffer_ig": "6b2ddf186a8dfd2bf79c2904",
+  "buffer_ig_story": "6b2ddf2c1444d0e1aa2123cd",
+  "buffer_x": "6b2ddf356a8dfd2bf79c3051",
   "x_url": null
  }
 ]
