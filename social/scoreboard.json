@@ -2,23 +2,6 @@
  {
   "date": "2026-11-25",
   "run": "backfill",
-  "posted_ts": 1795586436,
-  "posted_hour_pkt": 11,
-  "format": "video",
-  "story": "Diesel is Rs4 cheaper from today. Petrol? Just Re1. Petrol: Rs318 a litre (was Rs319) Diesel (HSD): Rs353 a litre (was Rs357) But petrol dealers are threatening",
-  "topic": "economy",
-  "hook": "Diesel is Rs4 cheaper from today. Petrol? Just Re1.",
-  "buffer_ig": "6b06606740e1d58d12f8740c",
-  "ig": {
-   "views": 271,
-   "likes": 1,
-   "comments": 0,
-   "score": 1
-  }
- },
- {
-  "date": "2026-11-25",
-  "run": "backfill",
   "posted_ts": 1795600914,
   "posted_hour_pkt": 15,
   "format": "carousel",
@@ -5450,6 +5433,22 @@
   "buffer_ig": "6b2ddf186a8dfd2bf79c2904",
   "buffer_ig_story": "6b2ddf2c1444d0e1aa2123cd",
   "buffer_x": "6b2ddf356a8dfd2bf79c3051",
+  "x_url": null
+ },
+ {
+  "date": "2026-12-25",
+  "run": "10:47 clip",
+  "posted_ts": 1798178105,
+  "format": "clip",
+  "story": "Interior Minister Mohsin Naqvi at Christmas prayer service, Cathedral Church Lahore: mother died when he was a child, raised by his Christian aunt from Austria; family celebrates Eid and Christmas (Dunya News + Daily Times + 24 News; his words on 24 News video). POSTED 10:56 PKT.",
+  "topic": "human/Christmas",
+  "hook": "\"My mother died when I was very young, and my aunt raised me.\"",
+  "seconds": 61,
+  "source_account": "24 News HD (YouTube)",
+  "source_heat": null,
+  "buffer_ig": "6b2e058620526577bb37a0c5",
+  "buffer_ig_story": "6b2e059920526577bb37a166",
+  "buffer_x": "6b2e05a120526577bb37a194",
   "x_url": null
  }
 ]
