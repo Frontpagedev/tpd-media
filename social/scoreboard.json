@@ -2,24 +2,6 @@
  {
   "date": "2026-11-26",
   "run": "backfill",
-  "posted_ts": 1795685508,
-  "posted_hour_pkt": 14,
-  "format": "carousel",
-  "story": "The D-8 now has a permanent health working group. 🩺 Its first meeting, held virtually this week and chaired by Türkiye, agreed five priority areas: emergency pr",
-  "topic": "diplomacy/D-8",
-  "hook": "The D-8 now has a permanent health working group. 🩺",
-  "buffer_ig": "6b07fc46d96a331f4a7977ef",
-  "ig": {
-   "views": 85,
-   "reach": 30,
-   "likes": 2,
-   "comments": 0,
-   "score": 2
-  }
- },
- {
-  "date": "2026-11-26",
-  "run": "backfill",
   "posted_ts": 1795687292,
   "posted_hour_pkt": 15,
   "format": "carousel",
@@ -5445,6 +5427,22 @@
   "buffer_ig": "6b2e50b41444d0e1aa42dfd6",
   "buffer_story": "6b2e50c53b7750b7ea8532f3",
   "buffer_x": "6b2e50cdb153ef714d21e83c",
+  "x_url": null
+ },
+ {
+  "date": "2026-12-25",
+  "run": "17:47 clip",
+  "posted_ts": 1798203405,
+  "format": "clip",
+  "story": "Former Pakistan wicketkeeper-batter Zulqarnain Haider retires from all cricket; 1 Test, 3 ODIs, 4 T20Is; satisfied with career; two-year coaching contract in Saudi Arabia; ready for PCB grassroots work (Express + 24 News; his own words on video). 73 s from Events & Happenings Sports YouTube interview, 25 Dec. POSTED 17:56 PKT.",
+  "topic": "Cricket / Zulqarnain Haider",
+  "hook": "Zulqarnain Haider has retired from all cricket.",
+  "seconds": 73.3,
+  "source_account": "Events & Happenings Sports (YouTube)",
+  "source_heat": null,
+  "buffer_ig": "6b2e67ed20526577bb58056a",
+  "buffer_ig_story": "6b2e6800b153ef714d297bb3",
+  "buffer_x": "6b2e68089150bd720a3e66b2",
   "x_url": null
  }
 ]
