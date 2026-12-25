@@ -2,23 +2,6 @@
  {
   "date": "2026-11-25",
   "run": "backfill",
-  "posted_ts": 1795600914,
-  "posted_hour_pkt": 15,
-  "format": "carousel",
-  "story": "Can a referendum create new provinces? Short answer: not on its own. Interior Minister Mohsin Naqvi wants the question put to the public. Rana Sanaullah says on",
-  "topic": "politics/provinces",
-  "hook": "Can a referendum create new provinces? Short answer: not on its own.",
-  "buffer_ig": "6b06607db6204bca46c57d40",
-  "ig": {
-   "views": 123,
-   "likes": 2,
-   "comments": 0,
-   "score": 2
-  }
- },
- {
-  "date": "2026-11-25",
-  "run": "backfill",
   "posted_ts": 1795612172,
   "posted_hour_pkt": 18,
   "format": "video",
@@ -5449,6 +5432,22 @@
   "buffer_ig": "6b2e058620526577bb37a0c5",
   "buffer_ig_story": "6b2e059920526577bb37a166",
   "buffer_x": "6b2e05a120526577bb37a194",
+  "x_url": null
+ },
+ {
+  "date": "2026-12-25",
+  "run": "13:13 carousel",
+  "posted_ts": 1798186692,
+  "format": "carousel",
+  "story": "Quaid-e-Azam 150th birth anniversary: federal cabinet holds special meeting at Mazar-e-Quaid after PM Shehbaz lays wreath (Dunya + Express + Radio Pakistan + 24 News + Tribune); ISPR: Field Marshal Asim Munir and service chiefs pay tribute, Christmas greetings (Dunya + Tribune + Daily Pakistan); President urges upholding Constitution (Dunya + Daily Pakistan); change of guard (Radio Pakistan + Express). Photos: Dunya, Radio Pakistan, PTV via Tribune, ISPR via Dunya. POSTED 13:18 PKT.",
+  "topic": "Munir / national day",
+  "hook": "The federal cabinet met at Mazar-e-Quaid today, on Quaid-e-Azam Muhammad Ali Jinnah's 150th birth anniversary.",
+  "seconds": 0,
+  "source_account": "Dunya News / Radio Pakistan",
+  "source_heat": null,
+  "buffer_ig": "6b2e26979150bd720a29aee2",
+  "buffer_story": "6b2e26ad3b7750b7ea782854",
+  "buffer_x": "6b2e26b51190b2fe848175fb",
   "x_url": null
  }
 ]
