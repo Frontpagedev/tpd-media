@@ -17,6 +17,14 @@ schedule, the chain of command, the story choice and the learning loop, and wins
 | 13:13 and 21:13 carousel, 16:13 single | A real-photo carousel, or one real-photo post or short real clip | At once |
 | 19:23 evening | The day's produced video, on the story travelling hardest right now | As soon as ready, by 20:15 |
 
+## BUFFER ACCOUNT RULE, 25 December 2026 (editor's ruling)
+
+The Buffer connector is for The Pakistan Daily only. Venezuela Tribune posts through Zapier and never through this connector.
+
+- Post only to these fixed channel IDs: Instagram `6b059ac98541f09ecb8a4615`, X `6b059c8f8541f09ecb8a6123` (organisation `6b0597292e5fe8a4a8ab0daf`). Never call list_channels or get_account to find channels, and never post to a channel ID that is not one of these two.
+- If create_post or upload_asset refuses a TPD channel ID, or any result names venezuelatribune, the connector is signed in to the wrong account. Stop. Do not look for other channels. Write the piece to `social/pending/` and send the editor one message saying Buffer needs reconnecting as The Pakistan Daily.
+- Never post TPD content to a Venezuela Tribune channel, and never post Venezuela Tribune content from a TPD run.
+
 ## BUFFER BUDGET RULE, 21 December 2026 (editor's order; wins over everything, including the task prompts)
 Buffer allows 2,000 API calls per 30 days, shared by every Pakistan Daily task and the editor's own chat.
 On 20 December the allowance ran out and nothing could be posted for four days. To stay under about 55 calls
