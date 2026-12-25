@@ -1,22 +1,5 @@
 [
  {
-  "date": "2026-11-25",
-  "run": "backfill",
-  "posted_ts": 1795612172,
-  "posted_hour_pkt": 18,
-  "format": "video",
-  "story": "🇵🇰🚀 Pakistan's first astronaut is in space. Wing Commander Muhammad Zeeshan Ali, 40, a Pakistan Air Force pilot, walked out at Jiuquan this morning with the gre",
-  "topic": "space/science",
-  "hook": "🇵🇰🚀 Pakistan's first astronaut is in space.",
-  "buffer_ig": "6b0662469cddd8483aaa528c",
-  "ig": {
-   "views": 1862,
-   "likes": 83,
-   "comments": 1,
-   "score": 85
-  }
- },
- {
   "date": "2026-11-26",
   "run": "backfill",
   "posted_ts": 1795672850,
@@ -5448,6 +5431,22 @@
   "buffer_ig": "6b2e26979150bd720a29aee2",
   "buffer_story": "6b2e26ad3b7750b7ea782854",
   "buffer_x": "6b2e26b51190b2fe848175fb",
+  "x_url": null
+ },
+ {
+  "date": "2026-12-25",
+  "run": "14:47 clip",
+  "posted_ts": 1798192940,
+  "format": "clip",
+  "story": "Rana Irfan beats three-time world champion Muhammad Asif 6-3 in the all-Pakistani final of the Asian 6-Red Snooker Championship 2026, Bangkok; led 4-0; Asif silver, Asjad Iqbal bronze (Express News + 24 News; Geo News broadcast). Footage: ACBS / Snooker Society live stream, winning frame and handshake. POSTED 15:02 PKT.",
+  "topic": "sport/national pride",
+  "hook": "An all-Pakistani final in Bangkok: Rana Irfan beat three-time world champion Muhammad Asif 6-3 to win the Asian 6-Red Snooker Championship 2026.",
+  "seconds": 87,
+  "source_account": "ACBS / Snooker Society live stream (YouTube)",
+  "source_heat": null,
+  "buffer_ig": "6b2e3f0e1190b2fe8488b154",
+  "buffer_ig_story": "6b2e3f216a8dfd2bf7b8534a",
+  "buffer_x": "6b2e3f2c1190b2fe8488bf69",
   "x_url": null
  }
 ]
