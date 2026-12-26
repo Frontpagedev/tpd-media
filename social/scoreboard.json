@@ -2,24 +2,6 @@
  {
   "date": "2026-11-26",
   "run": "backfill",
-  "posted_ts": 1795705456,
-  "posted_hour_pkt": 20,
-  "format": "video",
-  "story": "Approved for two floors. Built to six. A building under construction collapsed in Karachi's Administration Housing Society on Wednesday, killing at least 3 and ",
-  "topic": "Karachi",
-  "hook": "Approved for two floors. Built to six.",
-  "buffer_ig": "6b07b444d4eda4b659d8cafb",
-  "ig": {
-   "views": 300,
-   "reach": 243,
-   "likes": 1,
-   "comments": 0,
-   "score": 1
-  }
- },
- {
-  "date": "2026-11-26",
-  "run": "backfill",
   "posted_ts": 1795713085,
   "posted_hour_pkt": 22,
   "format": "video",
@@ -5295,7 +5277,16 @@
   "buffer_ig": "6b2d2e5a7d6a8c0c2272aeeb",
   "buffer_ig_story": "6b2d2e6e67f0b78078971b06",
   "buffer_x": "6b2d2e77bc1a406ff0a21cae",
-  "x_url": null
+  "x_url": null,
+  "ig": {
+   "views": 316,
+   "likes": 9,
+   "comments": 0,
+   "shares": 1,
+   "reach": 257,
+   "score": 9
+  },
+  "ig_story_views": 43
  },
  {
   "date": "2026-12-24",
@@ -5311,7 +5302,16 @@
   "buffer_ig": "6b2d471abc1a406ff0abf0ad",
   "buffer_ig_story": "6b2d472f17c09749fe068780",
   "buffer_x": "6b2d473861e424a9f8a37a0d",
-  "x_url": null
+  "x_url": null,
+  "ig": {
+   "views": 105,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "reach": 39,
+   "score": 0
+  },
+  "ig_story_views": 26
  },
  {
   "date": "2026-12-25",
@@ -5327,7 +5327,16 @@
   "buffer_ig": "6b2ddf186a8dfd2bf79c2904",
   "buffer_ig_story": "6b2ddf2c1444d0e1aa2123cd",
   "buffer_x": "6b2ddf356a8dfd2bf79c3051",
-  "x_url": null
+  "x_url": null,
+  "ig": {
+   "views": 630,
+   "likes": 5,
+   "comments": 0,
+   "shares": 0,
+   "reach": 288,
+   "score": 5
+  },
+  "ig_story_views": 30
  },
  {
   "date": "2026-12-25",
@@ -5343,7 +5352,16 @@
   "buffer_ig": "6b2e058620526577bb37a0c5",
   "buffer_ig_story": "6b2e059920526577bb37a166",
   "buffer_x": "6b2e05a120526577bb37a194",
-  "x_url": null
+  "x_url": null,
+  "ig": {
+   "views": 365,
+   "likes": 5,
+   "comments": 0,
+   "shares": 3,
+   "reach": 255,
+   "score": 5
+  },
+  "ig_story_views": 24
  },
  {
   "date": "2026-12-25",
@@ -5359,7 +5377,15 @@
   "buffer_ig": "6b2e26979150bd720a29aee2",
   "buffer_story": "6b2e26ad3b7750b7ea782854",
   "buffer_x": "6b2e26b51190b2fe848175fb",
-  "x_url": null
+  "x_url": null,
+  "ig": {
+   "views": 88,
+   "likes": 1,
+   "comments": 0,
+   "shares": 0,
+   "reach": 33,
+   "score": 1
+  }
  },
  {
   "date": "2026-12-25",
@@ -5375,7 +5401,16 @@
   "buffer_ig": "6b2e3f0e1190b2fe8488b154",
   "buffer_ig_story": "6b2e3f216a8dfd2bf7b8534a",
   "buffer_x": "6b2e3f2c1190b2fe8488bf69",
-  "x_url": null
+  "x_url": null,
+  "ig": {
+   "views": 175,
+   "likes": 3,
+   "comments": 0,
+   "shares": 0,
+   "reach": 151,
+   "score": 3
+  },
+  "ig_story_views": 14
  },
  {
   "date": "2026-12-25",
@@ -5391,7 +5426,15 @@
   "buffer_ig": "6b2e50b41444d0e1aa42dfd6",
   "buffer_story": "6b2e50c53b7750b7ea8532f3",
   "buffer_x": "6b2e50cdb153ef714d21e83c",
-  "x_url": null
+  "x_url": null,
+  "ig": {
+   "views": 41,
+   "likes": 1,
+   "comments": 0,
+   "shares": 0,
+   "reach": 19,
+   "score": 1
+  }
  },
  {
   "date": "2026-12-25",
@@ -5407,7 +5450,16 @@
   "buffer_ig": "6b2e67ed20526577bb58056a",
   "buffer_ig_story": "6b2e6800b153ef714d297bb3",
   "buffer_x": "6b2e68089150bd720a3e66b2",
-  "x_url": null
+  "x_url": null,
+  "ig": {
+   "views": 17,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "reach": 3,
+   "score": 0
+  },
+  "ig_story_views": 15
  },
  {
   "date": "2026-12-25",
@@ -5423,7 +5475,8 @@
   "buffer_ig": "6b2e811820526577bb60ab58",
   "buffer_ig_story": "6b2e812a20526577bb60acfd",
   "buffer_x": "6b2e813320526577bb60af25",
-  "x_url": null
+  "x_url": null,
+  "ig_story_views": 9
  },
  {
   "date": "2026-12-25",
@@ -5439,6 +5492,23 @@
   "buffer_ig": "6b2e97071190b2fe84a6dbae",
   "buffer_ig_story": "6b2e971a20526577bb685094",
   "buffer_x": "6b2e972473b72b98a4bd36ad",
+  "x_url": null,
+  "ig_story_views": 8
+ },
+ {
+  "date": "2026-12-26",
+  "run": "08:08 carousel",
+  "posted_ts": 1798254793,
+  "format": "carousel",
+  "story": "Avalanche near Kel Seri shuts Neelum Highway late 25 Dec; vehicles from Kel to Sharda trapped (tehsildar Arif Dar: 24 News + Pakistan Times); 45 stranded people rescued by rescue staff and police (Daily Pakistan/Jang + 24 News); tourists barred beyond Keran (24 News + Pakistan Times); PMD rain/snow today in Kashmir, GB, upper KP (Pakistan Connect + Pakistan Times). 5 slides on real 25 Dec Kalam snowfall video stills (@Noorwaalay / 24 News), labelled as Kalam.",
+  "topic": "weather/rescue",
+  "hook": "An avalanche shut the Neelum Highway near Kel Seri late on 25 December, trapping vehicles heading from Kel towards Sharda.",
+  "seconds": 0,
+  "source_account": "Daily Pakistan / 24 News / Pakistan Times; video @Noorwaalay (24 News)",
+  "source_heat": 0.0,
+  "buffer_ig": "6b2f30c93b7750b7ead0ccd5",
+  "buffer_ig_story": "6b2f30dc9150bd720a82c6b1",
+  "buffer_x": "6b2f30e52b0a87107415545b",
   "x_url": null
  }
 ]
