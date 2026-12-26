@@ -1,43 +1,6 @@
 [
  {
   "date": "2026-11-27",
-  "run": "clip-1747",
-  "posted_ts": 1795784294,
-  "format": "card",
-  "story": "Makkah Defence Alliance committee meets in Islamabad; Asif: any threat to Saudi Arabia is a threat to Pakistan and Turkiye",
-  "topic": "defence/foreign policy",
-  "hook": "\"Any threat to Saudi Arabia is a threat to Pakistan and Turkiye.\"",
-  "seconds": 9,
-  "source_account": "c14english",
-  "source_heat": 15.8,
-  "buffer_ig": "6b097e41062ed764a816fc0d",
-  "buffer_ig_story": "6b097e4ce94385a8fda63c4d",
-  "buffer_x": "6b097e56062ed764a8170277",
-  "x_url": "https://twitter.com/ThePakDaily/status/2126299506459197862",
-  "x": {
-   "views": 341,
-   "likes": 14,
-   "reposts": 0,
-   "replies": 0,
-   "quotes": 0,
-   "score": 14
-  },
-  "x_checked_h": 95.8,
-  "ig": {
-   "views": 258,
-   "likes": 3,
-   "comments": 0,
-   "score": 3
-  },
-  "ig_story": {
-   "views": 28,
-   "likes": 0,
-   "comments": 0,
-   "score": 0
-  }
- },
- {
-  "date": "2026-11-27",
   "run": "evening-1923",
   "posted_ts": 1795790431,
   "format": "video",
@@ -5512,6 +5475,42 @@
    "6b2fb9496a8dfd2bf737c00e"
   ],
   "buffer_x": "6b2fb9523b7750b7eafcf7e9",
+  "x_url": null
+ },
+ {
+  "date": "2026-12-26",
+  "run": "19:23",
+  "posted_ts": 1798296044,
+  "format": "video",
+  "story": "Mahnoor Safdar's baraat and rukhsati at Jati Umra: married Azan Jabbar (son of businessman Jabbar Khalid); baraat welcomed by Nawaz Sharif and PM Shehbaz; guests Ayaz Sadiq, Malik Ahmad Khan, Marriyum Aurangzeb (24 News + ARY; Murtaza Ali Shah, Geo)",
+  "topic": "lifestyle/wedding",
+  "hook": "Mahnoor Safdar's baraat and rukhsati took place today at Jati Umra, Lahore: Maryam Nawaz's youngest daughter, in a crimson-red lehenga, married Azan Jabbar, son of businessman Jabbar Khalid.",
+  "seconds": 61.6,
+  "source_account": "@MurtazaViews / @MNS_Updates / Geo News / 24 News (X)",
+  "source_heat": {
+   "MurtazaViews_57s": {
+    "views": 35530,
+    "eng": 700,
+    "age_h": 5.3
+   },
+   "MNS_Updates_63s": {
+    "views": 32249,
+    "eng": 211
+   },
+   "MurtazaViews_15s": {
+    "views": 12372,
+    "eng": 313
+   },
+   "geonews_urdu": {
+    "views": 7049,
+    "eng": 184
+   }
+  },
+  "buffer_ig": [
+   "6b2fd1ec1190b2fe8411130b",
+   "6b2fd2019150bd720ab84243"
+  ],
+  "buffer_x": "6b2fd20b3b7750b7ea06a50a",
   "x_url": null
  }
 ]
