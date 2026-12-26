@@ -2,23 +2,6 @@
  {
   "date": "2026-11-27",
   "run": "backfill",
-  "posted_ts": 1795779185,
-  "posted_hour_pkt": 16,
-  "format": "video",
-  "story": "Was Maulana Fazlur Rehman arrested? He told supporters in Lahore that the IG and CCPO had taken him into custody. Police say he was not arrested and went home w",
-  "topic": "politics/JUI-F",
-  "hook": "Was Maulana Fazlur Rehman arrested? He told supporters in Lahore that the IG and CCPO had taken him into custody. Police say he was not arre",
-  "buffer_ig": "6b0965fd776ce212760ee7e3",
-  "ig": {
-   "views": 1860,
-   "likes": 15,
-   "comments": 2,
-   "score": 19
-  }
- },
- {
-  "date": "2026-11-27",
-  "run": "backfill",
   "posted_ts": 1795781576,
   "posted_hour_pkt": 17,
   "format": "video",
@@ -5509,6 +5492,24 @@
   "buffer_ig": "6b2f78306a8dfd2bf72104ee",
   "buffer_ig_story": "6b2f784473b72b98a40688fb",
   "buffer_x": "6b2f784cb240e18b87d98ffc",
+  "x_url": null
+ },
+ {
+  "date": "2026-12-26",
+  "run": "14:47 clip",
+  "posted_ts": 1798278948,
+  "format": "clip",
+  "story": "Rawalpindi: 10+ men force their way into a home, beat complainant, his brother and sister-in-law; complainant alleges Rs200,000+ cash and 3.5 tola gold taken; case registered, at least 2 arrested (Express News + Ummat + Jang; CCTV timestamp 23 Dec)",
+  "topic": "crime",
+  "hook": "More than 10 men forced their way into a family's home in Rawalpindi and beat a man, his brother and his sister-in-law.",
+  "seconds": 102.6,
+  "source_account": "Express News (CCTV)",
+  "source_heat": null,
+  "buffer_ig": [
+   "6b2f8efa73b72b98a40dc6d8",
+   "6b2f8f0b3b7750b7eaee7585"
+  ],
+  "buffer_x": "6b2f8f142b0a87107432a9b6",
   "x_url": null
  }
 ]
