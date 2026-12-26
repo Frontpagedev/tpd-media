@@ -1,43 +1,6 @@
 [
  {
   "date": "2026-11-27",
-  "run": "evening-1923",
-  "posted_ts": 1795790431,
-  "format": "video",
-  "story": "Zeeshan Ali, Pakistan's first astronaut, aboard China's Tiangong station: what he said about training and what Pakistan sent up",
-  "topic": "space/science",
-  "hook": "Pakistan's first astronaut is aboard China's space station.",
-  "seconds": 67,
-  "source_account": "JAfridi10",
-  "source_heat": 61,
-  "buffer_ig": "6b099693015034238d340074",
-  "buffer_ig_story": "6b09969e34d224b14a8f0e16",
-  "buffer_x": "6b0996a618c8c6749bf16d7c",
-  "x_url": "https://twitter.com/ThePakDaily/status/2126325628236444049",
-  "x": {
-   "views": 173,
-   "likes": 13,
-   "reposts": 0,
-   "replies": 0,
-   "quotes": 0,
-   "score": 13
-  },
-  "x_checked_h": 95.8,
-  "ig": {
-   "views": 1649,
-   "likes": 37,
-   "comments": 1,
-   "score": 39
-  },
-  "ig_story": {
-   "views": 25,
-   "likes": 0,
-   "comments": 0,
-   "score": 0
-  }
- },
- {
-  "date": "2026-11-27",
   "run": "backfill",
   "posted_ts": 1795799932,
   "posted_hour_pkt": 22,
@@ -5511,6 +5474,24 @@
    "6b2fd2019150bd720ab84243"
   ],
   "buffer_x": "6b2fd20b3b7750b7ea06a50a",
+  "x_url": null
+ },
+ {
+  "date": "2026-12-26",
+  "run": "21:13 carousel",
+  "posted_ts": 1798302194,
+  "format": "carousel",
+  "story": "Karachi family back from Umrah (left 3 Dec, returned 24 Dec) finds DHA Phase 7 home ransacked; complainant says $10,000, Rs75,000, gold jewellery set, silver/gemstone rings, watches, phones taken; case vs unknown suspects at Gizri PS; no arrests reported (24 News + Daily Pakistan). 4 slides on 24 News stills of the ransacked rooms. POSTED 21:23 PKT.",
+  "topic": "crime",
+  "hook": "They went for Umrah. They came home to this.",
+  "seconds": null,
+  "source_account": "24 News",
+  "source_heat": null,
+  "buffer_ig": [
+   "6b2fe9ca08ffecf39e8851a0",
+   "6b2fe9dcb240e18b870388e7"
+  ],
+  "buffer_x": "6b2fe9e608ffecf39e885a8a",
   "x_url": null
  }
 ]
