@@ -2,23 +2,6 @@
  {
   "date": "2026-11-27",
   "run": "backfill",
-  "posted_ts": 1795777859,
-  "posted_hour_pkt": 16,
-  "format": "video",
-  "story": "Pakistan has reported 10 polio cases in 2026. The latest: a 14-month-old girl in Karak, KP, the district's first case in six years. Cases are down from 74 in 20",
-  "topic": "health",
-  "hook": "Pakistan has reported 10 polio cases in 2026. The latest: a 14-month-old girl in Karak, KP, the district's first case in six years. Cases ar",
-  "buffer_ig": "6b09628c049983dcfbb06478",
-  "ig": {
-   "views": 678,
-   "likes": 4,
-   "comments": 0,
-   "score": 4
-  }
- },
- {
-  "date": "2026-11-27",
-  "run": "backfill",
   "posted_ts": 1795779185,
   "posted_hour_pkt": 16,
   "format": "video",
@@ -5510,6 +5493,22 @@
    "6b2f56689150bd720a8c9d1a"
   ],
   "buffer_x": "6b2f567220526577bba7999b",
+  "x_url": null
+ },
+ {
+  "date": "2026-12-26",
+  "run": "13:13 carousel",
+  "posted_ts": 1798273112,
+  "format": "carousel",
+  "story": "Viral PMD 6am reading of 0°C in Karachi (Geo News + Aaj News; Geo English also says PMD recorded 0°C); no Met Office explanation seen; would tie all-time low 0°C, 21 Jan 1934 (Wikipedia + Pakistan Connect); forecast low ~4°C, days 22-24°C (Geo + Daily Pakistan/Pakistan Connect); Gilgit first snow in 6 years, Ziarat -7, Kalat -6, Quetta -3, Murree night tourist ban, 2 killed by lightning in Shakargarh (Dunya + Aaj/Nation). 5 slides on Geo Urdu video stills + Geo file photo + Kalam still.",
+  "topic": "weather/viral",
+  "hook": "Did Karachi really drop to 0°C this morning?",
+  "seconds": 0,
+  "source_account": "Geo News Urdu on X (57,830 views, 683 likes at ~13:20 PKT); Pakistan Connect fact-check",
+  "source_heat": null,
+  "buffer_ig": "6b2f78306a8dfd2bf72104ee",
+  "buffer_ig_story": "6b2f784473b72b98a40688fb",
+  "buffer_x": "6b2f784cb240e18b87d98ffc",
   "x_url": null
  }
 ]
