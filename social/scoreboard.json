@@ -1,23 +1,6 @@
 [
  {
   "date": "2026-11-27",
-  "run": "backfill",
-  "posted_ts": 1795782694,
-  "posted_hour_pkt": 17,
-  "format": "carousel",
-  "story": "Why are Islamabad and Rawalpindi shut today? A local holiday was declared with no reason given. It coincides with the Makkah defence pact meeting, with delegati",
-  "topic": "defence/foreign policy",
-  "hook": "Why are Islamabad and Rawalpindi shut today? A local holiday was declared with no reason given. It coincides with the Makkah defence pact me",
-  "buffer_ig": "6b0962a0062ed764a809bc8c",
-  "ig": {
-   "views": 284,
-   "likes": 2,
-   "comments": 0,
-   "score": 2
-  }
- },
- {
-  "date": "2026-11-27",
   "run": "clip-1747",
   "posted_ts": 1795784294,
   "format": "card",
@@ -5511,6 +5494,24 @@
    "6b2fa21220526577bbc110d3"
   ],
   "buffer_x": "6b2fa21b20526577bbc113c7",
+  "x_url": null
+ },
+ {
+  "date": "2026-12-26",
+  "run": "17:47",
+  "posted_ts": 1798289760,
+  "format": "clip",
+  "story": "Mahnoor Safdar's baraat at Jati Umra: groom Azan Jabbar welcomed by Nawaz Sharif and PM Shehbaz; crimson-red bridal look viral (24 News + ARY News; Pakistan Connect, Daily Pakistan also)",
+  "topic": "lifestyle/wedding",
+  "hook": "Mahnoor Safdar's baraat arrived at Jati Umra today: groom Azan Jabbar was welcomed by Nawaz Sharif and PM Shehbaz Sharif.",
+  "seconds": 16.0,
+  "source_account": "24 News / Pakistan Connect / @themakeupstudiobysehrish (IG)",
+  "source_heat": null,
+  "buffer_ig": [
+   "6b2fb93e3b7750b7eafceda2",
+   "6b2fb9496a8dfd2bf737c00e"
+  ],
+  "buffer_x": "6b2fb9523b7750b7eafcf7e9",
   "x_url": null
  }
 ]
