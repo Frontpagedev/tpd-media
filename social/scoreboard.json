@@ -1,22 +1,5 @@
 [
  {
-  "date": "2026-11-26",
-  "run": "backfill",
-  "posted_ts": 1795713085,
-  "posted_hour_pkt": 22,
-  "format": "video",
-  "story": "Maulana Fazlur Rehman has called for highways and motorways to be blocked across Pakistan. 🛣️ JUI-F workers have shut the M1 Motorway near Peshawar after the ca",
-  "topic": "politics/JUI-F",
-  "hook": "Maulana Fazlur Rehman has called for highways and motorways to be blocked across Pakistan. 🛣️",
-  "buffer_ig": "6b0867481fa409158280321b",
-  "ig": {
-   "views": 2414,
-   "likes": 23,
-   "comments": 0,
-   "score": 23
-  }
- },
- {
   "date": "2026-11-27",
   "run": "backfill",
   "posted_ts": 1795777859,
@@ -5509,6 +5492,24 @@
   "buffer_ig": "6b2f30c93b7750b7ead0ccd5",
   "buffer_ig_story": "6b2f30dc9150bd720a82c6b1",
   "buffer_x": "6b2f30e52b0a87107415545b",
+  "x_url": null
+ },
+ {
+  "date": "2026-12-26",
+  "run": "10:47",
+  "posted_ts": 1766728407,
+  "format": "clip",
+  "story": "Lahore constable Junaid suspended by DIG Operations Faisal Kamran after viral TikTok video shot in uniform with a Gulberg salon owner; inquiry to SP HQ; two Punjab Constabulary men in video, their department to be informed (Dunya News + Aaj News; City 42, 24 News, AbbTakk also). Video: Aaj News. POSTED 10:53 PKT.",
+  "topic": "viral incident / police",
+  "hook": "A Lahore police constable has been suspended after a TikTok video he shot in uniform with a salon owner in Gulberg went viral.",
+  "seconds": 27.6,
+  "source_account": "Aaj News (YouTube)",
+  "source_heat": null,
+  "buffer_ig": [
+   "6b2f565720526577bba790fe",
+   "6b2f56689150bd720a8c9d1a"
+  ],
+  "buffer_x": "6b2f567220526577bba7999b",
   "x_url": null
  }
 ]
