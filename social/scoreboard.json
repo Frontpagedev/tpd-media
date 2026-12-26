@@ -2,23 +2,6 @@
  {
   "date": "2026-11-27",
   "run": "backfill",
-  "posted_ts": 1795781576,
-  "posted_hour_pkt": 17,
-  "format": "video",
-  "story": "\"PTI is a political reality.\" Bilawal Bhutto-Zardari wants the government to win back PTI's trust, starting with its reserved seats. The PML-N's answer: he is \"",
-  "topic": "politics/PPP",
-  "hook": "\"PTI is a political reality.\" Bilawal Bhutto-Zardari wants the government to win back PTI's trust, starting with its reserved seats. The PML",
-  "buffer_ig": "6b0966cd658222306c08c951",
-  "ig": {
-   "views": 1963,
-   "likes": 14,
-   "comments": 0,
-   "score": 14
-  }
- },
- {
-  "date": "2026-11-27",
-  "run": "backfill",
   "posted_ts": 1795782694,
   "posted_hour_pkt": 17,
   "format": "carousel",
@@ -5510,6 +5493,24 @@
    "6b2f8f0b3b7750b7eaee7585"
   ],
   "buffer_x": "6b2f8f142b0a87107432a9b6",
+  "x_url": null
+ },
+ {
+  "date": "2026-12-26",
+  "run": "16:13 single",
+  "posted_ts": 1798283814,
+  "format": "single",
+  "story": "TikToker Reda Aman 'Guriya Jani' (400k+ followers) shot dead at home near Charsadda-Mardan boundary; brother's FIR names husband's relatives incl. brother-in-law; husband already in custody on weapons charge (Dawn + WE News); no motive yet",
+  "topic": "crime",
+  "hook": "TikToker Reda Aman, known to more than 400,000 followers as \"Guriya Jani\", has been shot dead inside her own home near the Charsadda-Mardan boundary in Khyber Pakhtunkhwa.",
+  "seconds": 0,
+  "source_account": "Aaj News (screen grabs); Dawn, 24 News, WE News, Daily Pakistan",
+  "source_heat": null,
+  "buffer_ig": [
+   "6b2fa1ff2b0a871074399549",
+   "6b2fa21220526577bbc110d3"
+  ],
+  "buffer_x": "6b2fa21b20526577bbc113c7",
   "x_url": null
  }
 ]
