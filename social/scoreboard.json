@@ -1,22 +1,5 @@
 [
  {
-  "date": "2026-11-27",
-  "run": "backfill",
-  "posted_ts": 1795799932,
-  "posted_hour_pkt": 22,
-  "format": "video",
-  "story": "Pakistan, Saudi Arabia and Türkiye have reaffirmed their collective defence pledge at a Makkah Defence Alliance meeting in Islamabad. 🇵🇰🇸🇦🇹🇷 The alliance's Stra",
-  "topic": "defence/foreign policy",
-  "hook": "Pakistan, Saudi Arabia and Türkiye have reaffirmed their collective defence pledge at a Makkah Defence Alliance meeting in Islamabad. 🇵🇰🇸🇦🇹🇷",
-  "buffer_ig": "6b09bb43446d2e47aaa524d3",
-  "ig": {
-   "views": 1196,
-   "likes": 34,
-   "comments": 3,
-   "score": 40
-  }
- },
- {
   "date": "2026-11-28",
   "run": "morning-0808",
   "posted_ts": 1795836111,
@@ -5120,11 +5103,11 @@
   "buffer_x": "6b2d2e77bc1a406ff0a21cae",
   "x_url": null,
   "ig": {
-   "views": 316,
+   "views": 385,
    "likes": 9,
    "comments": 0,
-   "shares": 1,
-   "reach": 257,
+   "reach": 315,
+   "shares": 2,
    "score": 9
   },
   "ig_story_views": 43
@@ -5145,11 +5128,11 @@
   "buffer_x": "6b2d473861e424a9f8a37a0d",
   "x_url": null,
   "ig": {
-   "views": 105,
+   "views": 116,
    "likes": 0,
    "comments": 0,
+   "reach": 45,
    "shares": 0,
-   "reach": 39,
    "score": 0
   },
   "ig_story_views": 26
@@ -5170,11 +5153,11 @@
   "buffer_x": "6b2ddf356a8dfd2bf79c3051",
   "x_url": null,
   "ig": {
-   "views": 630,
+   "views": 787,
    "likes": 5,
    "comments": 0,
+   "reach": 381,
    "shares": 0,
-   "reach": 288,
    "score": 5
   },
   "ig_story_views": 30
@@ -5195,12 +5178,12 @@
   "buffer_x": "6b2e05a120526577bb37a194",
   "x_url": null,
   "ig": {
-   "views": 365,
-   "likes": 5,
+   "views": 421,
+   "likes": 8,
    "comments": 0,
+   "reach": 284,
    "shares": 3,
-   "reach": 255,
-   "score": 5
+   "score": 8
   },
   "ig_story_views": 24
  },
@@ -5220,11 +5203,11 @@
   "buffer_x": "6b2e26b51190b2fe848175fb",
   "x_url": null,
   "ig": {
-   "views": 88,
+   "views": 125,
    "likes": 1,
    "comments": 0,
+   "reach": 49,
    "shares": 0,
-   "reach": 33,
    "score": 1
   }
  },
@@ -5244,11 +5227,11 @@
   "buffer_x": "6b2e3f2c1190b2fe8488bf69",
   "x_url": null,
   "ig": {
-   "views": 175,
+   "views": 206,
    "likes": 3,
    "comments": 0,
+   "reach": 180,
    "shares": 0,
-   "reach": 151,
    "score": 3
   },
   "ig_story_views": 14
@@ -5269,11 +5252,11 @@
   "buffer_x": "6b2e50cdb153ef714d21e83c",
   "x_url": null,
   "ig": {
-   "views": 41,
+   "views": 83,
    "likes": 1,
    "comments": 0,
+   "reach": 44,
    "shares": 0,
-   "reach": 19,
    "score": 1
   }
  },
@@ -5293,12 +5276,12 @@
   "buffer_x": "6b2e68089150bd720a3e66b2",
   "x_url": null,
   "ig": {
-   "views": 17,
-   "likes": 0,
+   "views": 460,
+   "likes": 5,
    "comments": 0,
-   "shares": 0,
-   "reach": 3,
-   "score": 0
+   "reach": 368,
+   "shares": 2,
+   "score": 5
   },
   "ig_story_views": 15
  },
@@ -5317,7 +5300,15 @@
   "buffer_ig_story": "6b2e812a20526577bb60acfd",
   "buffer_x": "6b2e813320526577bb60af25",
   "x_url": null,
-  "ig_story_views": 9
+  "ig_story_views": 9,
+  "ig": {
+   "views": 1256,
+   "likes": 21,
+   "comments": 4,
+   "reach": 951,
+   "shares": 8,
+   "score": 29
+  }
  },
  {
   "date": "2026-12-25",
@@ -5334,7 +5325,15 @@
   "buffer_ig_story": "6b2e971a20526577bb685094",
   "buffer_x": "6b2e972473b72b98a4bd36ad",
   "x_url": null,
-  "ig_story_views": 8
+  "ig_story_views": 8,
+  "ig": {
+   "views": 423,
+   "likes": 3,
+   "comments": 0,
+   "reach": 272,
+   "shares": 7,
+   "score": 3
+  }
  },
  {
   "date": "2026-12-26",
@@ -5350,7 +5349,15 @@
   "buffer_ig": "6b2f30c93b7750b7ead0ccd5",
   "buffer_ig_story": "6b2f30dc9150bd720a82c6b1",
   "buffer_x": "6b2f30e52b0a87107415545b",
-  "x_url": null
+  "x_url": null,
+  "ig": {
+   "views": 166,
+   "likes": 2,
+   "comments": 0,
+   "reach": 74,
+   "shares": 0,
+   "score": 2
+  }
  },
  {
   "date": "2026-12-26",
@@ -5368,7 +5375,15 @@
    "6b2f56689150bd720a8c9d1a"
   ],
   "buffer_x": "6b2f567220526577bba7999b",
-  "x_url": null
+  "x_url": null,
+  "ig": {
+   "views": 503,
+   "likes": 3,
+   "comments": 0,
+   "reach": 341,
+   "shares": 0,
+   "score": 3
+  }
  },
  {
   "date": "2026-12-26",
@@ -5384,7 +5399,15 @@
   "buffer_ig": "6b2f78306a8dfd2bf72104ee",
   "buffer_ig_story": "6b2f784473b72b98a40688fb",
   "buffer_x": "6b2f784cb240e18b87d98ffc",
-  "x_url": null
+  "x_url": null,
+  "ig": {
+   "views": 160,
+   "likes": 3,
+   "comments": 0,
+   "reach": 63,
+   "shares": 0,
+   "score": 3
+  }
  },
  {
   "date": "2026-12-26",
@@ -5402,7 +5425,15 @@
    "6b2f8f0b3b7750b7eaee7585"
   ],
   "buffer_x": "6b2f8f142b0a87107432a9b6",
-  "x_url": null
+  "x_url": null,
+  "ig": {
+   "views": 1278,
+   "likes": 12,
+   "comments": 2,
+   "reach": 736,
+   "shares": 11,
+   "score": 16
+  }
  },
  {
   "date": "2026-12-26",
@@ -5420,7 +5451,15 @@
    "6b2fa21220526577bbc110d3"
   ],
   "buffer_x": "6b2fa21b20526577bbc113c7",
-  "x_url": null
+  "x_url": null,
+  "ig": {
+   "views": 890,
+   "likes": 3,
+   "comments": 0,
+   "reach": 526,
+   "shares": 3,
+   "score": 3
+  }
  },
  {
   "date": "2026-12-26",
@@ -5438,7 +5477,15 @@
    "6b2fb9496a8dfd2bf737c00e"
   ],
   "buffer_x": "6b2fb9523b7750b7eafcf7e9",
-  "x_url": null
+  "x_url": null,
+  "ig": {
+   "views": 41,
+   "likes": 0,
+   "comments": 0,
+   "reach": 13,
+   "shares": 0,
+   "score": 0
+  }
  },
  {
   "date": "2026-12-26",
@@ -5492,6 +5539,30 @@
    "6b2fe9dcb240e18b870388e7"
   ],
   "buffer_x": "6b2fe9e608ffecf39e885a8a",
+  "x_url": null
+ },
+ {
+  "date": "2026-12-27",
+  "run": "08:08",
+  "posted_ts": 1798341271,
+  "format": "carousel",
+  "story": "Sharda (Neelum Valley, AJK) iron bridge collapses into Neelum River on Sat 26 Dec while people cleared snow from it; all who fell (15-20 by reports) recovered (Express Tribune + Dunya News; 24 News); rescue officials blame snow load (Dunya; 24 News); Rescue 1122, Army, locals (Tribune + 24 News); Neelum Valley Road shut by avalanches Dawarian-Lawat (Tribune + Dunya). 4 slides on 24 News/Dunya event photos + @Noorwaalay video still. POSTED 08:14 PKT.",
+  "topic": "accident/rescue",
+  "hook": "A bridge collapsed into the Neelum River at Sharda, Azad Kashmir, on Saturday while people were clearing snow from it.",
+  "seconds": null,
+  "source_account": "24 News / Dunya News / Express Tribune",
+  "source_heat": {
+   "Noorwaalay_24News_video": {
+    "views": 229,
+    "eng": 0,
+    "age_h": 8.8
+   }
+  },
+  "buffer_ig": [
+   "6b30826f3b7750b7ea476dbc",
+   "6b30828237f76de5f0bdfc29"
+  ],
+  "buffer_x": "6b30828be8ca6160c7147938",
   "x_url": null
  }
 ]
