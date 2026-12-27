@@ -1,43 +1,5 @@
 [
  {
-  "date": "2026-11-28",
-  "run": "evening-1923",
-  "posted_ts": 1795877015,
-  "posted_hour_pkt": 19,
-  "format": "video",
-  "story": "Hours after CDA sealed his Islamabad residence, Maulana Fazlur Rehman's account posted him reciting a Faiz Ahmed Faiz poem; JUI-F says son Asjad Mahmood was arrested, Islamabad police deny it",
-  "topic": "politics/Fazl crackdown",
-  "hook": "His Islamabad home was sealed on Saturday.",
-  "seconds": 62,
-  "source_account": "MoulanaOfficial",
-  "source_heat": 1504,
-  "buffer_ig": "6b0ae8e8be536564e439aa23",
-  "buffer_ig_story": "6b0ae8f3b793a21e71efcbf4",
-  "buffer_x": "6b0ae8fbbe536564e439c439",
-  "x_url": "https://twitter.com/ThePakDaily/status/2126688909438423262",
-  "x": {
-   "views": 479,
-   "likes": 15,
-   "reposts": 4,
-   "replies": 0,
-   "quotes": 0,
-   "score": 23
-  },
-  "x_checked_h": 95.7,
-  "ig": {
-   "views": 421,
-   "likes": 4,
-   "comments": 0,
-   "score": 4
-  },
-  "ig_story": {
-   "views": 28,
-   "likes": 0,
-   "comments": 0,
-   "score": 0
-  }
- },
- {
   "date": "2026-11-29",
   "run": "morning-0808",
   "posted_ts": 1795922491,
@@ -5506,6 +5468,24 @@
    "6b3121ffd0309689438b776c"
   ],
   "buffer_x": "6b312208becfa982017c8368",
+  "x_url": null
+ },
+ {
+  "date": "2026-12-27",
+  "run": "21:13 carousel",
+  "posted_ts": 1798388347,
+  "format": "carousel",
+  "story": "Leepa Valley (AJK): Highways Dept worker Ghulam Rasool of Reshian, helper on a bulldozer freeing 2-3 stuck vehicles on Sher Gali-Leepa-Reshian road, swept into a ravine by an avalanche (Express + Ummat); body recovered after ~17-hour search by army, Highways Dept, district officials and residents (Express + 24 News; Juraat also)",
+  "topic": "accident/rescue",
+  "hook": "He was helping free stranded vehicles from the snow in Leepa Valley, Azad Kashmir, when the avalanche hit.",
+  "seconds": 0,
+  "source_account": "Express News photo; Radio Pakistan video stills",
+  "source_heat": null,
+  "buffer_ig": [
+   "6b313a4f7b4f623d9280489d",
+   "6b313a64cd21efd262a1ad82"
+  ],
+  "buffer_x": "6b313a6dbecfa9820186ad16",
   "x_url": null
  }
 ]
