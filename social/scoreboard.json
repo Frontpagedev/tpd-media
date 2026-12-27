@@ -1,23 +1,6 @@
 [
  {
   "date": "2026-11-28",
-  "run": "backfill",
-  "posted_ts": 1795851720,
-  "posted_hour_pkt": 12,
-  "format": "video",
-  "story": "Police have arrested Asjad Mahmood, the son of JUI-F chief Maulana Fazlur Rehman (JUI-F claim; later denied by police)",
-  "topic": "politics/Fazl crackdown",
-  "hook": "Police have arrested Asjad Mahmood, the son of JUI-F chief Maulana Fazlur Rehman",
-  "buffer_ig": "6b0a852cfe7140cdac9c0c17",
-  "ig": {
-   "views": 3753,
-   "likes": 24,
-   "comments": 4,
-   "score": 32
-  }
- },
- {
-  "date": "2026-11-28",
   "run": "clip-1247",
   "posted_ts": 1795852694,
   "posted_hour_pkt": 12,
@@ -5544,6 +5527,24 @@
    "6b30cb30eecc05c0d3e0587f"
   ],
   "buffer_x": "6b30cb3737f76de5f0d5c3cf",
+  "x_url": null
+ },
+ {
+  "date": "2026-12-27",
+  "run": "14:47 clip",
+  "posted_ts": 1798365327,
+  "format": "clip",
+  "story": "Leepa Valley (AJK): Pakistan Army rescues 14 travellers stranded in three vehicles by heavy snowfall (Radio Pakistan + Express News, bylined Khalid Mahmood); separately a Roads Dept SDO's vehicle caught by a glacier slide, all 5 injured, 2 critical, rescued and given medical aid by the army",
+  "topic": "rescue/weather",
+  "hook": "Snowbound in Leepa: Pakistan Army troops rescued 14 travellers stranded in three vehicles by heavy snowfall in Leepa Valley, Azad Kashmir",
+  "seconds": 32.4,
+  "source_account": "RadioPakistan",
+  "source_heat": 1.7,
+  "buffer_ig": [
+   "6b30e072cd21efd2627e3bf7",
+   "6b30e084d03096894371d543"
+  ],
+  "buffer_x": "6b30e08f7ef1858d8507fee0",
   "x_url": null
  }
 ]
