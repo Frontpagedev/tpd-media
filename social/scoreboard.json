@@ -1,23 +1,6 @@
 [
  {
   "date": "2026-11-28",
-  "run": "backfill",
-  "posted_ts": 1795862580,
-  "posted_hour_pkt": 15,
-  "format": "video",
-  "story": "Field Marshal Asim Munir and the PM speak to astronaut Zeeshan Ali on Tiangong by live call",
-  "topic": "space/science",
-  "hook": "\"We are really proud of you.\" 🇵🇰🚀",
-  "buffer_ig": "6b0ab006e126bb75971ffa68",
-  "ig": {
-   "views": 10096,
-   "likes": 509,
-   "comments": 7,
-   "score": 523
-  }
- },
- {
-  "date": "2026-11-28",
   "run": "clip-1747",
   "posted_ts": 1795870804,
   "posted_hour_pkt": 17,
@@ -5525,6 +5508,24 @@
    "6b30f3a97ef1858d850f09ab"
   ],
   "buffer_x": "6b30f3b2e1a66c0620b7efdd",
+  "x_url": null
+ },
+ {
+  "date": "2026-12-27",
+  "run": "17:47 clip",
+  "posted_ts": 1798376133,
+  "format": "clip",
+  "story": "Rawalpindi: traffic warden (Kamran) suspended, charge-sheeted and case ordered by CTO Farhan Aslam after viral video shows motorcyclist bleeding on Girja Road (Express News + Ummat News)",
+  "topic": "crime/police",
+  "hook": "A Rawalpindi traffic warden has been suspended after a video showed a motorcyclist bleeding on Girja Road following a confrontation with him.",
+  "seconds": 56.1,
+  "source_account": "Express News",
+  "source_heat": null,
+  "buffer_ig": [
+   "6b310aa8cd21efd2628da556",
+   "6b310abae1a66c0620c0ab09"
+  ],
+  "buffer_x": "6b310ac5d03096894381a1ae",
   "x_url": null
  }
 ]
