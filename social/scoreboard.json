@@ -1,44 +1,6 @@
 [
  {
   "date": "2026-11-28",
-  "run": "morning-0808",
-  "posted_ts": 1795836111,
-  "posted_hour_pkt": 8,
-  "format": "carousel",
-  "story": "Mehran Khan of Swat caught a six one-handed from the back of a moving motorbike at a Swat Premier League match in Mingora; Rs10,000 prize; BBC, AFP and The Athletic coverage",
-  "topic": "sport/human interest",
-  "hook": "He caught a six one-handed from the back of a moving motorbike.",
-  "seconds": 0,
-  "source_account": "nytimes",
-  "source_heat": 253.5,
-  "buffer_ig": "6b0a48b9eab081a3f51c5953",
-  "buffer_ig_story": "6b0a48c42a2e4f66caf646d5",
-  "buffer_x": "6b0a48cd70e80ae8f1cafe72",
-  "x_url": "https://twitter.com/ThePakDaily/status/2126516894794498369",
-  "x": {
-   "views": 129,
-   "likes": 13,
-   "reposts": 0,
-   "replies": 0,
-   "quotes": 0,
-   "score": 13
-  },
-  "x_checked_h": 95.8,
-  "ig": {
-   "views": 352,
-   "likes": 2,
-   "comments": 0,
-   "score": 2
-  },
-  "ig_story": {
-   "views": 32,
-   "likes": 0,
-   "comments": 0,
-   "score": 0
-  }
- },
- {
-  "date": "2026-11-28",
   "run": "backfill",
   "posted_ts": 1795846380,
   "posted_hour_pkt": 11,
@@ -5563,6 +5525,24 @@
    "6b30828237f76de5f0bdfc29"
   ],
   "buffer_x": "6b30828be8ca6160c7147938",
+  "x_url": null
+ },
+ {
+  "date": "2026-12-27",
+  "run": "10:47",
+  "posted_ts": 1798351056,
+  "format": "clip",
+  "story": "Karachi: police at a road closed for VIP movement stop a man with a gunshot wound on his way to hospital (Express News 26 Dec 20:05 + HUM News 26 Dec 22:53); reports differ on what happened next (HUM: died, unconfirmed link; Express: reached hospital by motorbike)",
+  "topic": "crime/civic outrage",
+  "hook": "Shot and bleeding, he was on his way to hospital. Police at a Karachi road closed for VIP movement stopped him.",
+  "seconds": 37.6,
+  "source_account": "@Mirpak5 on X",
+  "source_heat": "1.7k views, 42 likes in ~13 h (low)",
+  "buffer_ig": [
+   "6b30a89fb240e18b87451d69",
+   "6b30a8b13b7750b7ea523c84"
+  ],
+  "buffer_x": "6b30a8bcc0bef71c6913eabf",
   "x_url": null
  }
 ]
