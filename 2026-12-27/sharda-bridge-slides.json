@@ -1,0 +1,36 @@
+[
+ {
+  "img": "sharda-bridge-24news-L.jpg",
+  "fy": 0.45,
+  "kick": "NEELUM VALLEY · AZAD KASHMIR",
+  "head": "The bridge gave way under the snow. Everyone who fell in was pulled out.",
+  "body": "An iron bridge at Sharda collapsed into the Neelum River on Saturday while people were clearing snow from it.",
+  "credit": "Photo: 24 News / Dunya News"
+ },
+ {
+  "img": "sharda-bridge-24news-full.png",
+  "fy": 0.45,
+  "kick": "WHAT HAPPENED",
+  "head": "Too much snow on the deck, rescue officials say",
+  "body": "Rescue officials told Dunya News the weight of heavy snow made the bridge cave in. Reports put the number who fell into the icy river at 15 to 20.",
+  "credit": "Photo: 24 News / Dunya News",
+  "contain": true
+ },
+ {
+  "img": "sharda-bridge-24news-boat.jpg",
+  "fy": 0.5,
+  "kick": "THE RESCUE",
+  "head": "Rescue 1122, the Army and local people joined the search",
+  "body": "They worked through heavy snowfall. Express Tribune and Dunya News report all who fell were recovered; Tribune says all are stable.",
+  "credit": "Photo: 24 News (rescue boat below the bridge, brightened)"
+ },
+ {
+  "img": "sharda-bridge-noorwaalay-f4.jpg",
+  "fy": 0.4,
+  "kick": "STILL TODAY",
+  "head": "Avalanches have shut the Neelum Valley Road",
+  "body": "The road is closed between Dawarian and Lawat. Not yet known: why the bridge failed, and when it will be rebuilt.",
+  "credit": "Video still: @Noorwaalay (24 News) on X",
+  "contain": true
+ }
+]
