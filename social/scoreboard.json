@@ -2,23 +2,6 @@
  {
   "date": "2026-11-28",
   "run": "backfill",
-  "posted_ts": 1795846380,
-  "posted_hour_pkt": 11,
-  "format": "video",
-  "story": "CCTV shows hooded men trying to break into the home of a senior journalist in Islamabad's G-6",
-  "topic": "crime/press",
-  "hook": "CCTV shows hooded men trying to break into the home of a senior journalist",
-  "buffer_ig": "6b0a70d3cf6d917730046e7c",
-  "ig": {
-   "views": 4228,
-   "likes": 28,
-   "comments": 2,
-   "score": 32
-  }
- },
- {
-  "date": "2026-11-28",
-  "run": "backfill",
   "posted_ts": 1795851720,
   "posted_hour_pkt": 12,
   "format": "video",
@@ -5543,6 +5526,24 @@
    "6b30a8b13b7750b7ea523c84"
   ],
   "buffer_x": "6b30a8bcc0bef71c6913eabf",
+  "x_url": null
+ },
+ {
+  "date": "2026-12-27",
+  "run": "13:13 carousel",
+  "posted_ts": 1798359876,
+  "format": "carousel",
+  "story": "Two Pakistani sailors (3rd engineer Nadeem Akhtar, Karachi; oiler Arsal Arif, Lahore) still missing after tanker MT Lilac was hit off Djibouti on 16 Dec and sank; 19 of 23 rescued by a passing yacht; 8 Pakistanis flown home (Express + 24 News; sinking: Al Jazeera + Riviera/Baird)",
+  "topic": "human/missing abroad",
+  "hook": "Two Pakistani sailors are still missing after their oil tanker, the MT Lilac, was hit by an unidentified projectile in the Gulf of Aden on 16 December and sank.",
+  "seconds": null,
+  "source_account": "@MilitarySummary (video), Express News (missing image)",
+  "source_heat": null,
+  "buffer_ig": [
+   "6b30cb1b08ffecf39ed68c16",
+   "6b30cb30eecc05c0d3e0587f"
+  ],
+  "buffer_x": "6b30cb3737f76de5f0d5c3cf",
   "x_url": null
  }
 ]
