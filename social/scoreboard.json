@@ -1,44 +1,6 @@
 [
  {
   "date": "2026-11-28",
-  "run": "clip-1747",
-  "posted_ts": 1795870804,
-  "posted_hour_pkt": 17,
-  "format": "card",
-  "story": "Islamabad police deny arresting Asjad Mahmood, son of Maulana Fazlur Rehman; JUI-F says he was arrested as the family's Islamabad home was sealed (update to our morning video)",
-  "topic": "politics/Fazl crackdown",
-  "hook": "Islamabad police say they did not arrest Maulana Fazlur Rehman's son. His party says they did.",
-  "seconds": 10,
-  "source_account": "juipakofficial",
-  "source_heat": 287.1,
-  "buffer_ig": "6b0ad033be536564e42def38",
-  "buffer_ig_story": "6b0ad03db793a21e71e435c8",
-  "buffer_x": "6b0ad0460f9559e0ce12530f",
-  "x_url": "https://twitter.com/ThePakDaily/status/2126662356776214608",
-  "x": {
-   "views": 153,
-   "likes": 10,
-   "reposts": 0,
-   "replies": 0,
-   "quotes": 0,
-   "score": 10
-  },
-  "x_checked_h": 95.8,
-  "ig": {
-   "views": 381,
-   "likes": 1,
-   "comments": 0,
-   "score": 1
-  },
-  "ig_story": {
-   "views": 32,
-   "likes": 0,
-   "comments": 0,
-   "score": 0
-  }
- },
- {
-  "date": "2026-11-28",
   "run": "evening-1923",
   "posted_ts": 1795877015,
   "posted_hour_pkt": 19,
@@ -5526,6 +5488,24 @@
    "6b310abae1a66c0620c0ab09"
   ],
   "buffer_x": "6b310ac5d03096894381a1ae",
+  "x_url": null
+ },
+ {
+  "date": "2026-12-27",
+  "run": "19:23 video",
+  "posted_ts": 1798382110,
+  "format": "video",
+  "story": "Keran (Neelum Valley, AJK): large rock falls on tourists' pickup; brothers Ali Haider and Zeeshan Haider (sons of Ali Afzal, Sargodha) killed, one injured (Express News + 24 News/DDMA; Aaj also). Context: Leepa snow-slide vehicle, 5 injured; Sharda bridge collapse, all recovered.",
+  "topic": "accident/human",
+  "hook": "Two brothers from Sargodha, Ali Haider and Zeeshan Haider, were killed when a large rock fell on the pickup carrying them near Keran in Neelum Valley, Azad Kashmir.",
+  "seconds": 62.6,
+  "source_account": "Express News (Digital Kashmir video); @PakistanJannatt Leepa clip",
+  "source_heat": "PakistanJannatt Leepa avalanche clip 105k views/1.1k likes in ~18 h; Keran clip numbers unknown",
+  "buffer_ig": [
+   "6b3121ee7b4f623d927610db",
+   "6b3121ffd0309689438b776c"
+  ],
+  "buffer_x": "6b312208becfa982017c8368",
   "x_url": null
  }
 ]
