@@ -1,45 +1,6 @@
 [
  {
   "date": "2026-11-29",
-  "run": "editor-order-1340",
-  "posted_ts": 1795942200,
-  "posted_hour_pkt": 13,
-  "format": "video",
-  "story": "ISPR: Pakistan Army troops given send-off for Saudi Arabia; Khawaja Asif chief guest; no numbers, location or duration disclosed (photo-based video, ordered by the editor)",
-  "topic": "defence/foreign policy",
-  "hook": "Pakistan Army troops are heading to Saudi Arabia.",
-  "seconds": 50,
-  "source_account": "pakistanfauj",
-  "source_heat": null,
-  "buffer_ig": "6b0be7505d138ae0a8507d56",
-  "buffer_ig_story": "6b0be75b247644ad4c40c0af",
-  "buffer_x": "6b0be7655d138ae0a8508584",
-  "x_url": "https://twitter.com/ThePakDaily/status/2126962078346809740",
-  "ig_url": "https://www.instagram.com/reel/DgUcML9OCHQ/",
-  "x": {
-   "views": 178,
-   "likes": 8,
-   "reposts": 1,
-   "replies": 0,
-   "quotes": 0,
-   "score": 10
-  },
-  "x_checked_h": 95.1,
-  "ig": {
-   "views": 1788,
-   "likes": 32,
-   "comments": 0,
-   "score": 32
-  },
-  "ig_story": {
-   "views": 34,
-   "likes": 0,
-   "comments": 0,
-   "score": 0
-  }
- },
- {
-  "date": "2026-11-29",
   "run": "editor order",
   "posted_ts": 1795947888,
   "posted_hour_pkt": 15,
@@ -5534,6 +5495,24 @@
    "6b31fa06ff2c8162daba1faf"
   ],
   "buffer_x": "6b31fa0f65381f754b8cb37e",
+  "x_url": null
+ },
+ {
+  "date": "2026-12-28",
+  "run": "13:13 carousel",
+  "posted_ts": 1798445854,
+  "format": "carousel",
+  "story": "Punjab Assembly: PML-N MPA Felbus Christopher submits resolution asking that CM Maryam Nawaz be given the title 'The Great Maryam Nawaz', citing her work for minorities (Express News + Daily Pakistan, citing Dunya). No date for the House to take it up. Context: earlier 2026 resolution hailing her two years (APP + Nawa-i-Waqt). 4 slides: file photos Daily Pakistan x2, 24 News; Express News graphic.",
+  "topic": "politics/viral",
+  "hook": "A resolution in the Punjab Assembly asks that Chief Minister Maryam Nawaz be given the title \"The Great Maryam Nawaz\".",
+  "seconds": 0,
+  "source_account": "Daily Pakistan / Express News",
+  "source_heat": null,
+  "buffer_ig": [
+   "6b321af571989f398805fe6d",
+   "6b321b09292e10551fc418cd"
+  ],
+  "buffer_x": "6b321b121ba997d516344409",
   "x_url": null
  }
 ]
