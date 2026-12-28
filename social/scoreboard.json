@@ -1,44 +1,6 @@
 [
  {
   "date": "2026-11-29",
-  "run": "morning-0808",
-  "posted_ts": 1795922491,
-  "posted_hour_pkt": 8,
-  "format": "carousel",
-  "story": "Hamid Mir says Indian media 'forced' him to watch Pakistani dramas; Dar-e-Nijaat finale to screen in cinemas across Pakistan; two Bengaluru fan screenings called off; Netflix's first Pakistani original due 4 Dec, AICWA asks Modi to bar it",
-  "topic": "culture/India",
-  "hook": "\"Indian media forced me to watch Pakistani TV dramas.\"",
-  "seconds": 0,
-  "source_account": "HamidMirPAK",
-  "source_heat": 136.2,
-  "buffer_ig": "6b0b9a3bc2c05b6cf4c37c2a",
-  "buffer_ig_story": "6b0b9a461a50ad40508cd9d7",
-  "buffer_x": "6b0b9a4fc2c05b6cf4c387b8",
-  "x_url": "https://twitter.com/ThePakDaily/status/2126879288897008121",
-  "x": {
-   "views": 260,
-   "likes": 8,
-   "reposts": 0,
-   "replies": 0,
-   "quotes": 0,
-   "score": 8
-  },
-  "x_checked_h": 95.8,
-  "ig": {
-   "views": 219,
-   "likes": 2,
-   "comments": 0,
-   "score": 2
-  },
-  "ig_story": {
-   "views": 26,
-   "likes": 0,
-   "comments": 0,
-   "score": 0
-  }
- },
- {
-  "date": "2026-11-29",
   "run": "clip-1247",
   "posted_ts": 1795938917,
   "posted_hour_pkt": 12,
@@ -4900,11 +4862,12 @@
   "buffer_x": "6b2d2e77bc1a406ff0a21cae",
   "x_url": null,
   "ig": {
-   "views": 385,
+   "views": 393,
    "likes": 9,
    "comments": 0,
-   "reach": 315,
    "shares": 2,
+   "saves": 0,
+   "reach": 322,
    "score": 9
   },
   "ig_story_views": 43
@@ -4925,11 +4888,12 @@
   "buffer_x": "6b2d473861e424a9f8a37a0d",
   "x_url": null,
   "ig": {
-   "views": 116,
+   "views": 120,
    "likes": 0,
    "comments": 0,
-   "reach": 45,
    "shares": 0,
+   "saves": 0,
+   "reach": 47,
    "score": 0
   },
   "ig_story_views": 26
@@ -4950,11 +4914,12 @@
   "buffer_x": "6b2ddf356a8dfd2bf79c3051",
   "x_url": null,
   "ig": {
-   "views": 787,
+   "views": 824,
    "likes": 5,
    "comments": 0,
-   "reach": 381,
    "shares": 0,
+   "saves": 3,
+   "reach": 402,
    "score": 5
   },
   "ig_story_views": 30
@@ -4975,11 +4940,12 @@
   "buffer_x": "6b2e05a120526577bb37a194",
   "x_url": null,
   "ig": {
-   "views": 421,
+   "views": 437,
    "likes": 8,
    "comments": 0,
-   "reach": 284,
    "shares": 3,
+   "saves": 2,
+   "reach": 292,
    "score": 8
   },
   "ig_story_views": 24
@@ -5000,11 +4966,12 @@
   "buffer_x": "6b2e26b51190b2fe848175fb",
   "x_url": null,
   "ig": {
-   "views": 125,
+   "views": 135,
    "likes": 1,
    "comments": 0,
-   "reach": 49,
    "shares": 0,
+   "saves": 0,
+   "reach": 51,
    "score": 1
   }
  },
@@ -5024,11 +4991,12 @@
   "buffer_x": "6b2e3f2c1190b2fe8488bf69",
   "x_url": null,
   "ig": {
-   "views": 206,
+   "views": 210,
    "likes": 3,
    "comments": 0,
-   "reach": 180,
    "shares": 0,
+   "saves": 0,
+   "reach": 184,
    "score": 3
   },
   "ig_story_views": 14
@@ -5049,11 +5017,12 @@
   "buffer_x": "6b2e50cdb153ef714d21e83c",
   "x_url": null,
   "ig": {
-   "views": 83,
+   "views": 88,
    "likes": 1,
    "comments": 0,
-   "reach": 44,
    "shares": 0,
+   "saves": 0,
+   "reach": 48,
    "score": 1
   }
  },
@@ -5073,12 +5042,13 @@
   "buffer_x": "6b2e68089150bd720a3e66b2",
   "x_url": null,
   "ig": {
-   "views": 460,
-   "likes": 5,
+   "views": 495,
+   "likes": 6,
    "comments": 0,
-   "reach": 368,
    "shares": 2,
-   "score": 5
+   "saves": 0,
+   "reach": 401,
+   "score": 6
   },
   "ig_story_views": 15
  },
@@ -5099,11 +5069,12 @@
   "x_url": null,
   "ig_story_views": 9,
   "ig": {
-   "views": 1256,
+   "views": 1318,
    "likes": 21,
    "comments": 4,
-   "reach": 951,
-   "shares": 8,
+   "shares": 9,
+   "saves": 5,
+   "reach": 1006,
    "score": 29
   }
  },
@@ -5124,11 +5095,12 @@
   "x_url": null,
   "ig_story_views": 8,
   "ig": {
-   "views": 423,
+   "views": 431,
    "likes": 3,
    "comments": 0,
-   "reach": 272,
    "shares": 7,
+   "saves": 0,
+   "reach": 313,
    "score": 3
   }
  },
@@ -5148,12 +5120,13 @@
   "buffer_x": "6b2f30e52b0a87107415545b",
   "x_url": null,
   "ig": {
-   "views": 166,
-   "likes": 2,
+   "views": 207,
+   "likes": 3,
    "comments": 0,
-   "reach": 74,
    "shares": 0,
-   "score": 2
+   "saves": 0,
+   "reach": 104,
+   "score": 3
   }
  },
  {
@@ -5174,11 +5147,12 @@
   "buffer_x": "6b2f567220526577bba7999b",
   "x_url": null,
   "ig": {
-   "views": 503,
+   "views": 584,
    "likes": 3,
    "comments": 0,
-   "reach": 341,
    "shares": 0,
+   "saves": 0,
+   "reach": 397,
    "score": 3
   }
  },
@@ -5198,12 +5172,13 @@
   "buffer_x": "6b2f784cb240e18b87d98ffc",
   "x_url": null,
   "ig": {
-   "views": 160,
-   "likes": 3,
+   "views": 344,
+   "likes": 6,
    "comments": 0,
-   "reach": 63,
-   "shares": 0,
-   "score": 3
+   "shares": 5,
+   "saves": 1,
+   "reach": 133,
+   "score": 6
   }
  },
  {
@@ -5224,12 +5199,13 @@
   "buffer_x": "6b2f8f142b0a87107432a9b6",
   "x_url": null,
   "ig": {
-   "views": 1278,
-   "likes": 12,
-   "comments": 2,
-   "reach": 736,
-   "shares": 11,
-   "score": 16
+   "views": 1972,
+   "likes": 17,
+   "comments": 3,
+   "shares": 12,
+   "saves": 9,
+   "reach": 1155,
+   "score": 23
   }
  },
  {
@@ -5250,12 +5226,13 @@
   "buffer_x": "6b2fa21b20526577bbc113c7",
   "x_url": null,
   "ig": {
-   "views": 890,
-   "likes": 3,
+   "views": 4513,
+   "likes": 11,
    "comments": 0,
-   "reach": 526,
-   "shares": 3,
-   "score": 3
+   "shares": 10,
+   "saves": 2,
+   "reach": 3386,
+   "score": 11
   }
  },
  {
@@ -5276,11 +5253,12 @@
   "buffer_x": "6b2fb9523b7750b7eafcf7e9",
   "x_url": null,
   "ig": {
-   "views": 41,
+   "views": 309,
    "likes": 0,
    "comments": 0,
-   "reach": 13,
    "shares": 0,
+   "saves": 1,
+   "reach": 232,
    "score": 0
   }
  },
@@ -5318,7 +5296,16 @@
    "6b2fd2019150bd720ab84243"
   ],
   "buffer_x": "6b2fd20b3b7750b7ea06a50a",
-  "x_url": null
+  "x_url": null,
+  "ig": {
+   "views": 601,
+   "likes": 5,
+   "comments": 0,
+   "shares": 1,
+   "saves": 2,
+   "reach": 444,
+   "score": 5
+  }
  },
  {
   "date": "2026-12-26",
@@ -5336,7 +5323,16 @@
    "6b2fe9dcb240e18b870388e7"
   ],
   "buffer_x": "6b2fe9e608ffecf39e885a8a",
-  "x_url": null
+  "x_url": null,
+  "ig": {
+   "views": 438,
+   "likes": 3,
+   "comments": 0,
+   "shares": 1,
+   "saves": 0,
+   "reach": 198,
+   "score": 3
+  }
  },
  {
   "date": "2026-12-27",
@@ -5360,7 +5356,16 @@
    "6b30828237f76de5f0bdfc29"
   ],
   "buffer_x": "6b30828be8ca6160c7147938",
-  "x_url": null
+  "x_url": null,
+  "ig": {
+   "views": 225,
+   "likes": 1,
+   "comments": 0,
+   "shares": 0,
+   "saves": 0,
+   "reach": 136,
+   "score": 1
+  }
  },
  {
   "date": "2026-12-27",
@@ -5378,7 +5383,16 @@
    "6b30a8b13b7750b7ea523c84"
   ],
   "buffer_x": "6b30a8bcc0bef71c6913eabf",
-  "x_url": null
+  "x_url": null,
+  "ig": {
+   "views": 499,
+   "likes": 11,
+   "comments": 3,
+   "shares": 0,
+   "saves": 2,
+   "reach": 337,
+   "score": 17
+  }
  },
  {
   "date": "2026-12-27",
@@ -5396,7 +5410,16 @@
    "6b30cb30eecc05c0d3e0587f"
   ],
   "buffer_x": "6b30cb3737f76de5f0d5c3cf",
-  "x_url": null
+  "x_url": null,
+  "ig": {
+   "views": 121,
+   "likes": 1,
+   "comments": 0,
+   "shares": 0,
+   "saves": 0,
+   "reach": 61,
+   "score": 1
+  }
  },
  {
   "date": "2026-12-27",
@@ -5414,7 +5437,16 @@
    "6b30e084d03096894371d543"
   ],
   "buffer_x": "6b30e08f7ef1858d8507fee0",
-  "x_url": null
+  "x_url": null,
+  "ig": {
+   "views": 156,
+   "likes": 2,
+   "comments": 0,
+   "shares": 0,
+   "saves": 0,
+   "reach": 134,
+   "score": 2
+  }
  },
  {
   "date": "2026-12-27",
@@ -5432,7 +5464,16 @@
    "6b30f3a97ef1858d850f09ab"
   ],
   "buffer_x": "6b30f3b2e1a66c0620b7efdd",
-  "x_url": null
+  "x_url": null,
+  "ig": {
+   "views": 252,
+   "likes": 2,
+   "comments": 0,
+   "shares": 1,
+   "saves": 0,
+   "reach": 122,
+   "score": 2
+  }
  },
  {
   "date": "2026-12-27",
@@ -5450,7 +5491,16 @@
    "6b310abae1a66c0620c0ab09"
   ],
   "buffer_x": "6b310ac5d03096894381a1ae",
-  "x_url": null
+  "x_url": null,
+  "ig": {
+   "views": 63,
+   "likes": 2,
+   "comments": 1,
+   "shares": 0,
+   "saves": 0,
+   "reach": 16,
+   "score": 4
+  }
  },
  {
   "date": "2026-12-27",
@@ -5486,6 +5536,24 @@
    "6b313a64cd21efd262a1ad82"
   ],
   "buffer_x": "6b313a6dbecfa9820186ad16",
+  "x_url": null
+ },
+ {
+  "date": "2026-12-28",
+  "run": "08:08 carousel",
+  "posted_ts": 1798427709,
+  "format": "carousel",
+  "story": "New provinces row: government ministers answer Bilawal's Garhi Khuda Bakhsh speech (27 Dec). Khawaja Asif: 'National leadership's job is not to inflame emotions but to keep the nation united'; bloodshed/bullets talk no solution; new provinces administrative, not division (Geo + Express). Tarar: 'People will decide what is better for governance'; anniversary should have honoured Benazir, not emotional speeches; PPP valued coalition partner (Geo + Daily Pakistan; 24 News). Bilawal 'I will not allow Sindh to be divided' (HUM + Dawn + Aaj, 27 Dec); PPP not against provinces where people and assemblies agree (Geo + Daily Pakistan). Art 239 two-thirds rule. Slides: PPP Media Cell video stills; file photos Express News, Daily Pakistan (labelled).",
+  "topic": "politics",
+  "hook": "The government has hit back at Bilawal Bhutto-Zardari's Garhi Khuda Bakhsh speech on new provinces.",
+  "seconds": 0,
+  "source_account": "Geo News / Express News / Daily Pakistan; PPP Media Cell video stills",
+  "source_heat": null,
+  "buffer_ig": [
+   "6b31d401ff2c8162daad5edf",
+   "6b31d41765381f754b808501"
+  ],
+  "buffer_x": "6b31d42031208f43e1d2111b",
   "x_url": null
  }
 ]
