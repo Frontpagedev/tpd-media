@@ -1,44 +1,6 @@
 [
  {
   "date": "2026-11-29",
-  "run": "clip-1247",
-  "posted_ts": 1795938917,
-  "posted_hour_pkt": 12,
-  "format": "clip",
-  "story": "Bilawal asks Deputy PM Ishaq Dar to personally look into the raid on Maulana Fazlur Rehman's Islamabad home during a government delegation's visit to Zardari House; then phones Fazl and condemns the sealing, per the PPP (Dawn, Geo, The News, Nukta)",
-  "topic": "politics/Fazl crackdown",
-  "hook": "\"I condemn the sealing of your residence and the harassment of your family.\"",
-  "seconds": 23,
-  "source_account": "MediaCellPPP",
-  "source_heat": 36.0,
-  "buffer_ig": "6b0bda49c7ca1e95efb468c9",
-  "buffer_ig_story": "6b0bda5416ff01c0e509c4bb",
-  "buffer_x": "6b0bda5e5d138ae0a84b25b4",
-  "x_url": "https://twitter.com/ThePakDaily/status/2126948095833395338",
-  "x": {
-   "views": 241,
-   "likes": 10,
-   "reposts": 2,
-   "replies": 0,
-   "quotes": 0,
-   "score": 14
-  },
-  "x_checked_h": 91.2,
-  "ig": {
-   "views": 1953,
-   "likes": 4,
-   "comments": 1,
-   "score": 6
-  },
-  "ig_story": {
-   "views": 34,
-   "likes": 0,
-   "comments": 0,
-   "score": 0
-  }
- },
- {
-  "date": "2026-11-29",
   "run": "editor-order-1340",
   "posted_ts": 1795942200,
   "posted_hour_pkt": 13,
@@ -5554,6 +5516,24 @@
    "6b31d41765381f754b808501"
   ],
   "buffer_x": "6b31d42031208f43e1d2111b",
+  "x_url": null
+ },
+ {
+  "date": "2026-12-28",
+  "run": "10:47",
+  "posted_ts": 1798437362,
+  "format": "clip",
+  "story": "Karachi Landhi VIP-movement follow-up: wounded youth died after police stopped his ambulance near Defence Mor for a VIP convoy, family says (Express Tribune 28 Dec + HUM via Daily Pakistan 27 Dec); Sindh CM Murad Ali Shah sought IG report (Daily Pakistan/HUM + Dialogue Pakistan). Age/name kept out (minor; age single-source).",
+  "topic": "crime/civic outrage",
+  "hook": "A wounded youth died after police stopped the ambulance taking him to hospital for a VIP movement in Karachi, his family says.",
+  "seconds": 70.1,
+  "source_account": "ARY News (web video)",
+  "source_heat": "not measured (fxtwitter profiles 404); Express Tribune lead Sindh story 28 Dec; first VIP clip did 499 IG views",
+  "buffer_ig": [
+   "6b31f9f265381f754b8cad8d",
+   "6b31fa06ff2c8162daba1faf"
+  ],
+  "buffer_x": "6b31fa0f65381f754b8cb37e",
   "x_url": null
  }
 ]
