@@ -1,42 +1,6 @@
 [
  {
   "date": "2026-11-29",
-  "run": "editor order",
-  "posted_ts": 1795947888,
-  "posted_hour_pkt": 15,
-  "format": "carousel",
-  "story": "Inherited power vs acquired power: Hamza Azhar Salam's analysis of Asim Munir and Mohsin Naqvi against Shehbaz, Bilawal, Fazl and Maryam, with the new provinces dispute as the test",
-  "topic": "politics/analysis",
-  "hook": "\"Inherited power and acquired power are fundamentally different.\"",
-  "source_account": "HamzaAzhrSalam",
-  "buffer_ig": "6b0bfd4d6bb6589bea673c9d",
-  "buffer_ig_story": "6b0bfd57d3271b9fa20df100",
-  "buffer_x": "6b0bfd61b0c89c1e601c8d9d",
-  "x_url": "https://twitter.com/ThePakDaily/status/2126985665929728505",
-  "x": {
-   "views": 230,
-   "likes": 14,
-   "reposts": 2,
-   "replies": 1,
-   "quotes": 0,
-   "score": 20
-  },
-  "x_checked_h": 93.5,
-  "ig": {
-   "views": 39560,
-   "likes": 555,
-   "comments": 77,
-   "score": 709
-  },
-  "ig_story": {
-   "views": 30,
-   "likes": 0,
-   "comments": 0,
-   "score": 0
-  }
- },
- {
-  "date": "2026-11-29",
   "run": "clip-1747",
   "posted_ts": 1795956678,
   "posted_hour_pkt": 17,
@@ -5514,5 +5478,22 @@
   ],
   "buffer_x": "6b321b121ba997d516344409",
   "x_url": null
+ },
+ {
+  "date": "2026-12-28",
+  "run": "14:47 clip",
+  "posted_ts": 1798452465,
+  "format": "clip",
+  "story": "Sheikh Hasina turned back at the Petrapole-Benapole border (Mon 28 Dec); says 'illegal authority' barred her return, will try again",
+  "topic": "regional politics",
+  "hook": "Sheikh Hasina says Bangladesh would not let her come home.",
+  "seconds": 60.6,
+  "source_account": "@ANI",
+  "source_heat": 2122,
+  "buffer_ig": "6b3234cdf9cc51f51ecc7433",
+  "buffer_ig_story": "6b3234dddb0813d082c2ae19",
+  "buffer_x": null,
+  "x_url": null,
+  "note": "X skipped: our X already carried a Hasina clip at 12:57 PKT (website pipeline)"
  }
 ]
