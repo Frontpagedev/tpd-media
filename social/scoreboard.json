@@ -1,44 +1,6 @@
 [
  {
   "date": "2026-11-29",
-  "run": "evening-1923",
-  "posted_ts": 1795963275,
-  "posted_hour_pkt": 19,
-  "format": "video",
-  "story": "PM Shehbaz Sharif at the National Security Workshop, Islamabad: Pakistan must take 'bitter decisions' to get rid of its loans; calls for political unity; 6% growth target; says Rs900bn recovered through enforcement, Pak PWD and Utility Stores Corporation shut, exports up 8% (Dawn, Geo, Daily Pakistan)",
-  "topic": "economy/PM",
-  "hook": "\"We will have to take bitter decisions.\"",
-  "seconds": 62,
-  "source_account": "GovtofPakistan",
-  "source_heat": 29,
-  "buffer_ig": "6b0c398b29c771e720ae1afd",
-  "buffer_ig_story": "6b0c399529c771e720ae2025",
-  "buffer_x": "6b0c39a029c771e720ae27b3",
-  "x_url": "https://twitter.com/ThePakDaily/status/2127050374636777563",
-  "x": {
-   "views": 268,
-   "likes": 10,
-   "reposts": 0,
-   "replies": 0,
-   "quotes": 0,
-   "score": 10
-  },
-  "x_checked_h": 95.7,
-  "ig": {
-   "views": 1647,
-   "likes": 15,
-   "comments": 6,
-   "score": 27
-  },
-  "ig_story": {
-   "views": 28,
-   "likes": 0,
-   "comments": 0,
-   "score": 0
-  }
- },
- {
-  "date": "2026-11-29",
   "run": "editor-order-1953",
   "posted_ts": 1795963965,
   "posted_hour_pkt": 19,
@@ -5471,6 +5433,22 @@
   "buffer_ig": "6b32462af9cc51f51ed36c22",
   "buffer_ig_story": "6b32463e71989f398817a16e",
   "buffer_x": "6b324648c62895d0de6a75f5",
+  "x_url": null
+ },
+ {
+  "date": "2026-12-28",
+  "run": "17:47 clip",
+  "posted_ts": 1798462506,
+  "format": "clip",
+  "story": "Lower Chitral: passenger coach from Booni (Upper Chitral) falls into ravine at Brenis; 6 dead, 11 injured, per Rescue 1122 (Express Tribune + 24 News; Express, Aaj, Business Recorder also). 18 s: wreck photo (Tribune), Rescue 1122 photo (24 News), crowd video (@alitanoli889).",
+  "topic": "accident",
+  "hook": "Six people were killed and 11 injured when a passenger coach fell into a ravine at Brenis in Lower Chitral on Monday, Rescue 1122 says.",
+  "seconds": 18.1,
+  "source_account": "alitanoli889",
+  "source_heat": 8.9,
+  "buffer_ig": "6b325c2a08f19e7bb3fa5e00",
+  "buffer_ig_story": "6b325c44d281bb90e86012ce",
+  "buffer_x": "6b325c4f68f15583ca2e4cf5",
   "x_url": null
  }
 ]
