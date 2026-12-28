@@ -1,43 +1,5 @@
 [
  {
-  "date": "2026-11-29",
-  "run": "editor-order-1953",
-  "posted_ts": 1795963965,
-  "posted_hour_pkt": 19,
-  "format": "video",
-  "story": "At least 11 coal miners from the Chamalang mines abducted from two pickup trucks and shot dead in Kohlu district, Balochistan; attackers unidentified, search operation under way; PM and interior minister condemn (Express Tribune, Business Recorder, Geo, MM News; map-led video, no footage, ordered by the editor from a TRT World post)",
-  "topic": "Balochistan/security",
-  "hook": "At least 11 coal miners have been killed in Kohlu, Balochistan.",
-  "seconds": 41,
-  "source_account": "trtworld",
-  "source_heat": null,
-  "buffer_ig": "6b0c3c3d7409e3e86285e8df",
-  "buffer_ig_story": "6b0c3c487409e3e86285f011",
-  "buffer_x": "6b0c3c51fdca5b4894d89680",
-  "x_url": "https://x.com/ThePakDaily/status/2127053261664346454",
-  "x": {
-   "views": 396,
-   "likes": 11,
-   "reposts": 1,
-   "replies": 0,
-   "quotes": 0,
-   "score": 13
-  },
-  "x_checked_h": 95.5,
-  "ig": {
-   "views": 634,
-   "likes": 5,
-   "comments": 1,
-   "score": 7
-  },
-  "ig_story": {
-   "views": 27,
-   "likes": 0,
-   "comments": 0,
-   "score": 0
-  }
- },
- {
   "date": "2026-11-30",
   "run": "morning-0808",
   "posted_ts": 1796008796,
@@ -5449,6 +5411,22 @@
   "buffer_ig": "6b325c2a08f19e7bb3fa5e00",
   "buffer_ig_story": "6b325c44d281bb90e86012ce",
   "buffer_x": "6b325c4f68f15583ca2e4cf5",
+  "x_url": null
+ },
+ {
+  "date": "2026-12-28",
+  "run": "19:23 video",
+  "posted_ts": 1798468811,
+  "format": "video",
+  "story": "New-provinces row: Zardari 'Karachi is the jugular vein of Sindh' (Sun 27 Dec, Garhi Khuda Bakhsh; Tribune + Geo); today Khawaja Asif warns against a repeat of 1971 (Tribune + 24 News), Tarar criticised (Tribune + Geo), Sherry Rehman 'deliberate twisting of facts' (her X post + Tribune), Sanaullah neither 'at any cost' nor 'never' (Tribune + Geo). 61.6 s: Tribune video x3 shots, Asif/Tarar file photos, Bilawal PPP still, 2 graphics.",
+  "topic": "politics",
+  "hook": "“Karachi is the jugular vein of Sindh.” A day after President Asif Ali Zardari said Karachi cannot be separated from Sindh, the new-provinces row has split the government’s own allies.",
+  "seconds": 61.6,
+  "source_account": "sherryrehman / etribune",
+  "source_heat": "Sherry Rehman post 113k views, 206 likes, 137 reposts in ~3 h",
+  "buffer_ig": "6b3274cbd63213d7343251d8",
+  "buffer_ig_story": "6b3274e0d63213d73432602a",
+  "buffer_x": "6b3274e9fcf6738affb373ba",
   "x_url": null
  }
 ]
