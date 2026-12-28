@@ -1,45 +1,6 @@
 [
  {
   "date": "2026-11-29",
-  "run": "clip-1747",
-  "posted_ts": 1795956678,
-  "posted_hour_pkt": 17,
-  "format": "card",
-  "story": "Punjab Education Minister Rana Sikandar Hayat denies JUI-F's claim that Punjab police detained Maulana Fazlur Rehman again on Sunday on his way to Sindh (Larkana conference, 30 Nov); says he is moving around of his own will (Dawn, The Nation; claim from JUI-F on X)",
-  "topic": "politics/Fazl crackdown",
-  "hook": "\"Maulana Fazlur Rehman has not been arrested.\"",
-  "seconds": 8.5,
-  "source_account": "juipakofficial",
-  "source_heat": 306.5,
-  "buffer_ig": "6b0c20317efd61abd339d91c",
-  "buffer_ig_story": "6b0c203cc0909a51061a7c43",
-  "buffer_x": "6b0c2046ddde5ee10f28845b",
-  "ig_url": "https://www.instagram.com/reel/DgU39e1phcs/",
-  "x_url": "https://twitter.com/ThePakDaily/status/2127023140362395865",
-  "x": {
-   "views": 111,
-   "likes": 8,
-   "reposts": 0,
-   "replies": 0,
-   "quotes": 0,
-   "score": 8
-  },
-  "x_checked_h": 95.9,
-  "ig": {
-   "views": 445,
-   "likes": 1,
-   "comments": 0,
-   "score": 1
-  },
-  "ig_story": {
-   "views": 30,
-   "likes": 0,
-   "comments": 0,
-   "score": 0
-  }
- },
- {
-  "date": "2026-11-29",
   "run": "evening-1923",
   "posted_ts": 1795963275,
   "posted_hour_pkt": 19,
@@ -5495,5 +5456,21 @@
   "buffer_x": null,
   "x_url": null,
   "note": "X skipped: our X already carried a Hasina clip at 12:57 PKT (website pipeline)"
+ },
+ {
+  "date": "2026-12-28",
+  "run": "16:13",
+  "posted_ts": 1798456915,
+  "format": "single",
+  "story": "Comedian/YouTuber Shehzad Ghias Sheikh told by NCCIA Karachi to appear in person on 31 Dec (2pm per Geo) over podcast remarks about sexual abuse/desecration of deceased women; inquiry opened after online complaints; notice under CrPC s.160 (Geo News + Express News). Left out: heart attack (Daily Pakistan only), 137/69 complaint counts and notices to co-hosts (Express only).",
+  "topic": "viral controversy / known face",
+  "hook": "Comedian and YouTuber Shehzad Ghias Sheikh has been told to appear in person before the NCCIA in Karachi on 31 December",
+  "seconds": 0,
+  "source_account": "Geo News, Express News",
+  "source_heat": null,
+  "buffer_ig": "6b32462af9cc51f51ed36c22",
+  "buffer_ig_story": "6b32463e71989f398817a16e",
+  "buffer_x": "6b324648c62895d0de6a75f5",
+  "x_url": null
  }
 ]
