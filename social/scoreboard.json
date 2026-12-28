@@ -1,44 +1,6 @@
 [
  {
   "date": "2026-11-30",
-  "run": "morning-0808",
-  "posted_ts": 1796008796,
-  "posted_hour_pkt": 8,
-  "format": "carousel",
-  "story": "Zeeshan Ali, Pakistan's first astronaut, returns to Earth: lands at Dongfeng, Inner Mongolia, after five days aboard China's Tiangong (AP, Dawn)",
-  "topic": "space/astronaut",
-  "hook": "Zeeshan Ali is back on Earth. 🇵🇰🚀",
-  "seconds": 0,
-  "source_account": "HamidMirPAK",
-  "source_heat": 126,
-  "buffer_ig": "6b0ceb46ccd8867028565b8c",
-  "buffer_ig_story": "6b0ceb51ccd8867028565d9f",
-  "buffer_x": "6b0ceb5bf861a56d875030ad",
-  "x_url": "https://twitter.com/ThePakDaily/status/2127241187354390826",
-  "x": {
-   "views": 369,
-   "likes": 16,
-   "reposts": 1,
-   "replies": 2,
-   "quotes": 0,
-   "score": 22
-  },
-  "x_checked_h": 95.8,
-  "ig": {
-   "views": 157,
-   "likes": 6,
-   "comments": 0,
-   "score": 6
-  },
-  "ig_story": {
-   "views": 41,
-   "likes": 0,
-   "comments": 0,
-   "score": 0
-  }
- },
- {
-  "date": "2026-11-30",
   "run": "clip-1247",
   "posted_ts": 1796025276,
   "posted_hour_pkt": 12,
@@ -5427,6 +5389,22 @@
   "buffer_ig": "6b3274cbd63213d7343251d8",
   "buffer_ig_story": "6b3274e0d63213d73432602a",
   "buffer_x": "6b3274e9fcf6738affb373ba",
+  "x_url": null
+ },
+ {
+  "date": "2026-12-28",
+  "run": "21:13 carousel",
+  "posted_ts": 1798474813,
+  "format": "carousel",
+  "story": "Mahnoor Safdar's walima in Lahore (Mon 28 Dec): bride in silver Bunto Kazmi with emerald necklace (Samaa + Daily Pakistan); groom Azaan Jabbar, son of businessman Jabbar Khalid (Samaa + Daily Pakistan; 24 News); Lake City venue and Nawaz/Shehbaz leaving Jati Umra to attend attributed to Samaa; CM Maryam in powder pink, reportedly Bunto Kazmi (Samaa + Daily Pakistan); timeline nikah 12 Sep, mehndi 24 Dec, baraat 26 Dec (24 News + Samaa). 4 slides: video stills via Pakistan Observer x3, Daily Pakistan photo.",
+  "topic": "known face / society",
+  "hook": "Maryam Nawaz's daughter Mahnoor Safdar wore silver and emeralds at her walima in Lahore on Monday, the last of her wedding events.",
+  "seconds": 0,
+  "source_account": "Daily Pakistan / Samaa / Pakistan Observer (X video)",
+  "source_heat": null,
+  "buffer_ig": "6b328bf9b3ada339866b9d2c",
+  "buffer_ig_story": "6b328c159efd29bb471fe785",
+  "buffer_x": "6b328c2bb3ada339866bad16",
   "x_url": null
  }
 ]
