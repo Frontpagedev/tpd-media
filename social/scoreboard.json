@@ -1,44 +1,6 @@
 [
  {
   "date": "2026-11-30",
-  "run": "clip-1747",
-  "posted_ts": 1796044272,
-  "posted_hour_pkt": 18,
-  "format": "clip",
-  "story": "Bilawal Bhutto-Zardari, in his PPP foundation day address by video link, on the treatment of Maulana Fazlur Rehman's Islamabad home and family: \"As a Muslim, as a Pakistani, as a human being, I am ashamed\"; says political vendetta must end and urges the government to investigate (the speech itself on PPP Media Cell's handout video; ARY News)",
-  "topic": "politics/Fazl crackdown",
-  "hook": "\"As a Muslim, as a Pakistani, as a human being, I am ashamed.\"",
-  "seconds": 56,
-  "source_account": "MediaCellPPP",
-  "source_heat": 261,
-  "buffer_ig": "6b0d75dc5b27ba8359bd08cb",
-  "buffer_ig_story": "6b0d75e6b4a6658092d1430b",
-  "buffer_x": "6b0d75f14c6b24fbb02af2cd",
-  "x_url": "https://x.com/ThePakDaily/status/2127390012136104124",
-  "x": {
-   "views": 164,
-   "likes": 10,
-   "reposts": 0,
-   "replies": 0,
-   "quotes": 0,
-   "score": 10
-  },
-  "x_checked_h": 95.6,
-  "ig": {
-   "views": 279,
-   "likes": 6,
-   "comments": 0,
-   "score": 6
-  },
-  "ig_story": {
-   "views": 20,
-   "likes": 0,
-   "comments": 0,
-   "score": 0
-  }
- },
- {
-  "date": "2026-11-30",
   "run": "editor-order-1930",
   "posted_hour_pkt": 19,
   "format": "clip",
@@ -5387,6 +5349,22 @@
   "buffer_ig": "6b334d452e0f5d2fa05a77c0",
   "buffer_ig_story": "6b334d574d86a6890ebf152b",
   "buffer_x": "6b334d617cf40506c87c904d",
+  "x_url": null
+ },
+ {
+  "date": "2026-12-29",
+  "run": "13:13",
+  "posted_ts": 1798532613,
+  "format": "carousel",
+  "story": "Chiniot (Dohmi village): father and eight children of a family of ten missing after Chenab floodwater swept their riverside huts on Mon 28 Dec; one woman rescued alive (Daily Pakistan + Minute Mirror; 24 News, Nation, Jang). Tried to flee by boat, current took it (DP + MM). PDMA DG: search until all found (DP + 24 News); cold water slowing search (Jang + Nation). Salal Dam release 26 Dec after rain (Nation/PDMA spokesman + DP/rescue officials). Left out: aunt's account of two children dying (MM only), 'unannounced' and 150,000 cusecs (Nation only), Daily Pakistan photo of a woman (location unclear). 5 slides: 24 News TV still, Ummat video still, Jang photo, file photos 24 News and Lahore Times (labelled).",
+  "topic": "human/disaster",
+  "hook": "A father and his eight children are still missing in the River Chenab near Chiniot",
+  "seconds": 0,
+  "source_account": "24 News / Daily Pakistan / Jang",
+  "source_heat": null,
+  "buffer_ig": "6b336ddc540cfa944391c074",
+  "buffer_story": "6b336df02e0f5d2fa067c971",
+  "buffer_x": "6b336df8f01cea63a0e72741",
   "x_url": null
  }
 ]
