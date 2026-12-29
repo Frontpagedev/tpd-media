@@ -1,0 +1,44 @@
+[
+ {
+  "img": "2026-12-29/easypaisa-hum.jpg",
+  "fy": 0.45,
+  "kick": "WHAT WE KNOW, WHAT WE DON'T",
+  "head": "Easypaisa app down, transfers stuck",
+  "body": "Payments, top-ups and transfers have been disrupted for millions of users. Here is what is confirmed so far.",
+  "credit": "Photo: HUM News"
+ },
+ {
+  "img": "2026-12-29/easypaisa-notice.jpg",
+  "contain": true,
+  "kick": "WHAT EASYPAISA SAYS",
+  "head": "“Your funds remain safe and secure”",
+  "quote": true,
+  "body": "The bank says the app is offline for maintenance to strengthen security. It gave no time for its return.",
+  "credit": "Notice: Easypaisa Digital Bank"
+ },
+ {
+  "img": "2026-12-29/easypaisa-hum-screen.jpg",
+  "fy": 0.5,
+  "kick": "WHAT WE KNOW",
+  "head": "Trouble since early Monday",
+  "body": "Users report failed logins and failed transfers. Money sent from other banks' apps into Easypaisa wallets has also failed.",
+  "credit": "Photo: HUM News"
+ },
+ {
+  "img": "2026-12-29/easypaisa-hum-hand.jpg",
+  "fy": 0.5,
+  "kick": "JAZZCASH TOO",
+  "head": "Money sent, never arrived",
+  "body": "JazzCash users report app errors. Some say money sent to Easypaisa neither arrived nor came back.",
+  "credit": "Photo: HUM News"
+ },
+ {
+  "img": "2026-12-29/easypaisa-notice-safe.jpg",
+  "fy": 0.5,
+  "kick": "WHAT WE DON'T KNOW",
+  "head": "Was it a cyberattack?",
+  "body": "Viral posts claim a hack and a huge theft. Easypaisa calls it maintenance, and no official body has confirmed an attack.",
+  "credit": "Notice: Easypaisa Digital Bank",
+  "contain": true
+ }
+]
