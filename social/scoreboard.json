@@ -1,44 +1,6 @@
 [
  {
   "date": "2026-11-30",
-  "run": "editor-order-1723",
-  "posted_ts": 1796041409,
-  "posted_hour_pkt": 17,
-  "format": "video",
-  "story": "Iran's Foreign Ministry spokesman Esmaeil Baghaei on Pakistan's troops in Saudi Arabia: any intervention by any country will only complicate the issue; Tehran has not been told Pakistan intends to intervene in Yemen; does not expect the Makkah pact to deepen division in the Islamic world (IRNA and Mehr in Persian, Nukta citing ISNA, ANI; ordered by the editor from an Iftikhar Firdous post; four IRNA sound bites with English subtitles, ISPR photo, map)",
-  "topic": "Iran/Saudi troops",
-  "hook": "\"Our position is very clear. Any intervention by any country will only complicate the issue.\" 🇮🇷🇵🇰",
-  "seconds": 108,
-  "source_account": "IftikharFirdous",
-  "source_heat": 104.2,
-  "buffer_ig": "6b0d6ac1ee103a6c6f70bb59",
-  "buffer_ig_story": "6b0d6acc1f2801a7efa25f3a",
-  "buffer_x": "6b0d6ad6ee103a6c6f70c616",
-  "x_url": "https://x.com/ThePakDaily/status/2127378141853163893",
-  "x": {
-   "views": 251,
-   "likes": 11,
-   "reposts": 1,
-   "replies": 0,
-   "quotes": 0,
-   "score": 13
-  },
-  "x_checked_h": 91.4,
-  "ig": {
-   "views": 893,
-   "likes": 15,
-   "comments": 0,
-   "score": 15
-  },
-  "ig_story": {
-   "views": 19,
-   "likes": 0,
-   "comments": 0,
-   "score": 0
-  }
- },
- {
-  "date": "2026-11-30",
   "run": "clip-1747",
   "posted_ts": 1796044272,
   "posted_hour_pkt": 18,
@@ -5409,6 +5371,22 @@
   "buffer_ig": "6b3326102e0f5d2fa04d8794",
   "buffer_ig_story": "6b3326287cf40506c86fd5b7",
   "buffer_x": "6b3326317cf40506c86fda27",
+  "x_url": null
+ },
+ {
+  "date": "2026-12-29",
+  "run": "10:47 clip",
+  "posted_ts": 1798524229,
+  "format": "clip",
+  "story": "TikToker Nadeem Naniwala (Nadeem Mubarak) apologises in a video, retracts claim he was offered Rs1m to visit Balochistan and make promo videos; says remarks were emotional, seeks leniency. NCCIA booked him 27 Dec (PECA, misleading/anti-state content); separate Defence police FIR over alleged attack on NCCIA raid team (24 News + Daily Pakistan for apology; Dawn + ARY for cases).",
+  "topic": "known face/controversy",
+  "hook": "TikToker Nadeem Naniwala has apologised in a video and taken back his claim that he was offered Rs1 million to visit Balochistan and make promotional videos.",
+  "seconds": 66.4,
+  "source_account": "MurtazaViews",
+  "source_heat": 12.1,
+  "buffer_ig": "6b334d452e0f5d2fa05a77c0",
+  "buffer_ig_story": "6b334d574d86a6890ebf152b",
+  "buffer_x": "6b334d617cf40506c87c904d",
   "x_url": null
  }
 ]
