@@ -1,36 +1,6 @@
 [
  {
   "date": "2026-12-01",
-  "run": "clip-1747",
-  "posted_ts": 1796129698,
-  "format": "clip",
-  "story": "PM Shehbaz Sharif lays a wreath at the Tomb of the Unknown Soldier in Moscow on day two of his four-day visit (30 Nov to 3 Dec), ahead of Kremlin talks with Putin; Kremlin says talks in limited then expanded format and signed documents will be exchanged (Express Tribune, Sputnik; TASS quoting Peskov; PMO handout footage)",
-  "topic": "Russia visit",
-  "hook": "Day two in Moscow: PM Shehbaz Sharif lays a wreath at the Tomb of the Unknown Soldier by the Kremlin wall, ahead of his talks with President Putin.",
-  "seconds": 50.6,
-  "source_account": "@PakPMO",
-  "source_heat": 99.6,
-  "buffer_ig": "6b0ec3769618b07d07073da6",
-  "buffer_x": "6b0ec38b5d4fcbed98b7eefb",
-  "x_url": "https://twitter.com/ThePakDaily/status/2127748213885063417",
-  "x": {
-   "views": 355,
-   "likes": 10,
-   "reposts": 0,
-   "replies": 0,
-   "quotes": 0,
-   "score": 10
-  },
-  "x_checked_h": 95.9,
-  "ig": {
-   "views": 3130,
-   "likes": 47,
-   "comments": 1,
-   "score": 49
-  }
- },
- {
-  "date": "2026-12-01",
   "run": "evening-1923",
   "posted_ts": 1796136403,
   "format": "video",
@@ -5291,6 +5261,22 @@
   "buffer_ig": "6b33c6298c7ad6599fca295a",
   "buffer_story": "6b33c63d131484acae01955a",
   "buffer_x": "6b33c64783506ddaddc4d033",
+  "x_url": null
+ },
+ {
+  "date": "2026-12-29",
+  "run": "21:13 carousel",
+  "posted_ts": 1798561349,
+  "format": "carousel",
+  "story": "Easypaisa app down since early Monday: failed logins and transfers, transfers from other banks' apps failing; Easypaisa says offline for security maintenance, 'funds remain safe and secure', no return time; JazzCash errors, JazzCash-to-Easypaisa transfers missing; cyberattack/theft claims unconfirmed (ProPakistani + 24 News + HUM News + DailyK2; Daily Pakistan fact-check). Photos: HUM News; Easypaisa official notice. 5 slides. POSTED 21:22 PKT.",
+  "topic": "consumer / digital payments outage",
+  "hook": "Easypaisa's app has been down since early Monday, leaving users unable to log in, pay bills or move money.",
+  "seconds": 0,
+  "source_account": "ProPakistani / 24 News / HUM News / Daily Pakistan",
+  "source_heat": null,
+  "buffer_ig": "6b33de458c7ad6599fd508ff",
+  "buffer_ig_story": "6b33de58929979eff752ca45",
+  "buffer_x": "6b33de6083506ddaddcf6064",
   "x_url": null
  }
 ]
