@@ -1,44 +1,6 @@
 [
  {
   "date": "2026-11-30",
-  "run": "editor-order-1930",
-  "posted_hour_pkt": 19,
-  "format": "clip",
-  "topic": "Russia visit",
-  "posted_ts": 1796049443,
-  "story": "Field Marshal Asim Munir meets Russian Security Council Secretary Sergei Shoigu in Moscow; per TASS, Shoigu says the Iran issue should be resolved diplomatically and praises Pakistan's mediation (TASS text, Sputnik footage; editor's order from his own post)",
-  "hook": "Field Marshal Asim Munir has met Russia's Security Council Secretary Sergei Shoigu in Moscow.",
-  "seconds": 44,
-  "source_account": "HamzaAzhrSalam (Sputnik footage)",
-  "source_heat": null,
-  "buffer_ig": "6b0d8a0d6611c43af80a325c",
-  "buffer_ig_story": "6b0d8a18e1314b546fbdce25",
-  "buffer_x": "6b0d8a23f36df5fff1d66a58",
-  "x_url": "https://x.com/ThePakDaily/status/2127411698654953568",
-  "x": {
-   "views": 246,
-   "likes": 10,
-   "reposts": 1,
-   "replies": 0,
-   "quotes": 1,
-   "score": 14
-  },
-  "x_checked_h": 95.8,
-  "ig": {
-   "views": 8843,
-   "likes": 313,
-   "comments": 23,
-   "score": 359
-  },
-  "ig_story": {
-   "views": 17,
-   "likes": 0,
-   "comments": 0,
-   "score": 0
-  }
- },
- {
-  "date": "2026-11-30",
   "run": "evening-1923",
   "posted_ts": 1796050098,
   "format": "video",
@@ -5343,6 +5305,22 @@
   "buffer_ig": "6b3384bb5a6ad1030a3bca0e",
   "buffer_ig_story": "6b3384d313c76ae06237ccb7",
   "buffer_x": "6b3384e013c76ae06237dbbd",
+  "x_url": null
+ },
+ {
+  "date": "2026-12-29",
+  "run": "16:13 single",
+  "posted_ts": 1798543308,
+  "format": "single",
+  "story": "Atif Aslam with Norwegian dance crew Quick Style in Androon Lahore (Tue 29 Dec): breakfast together, then dancing through the Walled City streets to dhol as a crowd gathered; had shared a stage in Dubai (24 News + Samaa TV). Atif joining the bhangra attributed to 24 News. Left out: rooftop breakfast overlooking Badshahi Mosque and 27 Dec Alhamra 'Mehfil' concert with ~5,000 attendees (24 News only). Photo: video still via 24 News.",
+  "topic": "entertainment/viral",
+  "hook": "Atif Aslam took to the streets of Androon Lahore with Norwegian dance crew Quick Style, and people can't stop sharing it.",
+  "seconds": 0,
+  "source_account": "24 News / Samaa (IG reels by @walledcityoflahoree and fans)",
+  "source_heat": null,
+  "buffer_ig": "6b3397ab915474806abad7a7",
+  "buffer_ig_story": "6b3397b520d34eac647eeed7",
+  "buffer_x": "6b3397bf97e6bc50b0459fcc",
   "x_url": null
  }
 ]
