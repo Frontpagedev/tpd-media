@@ -5,44 +5,6 @@
   "posted_hour_pkt": 19,
   "format": "clip",
   "topic": "Russia visit",
-  "posted_ts": 1796049297,
-  "story": "PM Shehbaz Sharif arrives in Moscow for a four-day official visit (30 Nov to 3 Dec); talks with Putin in the Kremlin on Tuesday (Dawn, TASS; editor's order, released first)",
-  "hook": "PM Shehbaz Sharif has landed in Moscow for a four-day official visit, to 3 December.",
-  "seconds": 30,
-  "source_account": "RT_Russia_",
-  "source_heat": null,
-  "buffer_ig": "6b0d8991f36df5fff1d60918",
-  "buffer_ig_story": "6b0d899ce3ada334c9d0fbcd",
-  "buffer_x": "6b0d89a7e3ada334c9d1075f",
-  "x_url": "https://x.com/ThePakDaily/status/2127411170860581168",
-  "x": {
-   "views": 168,
-   "likes": 10,
-   "reposts": 1,
-   "replies": 0,
-   "quotes": 0,
-   "score": 12
-  },
-  "x_checked_h": 95.8,
-  "ig": {
-   "views": 2440,
-   "likes": 65,
-   "comments": 1,
-   "score": 67
-  },
-  "ig_story": {
-   "views": 16,
-   "likes": 0,
-   "comments": 0,
-   "score": 0
-  }
- },
- {
-  "date": "2026-11-30",
-  "run": "editor-order-1930",
-  "posted_hour_pkt": 19,
-  "format": "clip",
-  "topic": "Russia visit",
   "posted_ts": 1796049443,
   "story": "Field Marshal Asim Munir meets Russian Security Council Secretary Sergei Shoigu in Moscow; per TASS, Shoigu says the Iran issue should be resolved diplomatically and praises Pakistan's mediation (TASS text, Sputnik footage; editor's order from his own post)",
   "hook": "Field Marshal Asim Munir has met Russia's Security Council Secretary Sergei Shoigu in Moscow.",
@@ -5365,6 +5327,22 @@
   "buffer_ig": "6b336ddc540cfa944391c074",
   "buffer_story": "6b336df02e0f5d2fa067c971",
   "buffer_x": "6b336df8f01cea63a0e72741",
+  "x_url": null
+ },
+ {
+  "date": "2026-12-29",
+  "run": "14:47",
+  "posted_ts": 1798538480,
+  "format": "clip",
+  "story": "Shaukat Khanum Memorial Cancer Hospital Karachi inaugurated (Tue 29 Dec) by a cancer survivor from Hyderabad treated at Shaukat Khanum Lahore (Jang + Daily Qudrat); survivor Abdul Wali of Mirpur Khas unveiled founding donors' wall (Jang). Survivor's name kept off (appears to be a child). Left out: Imran Khan's empty chair, sisters attending (Qudrat only).",
+  "topic": "human/health",
+  "hook": "A cancer survivor from Hyderabad, treated at Shaukat Khanum Lahore, cut the ribbon as Shaukat Khanum's Karachi hospital opened today.",
+  "seconds": 27.8,
+  "source_account": "@ahmad__bobak",
+  "source_heat": 1386.4,
+  "buffer_ig": "6b3384bb5a6ad1030a3bca0e",
+  "buffer_ig_story": "6b3384d313c76ae06237ccb7",
+  "buffer_x": "6b3384e013c76ae06237dbbd",
   "x_url": null
  }
 ]
