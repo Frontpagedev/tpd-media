@@ -1,39 +1,6 @@
 [
  {
   "date": "2026-12-03",
-  "run": "morning-0808",
-  "posted_ts": 1796267762,
-  "posted_hour_pkt": 8,
-  "format": "carousel",
-  "story": "US Treasury (FinCEN) proposes cutting the UAE branches of United Bank Limited off from US correspondent banking, alleging they processed more than $775 million since January 2024 for companies 'potentially part of Iranian shadow banking networks'; OFAC sanctions UAE-based Pakistani UBL employee Omer Farooq Butt; UBL in Pakistan and other countries not covered; proposal only, 30-day comment period; same move against Egypt's Banque Misr in August (Treasury's own post, Reuters via Al-Monitor and Business Recorder, Middle East Eye, The Thursday Times; UBL's response left out, Reuters only)",
-  "topic": "economy/UBL US sanctions",
-  "hook": "The US Treasury has moved to cut the UAE branches of Pakistan's United Bank Limited (UBL) off from the US dollar.",
-  "seconds": 0,
-  "source_account": "SecScottBessent",
-  "source_heat": 763.5,
-  "buffer_ig": "6b10decd29c7a3183cc54c6a",
-  "buffer_ig_story": "6b10dee2f0f85dd52c4e48a9",
-  "buffer_x": "6b10deecf0f85dd52c4e4a6b",
-  "x_url": "https://x.com/ThePakDaily/status/2128327349577846933",
-  "ig_url": "https://www.instagram.com/p/DgeJEqnjaMb/",
-  "x": {
-   "views": 316,
-   "likes": 16,
-   "reposts": 1,
-   "replies": 0,
-   "quotes": 0,
-   "score": 18
-  },
-  "x_checked_h": 81.5,
-  "ig": {
-   "views": 217,
-   "likes": 1,
-   "comments": 0,
-   "score": 1
-  }
- },
- {
-  "date": "2026-12-03",
   "run": "clip-1247",
   "posted_ts": 1796285083,
   "posted_hour_pkt": 13,
@@ -5259,6 +5226,22 @@
   "buffer_ig": "6b351597066df54c82895b6e",
   "buffer_ig_story": "6b3515aa0ddb17bb3ee61b03",
   "buffer_x": "6b3515b52d966fc1e3a68dcf",
+  "x_url": null
+ },
+ {
+  "date": "2026-12-30",
+  "run": "21:13 carousel",
+  "posted_ts": 1798647519,
+  "format": "carousel",
+  "story": "Sahibzada Farhan No. 1 in ICC men's T20I batting rankings released Wed 30 Dec, Abhishek Sharma nearest rival (Geo News + Daily Pakistan; Geo says joint on 883 pts, DP says Abhishek slipped to 2nd: left out). 2026 T20 World Cup: 383 runs, record for one edition, broke Kohli's record (Geo + Gulf News/ICC); first to score two centuries at one T20 WC, second vs Sri Lanka in Super Eight (Geo + Free Press Journal); ICC Team of the Tournament (Geo + Dawn + Dunya). Left out: 2026 stats 697 runs/16 matches (Geo only). Photos: ProPakistani, AFP via Gulf News, broadcast still via FPJ, Geo News. 4 slides. POSTED 21:18 PKT.",
+  "topic": "sport / known face",
+  "hook": "Sahibzada Farhan is now the world's No. 1 T20I batter.",
+  "seconds": 0,
+  "source_account": "Geo News",
+  "source_heat": null,
+  "buffer_ig": "6b352edf0ddb17bb3ef28ba2",
+  "buffer_story": "6b352ef2bb0f54f22d61ce80",
+  "buffer_x": "6b352efd6fcef7f14c0d62f7",
   "x_url": null
  }
 ]
