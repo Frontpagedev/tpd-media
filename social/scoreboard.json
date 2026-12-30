@@ -1,35 +1,5 @@
 [
  {
-  "date": "2026-12-02",
-  "run": "evening-1923",
-  "posted_ts": 1796222515,
-  "format": "video",
-  "story": "Islamabad High Court hears Imran Khan and Bushra Bibi's appeals against their £190 million Al-Qadir Trust case convictions; Barrister Salman Safdar tells the bench the money was 'clean' and over £200m is still with the state, says outside court Pakistan 'did not lose even one rupee' yet a 14-year sentence was given; Noreen Niazi: no hope from any court, only from Allah; adjourned to next week, live-stream request to be renewed (Dawn, 24NewsHD, Daily Qudrat; their own words on PTI's videos, transcribed)",
-  "topic": "imran-khan-courts",
-  "hook": "\"Pakistan did not lose even one rupee,\" Imran Khan's lawyer says. \"But a 14-year sentence was handed down, without bail.\"",
-  "seconds": 61,
-  "source_account": "PTIofficial",
-  "source_heat": 731,
-  "buffer_ig": "6b102e3a27602d37d3fb874e",
-  "buffer_x": "6b102e451f21bead79cf79bc",
-  "x_url": "https://x.com/ThePakDaily/status/2128137734963220482",
-  "x": {
-   "views": 146,
-   "likes": 11,
-   "reposts": 0,
-   "replies": 0,
-   "quotes": 0,
-   "score": 11
-  },
-  "x_checked_h": 94.1,
-  "ig": {
-   "views": 8979,
-   "likes": 358,
-   "comments": 15,
-   "score": 388
-  }
- },
- {
   "date": "2026-12-03",
   "run": "morning-0808",
   "posted_ts": 1796267762,
@@ -5273,6 +5243,22 @@
   "buffer_ig": "6b34fed8efeef029ca0b0c6b",
   "buffer_ig_story": "6b34feec2d966fc1e39b6d33",
   "buffer_x": "6b34fef70ddb17bb3edae079",
+  "x_url": null
+ },
+ {
+  "date": "2026-12-30",
+  "run": "19:23 evening",
+  "posted_ts": 1798641095,
+  "format": "video",
+  "story": "Services Chiefs' Conference at GHQ Rawalpindi (Wed 30 Dec), chaired by Field Marshal Syed Asim Munir (COAS & CDF); Adm Naveed Ashraf, ACM Zaheer Ahmed Baber Sidhu, Gen Syed Aamer Raza attended. Afghan territory must not be a base for terrorism against Pakistan; Afghan Taliban asked for 'concrete, sustained and verifiable' action against sanctuaries; concern over India's unilateral actions on the Indus Waters Treaty, treaty remains in force; lessons of Marka-e-Haq/Bunyan-um-Marsoos; indigenous defence production; Kashmir position reaffirmed (ISPR via 24 News + Dunya News). Footage: ISPR today (10.6 s), Dunya photo, ISPR file drone competition 15 Dec. POSTED 19:31 PKT.",
+  "topic": "military / Munir",
+  "hook": "\"Concrete, sustained and verifiable action\": Pakistan's military chiefs have told the Afghan Taliban to move against terrorist sanctuaries.",
+  "seconds": 62.2,
+  "source_account": "ISPR via @PakistanFauj",
+  "source_heat": "PakistanFauj ISPR post 2,107 views / 63 likes / 17 reposts at ~50 min",
+  "buffer_ig": "6b351597066df54c82895b6e",
+  "buffer_ig_story": "6b3515aa0ddb17bb3ee61b03",
+  "buffer_x": "6b3515b52d966fc1e3a68dcf",
   "x_url": null
  }
 ]
