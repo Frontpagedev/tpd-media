@@ -1,38 +1,6 @@
 [
  {
   "date": "2026-12-02",
-  "run": "clip-1247",
-  "posted_ts": 1796198172,
-  "posted_hour_pkt": 12,
-  "format": "clip",
-  "story": "PM Shehbaz Sharif tells Pakistani students in Moscow 'you are Pakistan's great ambassadors' and announces the government will bear the full education expenses of those who excel at Russian universities, with top performers brought to Pakistan for a week (PM Office statement, Express Tribune, BBC Urdu; Government of Pakistan handout footage, corner logos cropped)",
-  "topic": "Russia visit",
-  "hook": "\"You are Pakistan's great ambassadors.\" 🇵🇰",
-  "seconds": 57,
-  "source_account": "PakPMO",
-  "source_heat": 66.6,
-  "buffer_ig": "6b0fcf1c9d8ac2ded1736cf2",
-  "buffer_ig_story": "6b0fcf2fdaec19e797fda852",
-  "buffer_x": "6b0fcf3adaec19e797fda9d2",
-  "x_url": "https://x.com/ThePakDaily/status/2128035635130679397",
-  "x": {
-   "views": 164,
-   "likes": 12,
-   "reposts": 0,
-   "replies": 0,
-   "quotes": 0,
-   "score": 12
-  },
-  "x_checked_h": 95.9,
-  "ig": {
-   "views": 697,
-   "likes": 8,
-   "comments": 0,
-   "score": 8
-  }
- },
- {
-  "date": "2026-12-02",
   "run": "clip-1747",
   "posted_ts": 1796216454,
   "posted_hour_pkt": 18,
@@ -5306,6 +5274,22 @@
   "buffer_ig": "6b34d580f825697b22b34398",
   "buffer_ig_story": "6b34d592f4fbbd13cc3deae2",
   "buffer_x": "6b34d59d131484acae70293f",
+  "x_url": null
+ },
+ {
+  "date": "2026-12-30",
+  "run": "16:13",
+  "posted_ts": 1798629376,
+  "format": "single",
+  "story": "Bushra Bibi medical board report filed in IHC (Wed 30 Dec; report dated 16 Dec): right-eye vision counting fingers at 3 metres; otherwise medically fit; silicone-oil removal and cataract surgery 'may be planned at her will'; declined further detailed exams and lab tests; no eye pain; four eye drops; seen by neurologist, gynaecologist, medical specialist (Express Tribune + 24 News; also Nukta, Samaa). Photo: file photo via Nukta (PTI rally).",
+  "topic": "known face / health / court",
+  "hook": "Bushra Bibi's right-eye vision is now limited to \"counting fingers\" at three metres",
+  "seconds": 0,
+  "source_account": "Nukta / Express Tribune / 24 News",
+  "source_heat": null,
+  "buffer_ig": "6b34e7df6fcef7f14cebdf3d",
+  "buffer_ig_story": "6b34e7ea0ddb17bb3ecfe44c",
+  "buffer_x": "6b34e7f4efeef029ca004408",
   "x_url": null
  }
 ]
