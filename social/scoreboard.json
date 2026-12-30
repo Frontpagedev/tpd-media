@@ -1,39 +1,6 @@
 [
  {
   "date": "2026-12-02",
-  "run": "clip-1747",
-  "posted_ts": 1796216454,
-  "posted_hour_pkt": 18,
-  "format": "clip",
-  "story": "JUI-F MNA Shahida Akhtar Ali, in a video statement released by the party, on the sealing of Maulana Fazlur Rehman's Islamabad home: 'This does not happen even in war'; says the family's women and children, infants among them, were given no time to collect their belongings and asks why videos filmed inside the house are on social media (her own words on JUI-F's video, transcribed; her National Assembly point of order in The Nation; eviction at short notice, CDA sealing and Tuesday's NA condemnation in Dawn and The Nation; her new claims about a car, CCTV and who filmed the videos left out, JUI-F only)",
-  "topic": "politics/Fazl crackdown",
-  "hook": "\"This does not happen even in war.\"",
-  "seconds": 48.8,
-  "source_account": "juipakofficial",
-  "source_heat": 199.6,
-  "buffer_ig": "6b10165e85ff8b077b3806ce",
-  "buffer_ig_story": "6b1016764cd6aedb6f2e1d55",
-  "buffer_x": "6b10168485ff8b077b384695",
-  "x_url": "https://x.com/ThePakDaily/status/2128112183456207267",
-  "ig_url": "https://www.instagram.com/reel/DgcnKsqMNGr/",
-  "x": {
-   "views": 175,
-   "likes": 11,
-   "reposts": 0,
-   "replies": 0,
-   "quotes": 0,
-   "score": 11
-  },
-  "x_checked_h": 95.8,
-  "ig": {
-   "views": 280,
-   "likes": 1,
-   "comments": 0,
-   "score": 1
-  }
- },
- {
-  "date": "2026-12-02",
   "run": "evening-1923",
   "posted_ts": 1796222515,
   "format": "video",
@@ -5290,6 +5257,22 @@
   "buffer_ig": "6b34e7df6fcef7f14cebdf3d",
   "buffer_ig_story": "6b34e7ea0ddb17bb3ecfe44c",
   "buffer_x": "6b34e7f4efeef029ca004408",
+  "x_url": null
+ },
+ {
+  "date": "2026-12-30",
+  "run": "17:47 clip",
+  "posted_ts": 1798635255,
+  "format": "clip",
+  "story": "DI Khan, Wed 30 Dec: five police personnel martyred when gunmen fired on a Dera Town police station mobile near the bypass; bodies shifted to hospital (ARY News + Daily Pakistan). Separate attack near Makter Drain, Paroa: SHO Ghaffar Khan and a head constable wounded, police returned fire, attackers fled (ARY + DP). Left out: driver abducted with vehicle (ARY only), names of the martyred (lists differ). IG caption says SHO shot 'in the arm' (ARY only; slipped in, kept off X). Footage: ARY News Paroa package (hospital/ambulance), 32.6 s.",
+  "topic": "security/crime",
+  "hook": "Five policemen martyred in Dera Ismail Khan today.",
+  "seconds": 32.6,
+  "source_account": "ARY News (YouTube BTNZFcwsv_g)",
+  "source_heat": null,
+  "buffer_ig": "6b34fed8efeef029ca0b0c6b",
+  "buffer_ig_story": "6b34feec2d966fc1e39b6d33",
+  "buffer_x": "6b34fef70ddb17bb3edae079",
   "x_url": null
  }
 ]
