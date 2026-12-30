@@ -1,0 +1,36 @@
+[
+ {
+  "img": "2026-12-30/freeze-astore-bloom.jpg",
+  "fy": 0.5,
+  "kick": "GILGIT-BALTISTAN · AJK · PUNJAB",
+  "head": "-20°C up north, fog down south",
+  "body": "Astore has frozen at minus 20 after its heaviest snow in three decades, while fog shut motorways in Punjab this morning. Swipe for what we know.",
+  "credit": "Photo: Bloom Pakistan"
+ },
+ {
+  "img": "2026-12-30/freeze-ary-1.jpg",
+  "fy": 0.45,
+  "kick": "ASTORE, GILGIT-BALTISTAN",
+  "head": "Heaviest snow in 30 years",
+  "body": "The Met Office recorded -20°C in Astore, ARY News reports. Highways are closed, avalanches hit areas including Minimarg, and power lines were damaged.",
+  "credit": "Video still: ARY News",
+  "contain": true
+ },
+ {
+  "img": "2026-12-30/freeze-ary-2.jpg",
+  "fy": 0.4,
+  "kick": "AZAD KASHMIR",
+  "head": "One dead, seven homes collapsed",
+  "body": "Avalanches and landslides in Azad Kashmir killed one person and injured two, ARY News and Pakistan Connect report.",
+  "credit": "Video still: ARY News",
+  "contain": true
+ },
+ {
+  "img": "2026-12-30/freeze-fog-24news.jpg",
+  "fy": 0.5,
+  "kick": "PUNJAB MOTORWAYS, WEDNESDAY",
+  "head": "Fog shuts the M-2, M-3 and M-4",
+  "body": "Motorway police closed sections from Lahore, Faisalabad and Pindi Bhattian this morning and ask people to avoid unnecessary travel in fog.",
+  "credit": "Photo: 24 News"
+ }
+]
