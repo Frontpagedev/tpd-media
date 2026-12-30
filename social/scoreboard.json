@@ -1,36 +1,6 @@
 [
  {
   "date": "2026-12-02",
-  "run": "editor-order",
-  "posted_ts": 1796157904,
-  "format": "video",
-  "story": "Pakistan-Russia outcomes: memorandums signed at the Kremlin, joint statement, $5bn trade target, no new energy contract; three Shehbaz sound bites (Dawn, Arab News, Aaj English, TASS, APP; footage Kremlin.ru, RT, Sputnik, supplied by the editor)",
-  "topic": "Russia visit",
-  "hook": "Pakistan and Russia signed memorandums on space, transport, IT, tax and nuclear safety regulation at the Kremlin, and adopted a joint statement.",
-  "seconds": 69.2,
-  "source_account": "editor upload",
-  "source_heat": null,
-  "buffer_ig": "6b0f31d102d0a135a08e54d6",
-  "buffer_x": "6b0f31c802d0a135a08e4d34",
-  "x_url": "https://x.com/1308843569906626561/status/2127866590695711118",
-  "x": {
-   "views": 178,
-   "likes": 9,
-   "reposts": 1,
-   "replies": 0,
-   "quotes": 0,
-   "score": 11
-  },
-  "x_checked_h": 89.6,
-  "ig": {
-   "views": 1934,
-   "likes": 56,
-   "comments": 2,
-   "score": 60
-  }
- },
- {
-  "date": "2026-12-02",
   "run": "morning-0808",
   "posted_ts": 1796181006,
   "posted_hour_pkt": 8,
@@ -5337,6 +5307,22 @@
   "buffer_ig": "6b349d22ee76f8b08e52fa7e",
   "buffer_ig_story": "6b349d3cee76f8b08e53017c",
   "buffer_x": "6b349d46ea7c68aecbf8d4fe",
+  "x_url": null
+ },
+ {
+  "date": "2026-12-30",
+  "run": "13:13 carousel",
+  "posted_ts": 1798618872,
+  "format": "carousel",
+  "story": "Cold wave: Met Office -20C in Astore (ARY 30 Dec; Dawn: upper GB below -20C) after its heaviest snow in 30 years (ARY + Pakistan Connect); GB highways closed, avalanches incl. Minimarg, power lines damaged (Dawn + ARY/PC); AJK avalanches/landslides 1 dead, 2 injured, 7 homes down (ARY + PC); fog shuts M-2, M-3, M-4 sections Wed morning, NHMP: avoid unnecessary travel (24 News + PC). 4 slides: Bloom Pakistan photo, 2 ARY News video stills, 24 News fog photo.",
+  "topic": "weather",
+  "hook": "Minus 20°C in Astore.",
+  "seconds": 0,
+  "source_account": "Pakistan Connect (4 of its 6 latest items weather/fog), ARY News",
+  "source_heat": null,
+  "buffer_ig": "6b34becb131484acae66d876",
+  "buffer_ig_story": "6b34bee0131484acae66e34a",
+  "buffer_x": "6b34beea57756705bfac003a",
   "x_url": null
  }
 ]
