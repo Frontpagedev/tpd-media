@@ -1,36 +1,6 @@
 [
  {
   "date": "2026-12-01",
-  "run": "evening-1923",
-  "posted_ts": 1796136403,
-  "format": "video",
-  "story": "Putin and PM Shehbaz Sharif shake hands at the Kremlin as their talks begin on day two of the four-day Russia visit; Foreign Office expects 14 to 16 agreements and MoUs; $5bn trade target by 2030 under the 2026-2030 programme; Dar met Lavrov; wreath this morning (Dawn, RT, Arab News, Daily Pakistan; footage RT, Foreign Office, PM Office)",
-  "topic": "Russia visit",
-  "hook": "Putin and Shehbaz Sharif shake hands at the Kremlin: their talks began this evening in Moscow. 🇵🇰🇷🇺",
-  "seconds": 71.1,
-  "source_account": "@RT_Russia_",
-  "source_heat": 195.8,
-  "buffer_ig": "6b0ede1d8083b9c2f07bfb40",
-  "buffer_x": "6b0ede32f3c1cbe2b73feb1d",
-  "x_url": "https://twitter.com/ThePakDaily/status/2127776841989529606",
-  "x": {
-   "views": 185,
-   "likes": 10,
-   "reposts": 4,
-   "replies": 0,
-   "quotes": 0,
-   "score": 18
-  },
-  "x_checked_h": 95.6,
-  "ig": {
-   "views": 1690,
-   "likes": 71,
-   "comments": 1,
-   "score": 73
-  }
- },
- {
-  "date": "2026-12-01",
   "run": "editor-order",
   "posted_ts": 1796156033,
   "format": "video",
@@ -5366,5 +5336,21 @@
    "saves": 0,
    "score": 2
   }
+ },
+ {
+  "date": "2026-12-30",
+  "run": "08:08 carousel",
+  "posted_ts": 1798600704,
+  "format": "carousel",
+  "story": "Digital wallet disruption since early Mon 28 Dec: Easypaisa, JazzCash, UPaisa and some Raast payments failing (Tribune + Daily Pakistan); Easypaisa: security maintenance, funds safe, no return time (both); JazzCash: delays from unusually high traffic, retry (both); MoS Finance Bilal Azhar Kiani: deposits safe, SBP and National CERT working on it (Tribune + Geo). Cyberattack unconfirmed. Left out: IT official linking it to attempted cyberattacks (Tribune only), PM cyber meeting (Geo only), Rs104bn theft claim. Photos: HUM News (29 Dec), file photo Geo News, Easypaisa notice. POSTED 08:18 PKT.",
+  "topic": "consumer / banking outage",
+  "hook": "\"Deposits are safe,\" says Minister of State for Finance Bilal Azhar Kiani, as Easypaisa, JazzCash, UPaisa and some Raast payments have failed for users since early Monday.",
+  "seconds": null,
+  "source_account": "The Express Tribune, Geo News, Daily Pakistan; photos HUM News, Geo News",
+  "source_heat": null,
+  "buffer_ig": "6b3477eb816c717eb77126c1",
+  "buffer_story": "6b347800131484acae4cef22",
+  "buffer_x": "6b34780883506ddadd0fca77",
+  "x_url": null
  }
 ]
