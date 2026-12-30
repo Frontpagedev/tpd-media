@@ -1,39 +1,6 @@
 [
  {
   "date": "2026-12-02",
-  "run": "morning-0808",
-  "posted_ts": 1796181006,
-  "posted_hour_pkt": 8,
-  "format": "carousel",
-  "story": "Defence Minister Khawaja Asif tells Independent Urdu that Pakistan's forces, together with their Saudi brothers, will respond to the Houthi militia's actions 'in the coming days'; troops given a send-off for Saudi Arabia on Saturday, numbers and duration not disclosed; Makkah pact of 7 Aug (his own words on Independent Urdu's video, transcribed; Independent Urdu's report, relayed by UrduPoint; context Dawn, AP, IntelliNews)",
-  "topic": "Saudi deployment/Houthis",
-  "hook": "“Pakistan's forces, together with their Saudi brothers, will respond.”",
-  "seconds": 0,
-  "source_account": "indyurdu",
-  "source_heat": 27,
-  "buffer_ig": "6b0f8d855cc14d2c86be8bd4",
-  "buffer_ig_story": "6b0f8d99667b9591ec067874",
-  "buffer_x": "6b0f8da35cc14d2c86be9772",
-  "x_url": "https://twitter.com/ThePakDaily/status/2127965193279783358",
-  "ig_url": "https://www.instagram.com/p/DgbkX7eFhSM/",
-  "x": {
-   "views": 562,
-   "likes": 18,
-   "reposts": 0,
-   "replies": 0,
-   "quotes": 0,
-   "score": 18
-  },
-  "x_checked_h": 95.9,
-  "ig": {
-   "views": 312,
-   "likes": 2,
-   "comments": 0,
-   "score": 2
-  }
- },
- {
-  "date": "2026-12-02",
   "run": "clip-1247",
   "posted_ts": 1796198172,
   "posted_hour_pkt": 12,
@@ -5323,6 +5290,22 @@
   "buffer_ig": "6b34becb131484acae66d876",
   "buffer_ig_story": "6b34bee0131484acae66e34a",
   "buffer_x": "6b34beea57756705bfac003a",
+  "x_url": null
+ },
+ {
+  "date": "2026-12-30",
+  "run": "14:47 clip",
+  "posted_ts": 1798624684,
+  "format": "clip",
+  "story": "Mardan: women police posted as Lady Traffic Wardens on main roads; police (CPO, Mardan DPO) call it a first for KP (ARY News + 24 News, 30 Dec). ARY News package, 41.5 s, reporter stand-up + warden interview.",
+  "topic": "human/feel-good",
+  "hook": "Women traffic wardens are now directing traffic on Mardan's main roads, a step police call the first of its kind in Khyber Pakhtunkhwa.",
+  "seconds": 42.1,
+  "source_account": "@ARYNEWSOFFICIAL 2138195271762817333",
+  "source_heat": 3,
+  "buffer_ig": "6b34d580f825697b22b34398",
+  "buffer_ig_story": "6b34d592f4fbbd13cc3deae2",
+  "buffer_x": "6b34d59d131484acae70293f",
   "x_url": null
  }
 ]
