@@ -4560,6 +4560,7 @@
    "likes": 3,
    "comments": 0,
    "shares": 0,
+   "saves": 0,
    "score": 3
   }
  },
@@ -4581,10 +4582,11 @@
   "buffer_x": "6b2f567220526577bba7999b",
   "x_url": null,
   "ig": {
-   "views": 615,
+   "views": 622,
    "likes": 3,
    "comments": 0,
    "shares": 0,
+   "saves": 0,
    "score": 3
   }
  },
@@ -4604,10 +4606,11 @@
   "buffer_x": "6b2f784cb240e18b87d98ffc",
   "x_url": null,
   "ig": {
-   "views": 371,
+   "views": 374,
    "likes": 6,
    "comments": 0,
    "shares": 6,
+   "saves": 1,
    "score": 6
   }
  },
@@ -4629,10 +4632,11 @@
   "buffer_x": "6b2f8f142b0a87107432a9b6",
   "x_url": null,
   "ig": {
-   "views": 2127,
+   "views": 2163,
    "likes": 19,
    "comments": 3,
    "shares": 13,
+   "saves": 10,
    "score": 25
   }
  },
@@ -4654,10 +4658,11 @@
   "buffer_x": "6b2fa21b20526577bbc113c7",
   "x_url": null,
   "ig": {
-   "views": 4547,
+   "views": 4552,
    "likes": 11,
    "comments": 0,
    "shares": 10,
+   "saves": 2,
    "score": 11
   }
  },
@@ -4679,10 +4684,11 @@
   "buffer_x": "6b2fb9523b7750b7eafcf7e9",
   "x_url": null,
   "ig": {
-   "views": 330,
+   "views": 336,
    "likes": 0,
    "comments": 0,
    "shares": 0,
+   "saves": 1,
    "score": 0
   }
  },
@@ -4722,10 +4728,11 @@
   "buffer_x": "6b2fd20b3b7750b7ea06a50a",
   "x_url": null,
   "ig": {
-   "views": 664,
+   "views": 700,
    "likes": 5,
    "comments": 0,
    "shares": 1,
+   "saves": 2,
    "score": 5
   }
  },
@@ -4747,10 +4754,11 @@
   "buffer_x": "6b2fe9e608ffecf39e885a8a",
   "x_url": null,
   "ig": {
-   "views": 516,
+   "views": 525,
    "likes": 4,
    "comments": 0,
    "shares": 1,
+   "saves": 0,
    "score": 4
   }
  },
@@ -4778,10 +4786,11 @@
   "buffer_x": "6b30828be8ca6160c7147938",
   "x_url": null,
   "ig": {
-   "views": 275,
+   "views": 280,
    "likes": 1,
    "comments": 0,
    "shares": 0,
+   "saves": 0,
    "score": 1
   }
  },
@@ -4803,10 +4812,11 @@
   "buffer_x": "6b30a8bcc0bef71c6913eabf",
   "x_url": null,
   "ig": {
-   "views": 586,
+   "views": 596,
    "likes": 11,
    "comments": 3,
    "shares": 0,
+   "saves": 2,
    "score": 17
   }
  },
@@ -4828,11 +4838,12 @@
   "buffer_x": "6b30cb3737f76de5f0d5c3cf",
   "x_url": null,
   "ig": {
-   "views": 183,
+   "views": 187,
    "likes": 1,
-   "comments": 0,
+   "comments": 1,
    "shares": 0,
-   "score": 1
+   "saves": 0,
+   "score": 3
   }
  },
  {
@@ -4853,10 +4864,11 @@
   "buffer_x": "6b30e08f7ef1858d8507fee0",
   "x_url": null,
   "ig": {
-   "views": 182,
+   "views": 184,
    "likes": 2,
    "comments": 0,
    "shares": 0,
+   "saves": 0,
    "score": 2
   }
  },
@@ -4878,11 +4890,12 @@
   "buffer_x": "6b30f3b2e1a66c0620b7efdd",
   "x_url": null,
   "ig": {
-   "views": 394,
-   "likes": 2,
+   "views": 400,
+   "likes": 3,
    "comments": 0,
    "shares": 1,
-   "score": 2
+   "saves": 0,
+   "score": 3
   }
  },
  {
@@ -4903,10 +4916,11 @@
   "buffer_x": "6b310ac5d03096894381a1ae",
   "x_url": null,
   "ig": {
-   "views": 545,
+   "views": 554,
    "likes": 8,
    "comments": 1,
    "shares": 0,
+   "saves": 2,
    "score": 10
   }
  },
@@ -4928,10 +4942,11 @@
   "buffer_x": "6b312208becfa982017c8368",
   "x_url": null,
   "ig": {
-   "views": 619,
+   "views": 662,
    "likes": 5,
    "comments": 0,
    "shares": 1,
+   "saves": 1,
    "score": 5
   }
  },
@@ -4953,10 +4968,11 @@
   "buffer_x": "6b313a6dbecfa9820186ad16",
   "x_url": null,
   "ig": {
-   "views": 293,
+   "views": 301,
    "likes": 4,
    "comments": 0,
    "shares": 0,
+   "saves": 0,
    "score": 4
   }
  },
@@ -4978,10 +4994,11 @@
   "buffer_x": "6b31d42031208f43e1d2111b",
   "x_url": null,
   "ig": {
-   "views": 147,
+   "views": 159,
    "likes": 2,
    "comments": 0,
    "shares": 0,
+   "saves": 1,
    "score": 2
   }
  },
@@ -5003,11 +5020,12 @@
   "buffer_x": "6b31fa0f65381f754b8cb37e",
   "x_url": null,
   "ig": {
-   "views": 792,
-   "likes": 10,
+   "views": 869,
+   "likes": 11,
    "comments": 0,
    "shares": 0,
-   "score": 10
+   "saves": 3,
+   "score": 11
   }
  },
  {
@@ -5028,10 +5046,11 @@
   "buffer_x": "6b321b121ba997d516344409",
   "x_url": null,
   "ig": {
-   "views": 163,
+   "views": 199,
    "likes": 1,
    "comments": 0,
-   "shares": 1,
+   "shares": 2,
+   "saves": 1,
    "score": 1
   }
  },
@@ -5052,10 +5071,11 @@
   "x_url": null,
   "note": "X skipped: our X already carried a Hasina clip at 12:57 PKT (website pipeline)",
   "ig": {
-   "views": 237,
+   "views": 250,
    "likes": 5,
    "comments": 0,
    "shares": 2,
+   "saves": 0,
    "score": 5
   }
  },
@@ -5075,10 +5095,11 @@
   "buffer_x": "6b324648c62895d0de6a75f5",
   "x_url": null,
   "ig": {
-   "views": 255,
+   "views": 272,
    "likes": 2,
    "comments": 0,
    "shares": 0,
+   "saves": 1,
    "score": 2
   }
  },
@@ -5098,10 +5119,11 @@
   "buffer_x": "6b325c4f68f15583ca2e4cf5",
   "x_url": null,
   "ig": {
-   "views": 130,
+   "views": 159,
    "likes": 1,
    "comments": 0,
    "shares": 0,
+   "saves": 0,
    "score": 1
   }
  },
@@ -5121,10 +5143,11 @@
   "buffer_x": "6b3274e9fcf6738affb373ba",
   "x_url": null,
   "ig": {
-   "views": 158,
+   "views": 174,
    "likes": 1,
    "comments": 0,
    "shares": 0,
+   "saves": 0,
    "score": 1
   }
  },
@@ -5144,10 +5167,11 @@
   "buffer_x": "6b328c2bb3ada339866bad16",
   "x_url": null,
   "ig": {
-   "views": 469,
+   "views": 631,
    "likes": 2,
    "comments": 0,
    "shares": 0,
+   "saves": 1,
    "score": 2
   }
  },
@@ -5165,7 +5189,15 @@
   "buffer_ig": "6b3326102e0f5d2fa04d8794",
   "buffer_ig_story": "6b3326287cf40506c86fd5b7",
   "buffer_x": "6b3326317cf40506c86fda27",
-  "x_url": null
+  "x_url": null,
+  "ig": {
+   "views": 369,
+   "likes": 4,
+   "comments": 0,
+   "shares": 1,
+   "saves": 0,
+   "score": 4
+  }
  },
  {
   "date": "2026-12-29",
@@ -5181,7 +5213,15 @@
   "buffer_ig": "6b334d452e0f5d2fa05a77c0",
   "buffer_ig_story": "6b334d574d86a6890ebf152b",
   "buffer_x": "6b334d617cf40506c87c904d",
-  "x_url": null
+  "x_url": null,
+  "ig": {
+   "views": 417,
+   "likes": 3,
+   "comments": 0,
+   "shares": 4,
+   "saves": 1,
+   "score": 3
+  }
  },
  {
   "date": "2026-12-29",
@@ -5197,7 +5237,15 @@
   "buffer_ig": "6b336ddc540cfa944391c074",
   "buffer_story": "6b336df02e0f5d2fa067c971",
   "buffer_x": "6b336df8f01cea63a0e72741",
-  "x_url": null
+  "x_url": null,
+  "ig": {
+   "views": 83,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "saves": 0,
+   "score": 0
+  }
  },
  {
   "date": "2026-12-29",
@@ -5213,7 +5261,15 @@
   "buffer_ig": "6b3384bb5a6ad1030a3bca0e",
   "buffer_ig_story": "6b3384d313c76ae06237ccb7",
   "buffer_x": "6b3384e013c76ae06237dbbd",
-  "x_url": null
+  "x_url": null,
+  "ig": {
+   "views": 276,
+   "likes": 18,
+   "comments": 0,
+   "shares": 1,
+   "saves": 2,
+   "score": 18
+  }
  },
  {
   "date": "2026-12-29",
@@ -5229,7 +5285,15 @@
   "buffer_ig": "6b3397ab915474806abad7a7",
   "buffer_ig_story": "6b3397b520d34eac647eeed7",
   "buffer_x": "6b3397bf97e6bc50b0459fcc",
-  "x_url": null
+  "x_url": null,
+  "ig": {
+   "views": 122,
+   "likes": 1,
+   "comments": 0,
+   "shares": 0,
+   "saves": 0,
+   "score": 1
+  }
  },
  {
   "date": "2026-12-29",
@@ -5245,7 +5309,15 @@
   "buffer_ig": "6b33aec8ee76f8b08ef181ff",
   "buffer_ig_story": "6b33aee42a68e87cc6522834",
   "buffer_x": "6b33aefc83506ddaddba57ed",
-  "x_url": null
+  "x_url": null,
+  "ig": {
+   "views": 163,
+   "likes": 1,
+   "comments": 0,
+   "shares": 1,
+   "saves": 0,
+   "score": 1
+  }
  },
  {
   "date": "2026-12-29",
@@ -5261,7 +5333,15 @@
   "buffer_ig": "6b33c6298c7ad6599fca295a",
   "buffer_story": "6b33c63d131484acae01955a",
   "buffer_x": "6b33c64783506ddaddc4d033",
-  "x_url": null
+  "x_url": null,
+  "ig": {
+   "views": 240,
+   "likes": 2,
+   "comments": 2,
+   "shares": 1,
+   "saves": 1,
+   "score": 6
+  }
  },
  {
   "date": "2026-12-29",
@@ -5277,6 +5357,14 @@
   "buffer_ig": "6b33de458c7ad6599fd508ff",
   "buffer_ig_story": "6b33de58929979eff752ca45",
   "buffer_x": "6b33de6083506ddaddcf6064",
-  "x_url": null
+  "x_url": null,
+  "ig": {
+   "views": 217,
+   "likes": 2,
+   "comments": 0,
+   "shares": 0,
+   "saves": 0,
+   "score": 2
+  }
  }
 ]
