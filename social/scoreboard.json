@@ -1,39 +1,6 @@
 [
  {
   "date": "2026-12-04",
-  "run": "clip-1747",
-  "posted_ts": 1796389267,
-  "format": "clip",
-  "story": "PM Shehbaz Sharif holds a bilateral meeting with Iran's President Masoud Pezeshkian in Tehran before the 18th ECO Summit (4 Dec), Ishaq Dar present; PM Office says he stressed that restraint, dialogue and diplomacy offer the only sustainable path to peace and stability, and that Pezeshkian appreciated Pakistan's diplomatic efforts (meeting: PM Office statement and Iran's government account, which posted its own footage; Hum News English and Pakistan Observer reports; what was said is the PM Office's account only, attributed as such; PM Office handout footage, silent, music bed)",
-  "topic": "PM abroad / Iran",
-  "hook": "PM Shehbaz Sharif has told Iran's President Pezeshkian that restraint, dialogue and diplomacy are the only sustainable path to peace, the PM Office says.",
-  "seconds": 31.4,
-  "source_account": "PakPMO",
-  "source_heat": 32.0,
-  "buffer_ig": "6b12b95ec8db71093f723fcd",
-  "buffer_ig_duplicate": "6b12b9b560279ccfc29d02a1",
-  "buffer_story": "6b12b9d760279ccfc29d31a8",
-  "buffer_x": "6b12b9c8b8335b08b4ff445c",
-  "x_url": "https://x.com/1308843569906626561/status/2128837240667144388",
-  "ig_url": "https://www.instagram.com/reel/DghwwvLyiOb/",
-  "x": {
-   "views": 335,
-   "likes": 11,
-   "reposts": 2,
-   "replies": 0,
-   "quotes": 0,
-   "score": 15
-  },
-  "x_checked_h": 95.8,
-  "ig": {
-   "views": 220,
-   "likes": 6,
-   "comments": 0,
-   "score": 6
-  }
- },
- {
-  "date": "2026-12-04",
   "run": "evening-1923",
   "posted_ts": 1796396000,
   "format": "video",
@@ -5205,6 +5172,32 @@
   "buffer_ig": "6b363975897ea29066061e07",
   "buffer_ig_story": "6b363980066df54c82066bb6",
   "buffer_x": "6b36398b5871fb99d5d12389",
+  "x_url": null
+ },
+ {
+  "date": "2026-12-31",
+  "run": "19:23 evening",
+  "posted_ts": 1798727741,
+  "format": "video",
+  "story": "Reported G-Wagon wedding gift: journalist Murtaza Ali Shah reported on X (30 Dec, citing sources) that CM Maryam Nawaz gave daughter Mahnoor Safdar a black Mercedes-AMG G63, >£200,000, his estimate ~Rs70m before duties/taxes (his post + Minute Mirror); family has not confirmed or commented (Minute Mirror + our 17:11 report). Punjab Info Minister Azma Bokhari at press conference Thu 31 Dec, asked if true and where the money came from: personal matter, not Punjab government's concern, 'For God's sake, leave daughters alone' (Exact Press Intl video + Reviewit.pk). Left out: Rs200-250m figure (reporter's question, one source). Footage: Exact Press Intl (DGPR presser), @MNS_Updates, 24 News (26 Dec rukhsati); Murtaza's post graphic labelled as graphic. POSTED 19:35 PKT.",
+  "topic": "politics/named face/controversy",
+  "hook": "\"For God's sake, leave daughters alone.\" Punjab Information Minister Azma Bokhari, asked today about a report that Chief Minister Maryam Nawaz gave her daughter Mahnoor a G-Wagon as a wedding gift.",
+  "seconds": 66.6,
+  "source_account": "@MurtazaViews (X) / Exact Press International",
+  "source_heat": {
+   "MurtazaViews_report": {
+    "views": 271811,
+    "likes": 544,
+    "reposts": 160,
+    "age_h": 26.9,
+    "heat": 53.5
+   }
+  },
+  "buffer_ig": [
+   "6b36683d1ce30ac4b7839c06",
+   "6b3668502d966fc1e33add11"
+  ],
+  "buffer_x": "6b3668591ce30ac4b783a2fe",
   "x_url": null
  }
 ]
