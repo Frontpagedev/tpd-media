@@ -5,8 +5,7 @@ Last rewritten: 31 Dec 2026 08:20 PKT. IG refreshed from ONE Buffer list_posts (
 - Bottom 3 (48 h+): Chiniot family carousel 103; Atif Aslam still single 148; Chitral coach clip 162. Shared: accident/rescue or a feel-good still with no tension; carousels and stills of events. Newer lows: cold-wave carousel 82, Farhan carousel 93, wallet-outage carousel 195.
 - By format, 24-30 Dec: singles 954 avg (6), videos 563 (7), clips 530 (18), carousels 294 (19). Carousels are our weakest format, every day.
 - 30 Dec experiment (question hook 'Is your money safe?' at 08:08): 195 at ~29 h, under the 400 bar. Verdict: drop consumer-outage and question hooks from 08:08.
-- TREND: IG 24-30 Dec 24,815 views on 50 posts (496/post) vs 17-23 Dec 12,493 on 33 posts with numbers (379/post): views +99%, per post +31%; likes+comments+shares 302 vs 121 (+150%). But views per post per day have fallen or stayed flat since 26 Dec (1,187 -> 395 -> 347 -> 290 -> ~314 on 30 Dec, young). heat.py trend (-87%) is missing X data since ~20 Dec: ignore it.
-- Stories reach 4-30 people: keep posting them, never judge a piece by them.
+- TREND: IG 24-30 Dec 24,815 views on 50 posts (496/post) vs 17-23 Dec 12,493 on 33 posts with numbers (379/post): views +99%, per post +31%; likes+comments+shares 302 vs 121 (+150%). But views per post per day have fallen or stayed flat since 26 Dec (1,187 -> 395 -> 347 -> 290 -> ~314 on 30 Dec, young). heat.py trend (-87%) is missing X data since ~20 Dec: ignore it. Stories reach 4-30: post them, never judge by them.
 ## Standing rules (each backed by at least 3 posts)
 1. A named face or a person in trouble, in line one, on a real picture of them wins (Guriya Jani 4,552, Saba Qamar 1,265, Al Jazeera 1,334, mehndi 846).
 2. Crime/shock with real moving footage wins (Rawalpindi CCTV 2,163, Landhi VIP 869, Karachi VIP 596).
