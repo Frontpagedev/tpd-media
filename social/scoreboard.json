@@ -1,35 +1,5 @@
 [
  {
-  "date": "2026-12-04",
-  "run": "evening-1923",
-  "posted_ts": 1796396000,
-  "format": "video",
-  "story": "Bilawal Bhutto-Zardari, opening the Maryam Bashir Dawood Children's Hospital in Karachi (Fri 4 Dec, with Sindh CM Murad Ali Shah and Mayor Murtaza Wahab): 'History shows that politicians are made to fight among themselves', after every 10 years the system is dismantled and a new one brought in, 'We will have to break this tradition'; parties should compete on public service, not on how many opposition members a government can arrest (paraphrase); will not let Karachi's past conditions return (quotes as printed by Aaj English; the same points in reported speech in 24NewsHD; his own words on PPP Media Cell's handout video, bites checked against the transcript)",
-  "topic": "Bilawal / political reset",
-  "hook": "\"History shows that politicians are made to fight among themselves,\" Bilawal Bhutto-Zardari says. \"We will have to break this tradition.\"",
-  "seconds": 71.7,
-  "source_account": "MediaCellPPP",
-  "source_heat": 137.5,
-  "buffer_ig": "6b12d42304d3ea9ea637652c",
-  "buffer_x": "6b12d43e04d3ea9ea637703c",
-  "x_url": "https://twitter.com/ThePakDaily/status/2128865659308138709",
-  "x": {
-   "views": 121,
-   "likes": 10,
-   "reposts": 1,
-   "replies": 0,
-   "quotes": 0,
-   "score": 12
-  },
-  "x_checked_h": 95.6,
-  "ig": {
-   "views": 239,
-   "likes": 0,
-   "comments": 0,
-   "score": 0
-  }
- },
- {
   "date": "2026-12-05",
   "run": "morning-0808",
   "posted_ts": 1796440867,
@@ -5198,6 +5168,22 @@
    "6b3668502d966fc1e33add11"
   ],
   "buffer_x": "6b3668591ce30ac4b783a2fe",
+  "x_url": null
+ },
+ {
+  "date": "2026-12-31",
+  "run": "21:13 carousel",
+  "posted_ts": 1798733835,
+  "format": "carousel",
+  "story": "23 security personnel martyred in a day (ISPR, Thu 31 Dec): 18 in Noshki, Balochistan, where after IBOs killed 10 terrorists, attackers hit the Ani border post with armed quadcopters and fire raid, reinforcements killed 13 (Geo + Tribune); 5 soldiers martyred in South Waziristan, named, 22 terrorists killed in KP incl. ringleader Lal Muhammad alias Jangi (Geo + Tribune); CRSS: 2026 deadliest since 2015, 3,801 deaths, 1,142 incidents, +11%, Balochistan 1,926 (Dawn + Geo/The News). Left out: martyrs' ages (Tribune only), ministry 4,813 figure (Geo only), 96% share (Geo only). Photos: ISPR portraits via Geo; file photos Tribune, Geo, AFP via Dawn. 4 slides. POSTED 21:16 PKT.",
+  "topic": "security/terrorism",
+  "hook": "23 security personnel martyred in a single day",
+  "seconds": 0,
+  "source_account": "ISPR via Geo News / Express Tribune",
+  "source_heat": null,
+  "buffer_ig": "6b367fe043c065e745e2039b",
+  "buffer_story": "6b367ff3897ea290662787d5",
+  "buffer_x": "6b367ffebb0f54f22df51a14",
   "x_url": null
  }
 ]
