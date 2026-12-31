@@ -1,38 +1,6 @@
 [
  {
   "date": "2026-12-03",
-  "run": "clip-1747",
-  "posted_ts": 1796302492,
-  "posted_hour_pkt": 17,
-  "format": "card",
-  "story": "Interior Minister Mohsin Naqvi, at the Islamabad Bar Association's Lawyers Complex inauguration on Thursday, calls PM Shehbaz Sharif 'the linchpin of this entire system' and says that without him the system might have collapsed long ago; in July he had said the governance system had collapsed (Dawn, 24NewsHD, Express Tribune; July remark: Dawn and 24NewsHD of 5 Aug). Quote card over a UK Home Office file photo (CC BY 2.0) because the only video carried ARY and Thursday Times branding",
-  "topic": "government/Naqvi on Shehbaz and the system",
-  "hook": "\"If it were not for this one person, the system might have collapsed long ago.\"",
-  "seconds": 9.6,
-  "source_account": "ARYNEWSOFFICIAL",
-  "source_heat": 74.8,
-  "buffer_ig": "6b1166cbb513ce20871909e3",
-  "buffer_ig_story": "6b1166df0486f6e453eeb082",
-  "buffer_x": "6b1166d666903f573abac4e2",
-  "x_url": "https://x.com/ThePakDaily/status/2128473296077218270",
-  "x": {
-   "views": 322,
-   "likes": 10,
-   "reposts": 1,
-   "replies": 0,
-   "quotes": 1,
-   "score": 14
-  },
-  "x_checked_h": 95.9,
-  "ig": {
-   "views": 559,
-   "likes": 2,
-   "comments": 0,
-   "score": 2
-  }
- },
- {
-  "date": "2026-12-03",
   "run": "evening-1923",
   "posted_ts": 1796308535,
   "posted_hour_pkt": 19,
@@ -5268,6 +5236,22 @@
   "buffer_ig": "6b35c874897ea29066d9bef8",
   "buffer_ig_story": "6b35c87e2d966fc1e3f71e7e",
   "buffer_x": "6b35c8876fcef7f14c50b607",
+  "x_url": null
+ },
+ {
+  "date": "2026-12-31",
+  "run": "10:47 clip",
+  "posted_ts": 1798696917,
+  "format": "clip",
+  "story": "Shaukat Khanum Karachi (third, largest SKMCH, DHA City) opened Tue 29 Dec without jailed founder Imran Khan; empty chair on stage; CEO Dr Faisal Sultan: 'His absence is certainly being felt' (Dawn + Express Tribune)",
+  "topic": "Imran Khan / Shaukat Khanum",
+  "hook": "\"His absence is certainly being felt.\"",
+  "seconds": 55.6,
+  "source_account": "@CapitalTVLive (video); story heat from @ImranKhanPTI live 351,707 views, @iqrarulhassan 46,471",
+  "source_heat": "PTIofficial clip heat 35.7 (highest found)",
+  "buffer_ig": "6b35efa80ddb17bb3e42415a",
+  "buffer_ig_story": "6b35efbabb0f54f22db30c32",
+  "buffer_x": "6b35efc50ddb17bb3e424761",
   "x_url": null
  }
 ]
