@@ -1,36 +1,6 @@
 [
  {
   "date": "2026-12-04",
-  "run": "clip-1247",
-  "posted_ts": 1796371035,
-  "format": "clip",
-  "story": "Anti-terrorism court in Lahore grants nine more days' physical remand of PTI worker Syeda Fatima Haider in the Jinnah House attack case (FIR 96/23); police had asked for 30; she had already spent 19 days on physical remand; her lawyer Yousuf Wain asked for judicial remand and says she was arrested on her way to court to seek bail (24NewsHD, Daily Times headline; the lawyer's own phone video posted by PTI, first 64 s, cut before his remarks on the judiciary)",
-  "topic": "PTI / courts",
-  "hook": "An anti-terrorism court in Lahore has sent PTI worker Syeda Fatima Haider back into police custody for nine more days in the Jinnah House attack case.",
-  "seconds": 64.9,
-  "source_account": "PTIofficial",
-  "source_heat": 135,
-  "buffer_ig": "6b1272bbcdf2d3a0413c5dfc",
-  "buffer_x": "6b1272c6cdf2d3a0413c6194",
-  "x_url": "https://x.com/ThePakDaily/status/2128761042972934589",
-  "x": {
-   "views": 163,
-   "likes": 10,
-   "reposts": 0,
-   "replies": 0,
-   "quotes": 0,
-   "score": 10
-  },
-  "x_checked_h": 93.8,
-  "ig": {
-   "views": 330,
-   "likes": 4,
-   "comments": 0,
-   "score": 4
-  }
- },
- {
-  "date": "2026-12-04",
   "run": "clip-1747",
   "posted_ts": 1796389267,
   "format": "clip",
@@ -5219,6 +5189,22 @@
   "buffer_ig": "6b36285f2d966fc1e31d5a2b",
   "buffer_ig_story": "6b362871897ea29066fee6ac",
   "buffer_x": "6b36287c0ddb17bb3e5a04e7",
+  "x_url": null
+ },
+ {
+  "date": "2026-12-31",
+  "run": "16:13 single",
+  "posted_ts": 1798715765,
+  "format": "single",
+  "story": "Russian tourist Pipiakova Natalia, in Hushe Valley (Ghanche, G-B) since 24 Dec with special permission, stranded by heavy snow and evacuated Thu 31 Dec by Rescue 1122, police and district administration (G-B Home Department via Express Tribune + 24 News); context: Jaglot-Skardu road blocked near Basho by avalanche, nine emergency shelters in Rondu (both). Left out: NDMA 4 deaths in G-B (Tribune only).",
+  "topic": "human/rescue/foreign tourist",
+  "hook": "A Russian tourist cut off by heavy snow in Gilgit-Baltistan's remote Hushe Valley has been brought out safely.",
+  "seconds": null,
+  "source_account": "24 News / Express Tribune",
+  "source_heat": null,
+  "buffer_ig": "6b363975897ea29066061e07",
+  "buffer_ig_story": "6b363980066df54c82066bb6",
+  "buffer_x": "6b36398b5871fb99d5d12389",
   "x_url": null
  }
 ]
