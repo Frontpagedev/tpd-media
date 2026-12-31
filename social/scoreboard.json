@@ -1,37 +1,5 @@
 [
  {
-  "date": "2026-12-03",
-  "run": "evening-1923",
-  "posted_ts": 1796308535,
-  "posted_hour_pkt": 19,
-  "format": "video",
-  "story": "PM Shehbaz Sharif's last day of his four-day Russia visit (30 Nov to 3 Dec) in St Petersburg: wreath and a moment of silence at the Motherland Monument, Piskaryovskoye Memorial Cemetery, for the dead of the Siege of Leningrad, anthems of both countries played; Petersburg Cathedral Mosque, briefed on its construction and history; tomb of Peter the Great at the Peter and Paul Cathedral; met Tatarstan's head Rustam Minnikhanov and invited a Tatarstan business delegation to the next Pakistan-Russia Business Forum; Tehran on Friday 4 Dec for the 18th ECO Summit (APP, Dawn, Express Urdu, PM Office statements; footage PM Office handouts). Left out: the mosque's 1910 date (PM Office wording only, the mosque opened later), 420,000 civilians and 70,000 soldiers buried (APP only), the meeting with Governor Beglov (scheduled, not confirmed).",
-  "topic": "Russia visit",
-  "hook": "PM Shehbaz Sharif spent the last day of his four-day Russia visit in St Petersburg",
-  "seconds": 68.8,
-  "source_account": "PakPMO",
-  "source_heat": 106,
-  "buffer_ig": "6b117e2c0486f6e453fccbe1",
-  "buffer_ig_story": "6b117e4350865cf05745d502",
-  "buffer_x": "6b117e370e91d24230d37c1a",
-  "x_url": "https://x.com/ThePakDaily/status/2128498412089643517",
-  "x": {
-   "views": 228,
-   "likes": 10,
-   "reposts": 0,
-   "replies": 0,
-   "quotes": 0,
-   "score": 10
-  },
-  "x_checked_h": 95.8,
-  "ig": {
-   "views": 360,
-   "likes": 12,
-   "comments": 1,
-   "score": 14
-  }
- },
- {
   "date": "2026-12-04",
   "run": "morning-0808",
   "posted_ts": 1796354646,
@@ -5252,6 +5220,22 @@
   "buffer_ig": "6b35efa80ddb17bb3e42415a",
   "buffer_ig_story": "6b35efbabb0f54f22db30c32",
   "buffer_x": "6b35efc50ddb17bb3e424761",
+  "x_url": null
+ },
+ {
+  "date": "2026-12-31",
+  "run": "13:13 carousel",
+  "posted_ts": 1798705085,
+  "format": "carousel",
+  "story": "Sheikhupura workshop roof collapse (Wed 30 Dec): 6 workers killed, 14 injured after LPG bowser tipped in leak test (FIR); owners and manager booked under s.322; timeline with Sheikhupura tuition-centre collapse 21 Dec (4 children + teacher) and Lahore tuition centre 30 Jun (at least 14 children)",
+  "topic": "accident/accountability",
+  "hook": "Six workers were killed and 14 injured on Wednesday when the wall and roof of an industrial workshop in Sheikhupura came down on them.",
+  "seconds": 0,
+  "source_account": "Geo News / The Express Tribune / Reuters photos",
+  "source_heat": null,
+  "buffer_ig": "6b360f950ddb17bb3e4fa5ec",
+  "buffer_ig_story": "6b360fa85871fb99d5bfad35",
+  "buffer_x": "6b360fb11ce30ac4b75c824a",
   "x_url": null
  }
 ]
