@@ -1,39 +1,6 @@
 [
  {
   "date": "2026-12-04",
-  "run": "morning-0808",
-  "posted_ts": 1796354646,
-  "posted_hour_pkt": 8,
-  "format": "carousel",
-  "story": "Defence Minister Khawaja Asif, asked by Asma Shirazi on Hum News' Faisla Aap Ka (Thu 3 Dec) which ministers he meant when he said some want to be prime minister: whenever there is a crisis some people have such a wish, the PML-N too has candidates, 'have me swear any oath you like, I have no agenda to become prime minister' (his own words on the programme's video, transcribed; Asma Shirazi's post; UrduPoint). Joined with Mohsin Naqvi the same day calling Shehbaz Sharif 'the linchpin of this entire system' (Dawn, 24NewsHD, Express Tribune) and Bilawal on 20 Nov in Karachi wanting Shehbaz to be the first PM to complete a five-year term, politicians usually 'plot his fall' (Dawn, Aaj English); backdrop: the reset and new-provinces referendum row between PML-N and PPP (Dawn, Hum English, Express Tribune). Left out: whether Asif named anyone (only an 89 s clip seen), 'candidates sitting ready at all times' (audio unclear), 'no elected PM has completed five years' kept to the closing question only.",
-  "topic": "politics/PM's chair, coalition",
-  "hook": "Defence Minister Khawaja Asif says the PML-N has its own candidates for prime minister, and swears he is not one of them.",
-  "seconds": 0,
-  "source_account": "asmashirazi",
-  "source_heat": 26,
-  "buffer_ig": "6b1232562171fcbd6b06bcd8",
-  "buffer_ig_story": "6b12326a5d26d3b54cfd4b25",
-  "buffer_x": "6b123274714919c4a863114e",
-  "x_url": "https://x.com/ThePakDaily/status/2128691918355750926",
-  "ig_url": "https://www.instagram.com/p/Dggu29Ajr4B/",
-  "x": {
-   "views": 358,
-   "likes": 8,
-   "reposts": 0,
-   "replies": 0,
-   "quotes": 0,
-   "score": 8
-  },
-  "x_checked_h": 95.8,
-  "ig": {
-   "views": 219,
-   "likes": 5,
-   "comments": 0,
-   "score": 5
-  }
- },
- {
-  "date": "2026-12-04",
   "run": "clip-1247",
   "posted_ts": 1796371035,
   "format": "clip",
@@ -5236,6 +5203,22 @@
   "buffer_ig": "6b360f950ddb17bb3e4fa5ec",
   "buffer_ig_story": "6b360fa85871fb99d5bfad35",
   "buffer_x": "6b360fb11ce30ac4b75c824a",
+  "x_url": null
+ },
+ {
+  "date": "2026-12-31",
+  "run": "14:47",
+  "posted_ts": 1798711436,
+  "format": "clip",
+  "story": "Neetu Kapoor and daughter Riddhima joined Humayun Saeed singing the 'Mere Paas Tum Ho' title track at a Dubai gathering where Rahat Fateh Ali Khan performed; AICWA demands unconditional public apology and pledge to cut ties with Pakistani artists; no response reported (Deccan Herald + Open Magazine). Left out: Ashoke Pandit (DH only), 29 Dec date (Open only), Operation Sindoor 'mocking' allegation.",
+  "topic": "showbiz/India-Pakistan",
+  "hook": "Neetu Kapoor and her daughter Riddhima joined Humayun Saeed in singing the \"Mere Paas Tum Ho\" title track at a Dubai gathering where Rahat Fateh Ali Khan performed.",
+  "seconds": 19.9,
+  "source_account": "TrulyMonica",
+  "source_heat": 638,
+  "buffer_ig": "6b36285f2d966fc1e31d5a2b",
+  "buffer_ig_story": "6b362871897ea29066fee6ac",
+  "buffer_x": "6b36287c0ddb17bb3e5a04e7",
   "x_url": null
  }
 ]
