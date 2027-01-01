@@ -1,37 +1,6 @@
 [
  {
   "date": "2026-12-05",
-  "run": "clip-1247",
-  "posted_ts": 1796457319,
-  "format": "clip",
-  "story": "Bilawal Bhutto-Zardari's video message before Sindh Culture Day (6 Dec): Sindhi-, Urdu-, Balochi-, Saraiki-, Pashto- and Balti-speaking Sindhis mark the day together without distinction and reject the politics of hate and division; PPP to hold Culture Day events in every district of Sindh (his own video and post on X, 5 Dec 11:50 PKT; Ummat News 5 Dec 12:44 PKT). Last 44 s of the 80 s message, pre-cropped to 4:5. Theme translation left out: Ummat's English differs from what he says on the video",
-  "topic": "PPP/Bilawal Sindh Culture Day",
-  "hook": "\"Reject the politics of hate and division.\"",
-  "seconds": 44.7,
-  "source_account": "BBhuttoZardari",
-  "source_heat": 910,
-  "buffer_ig": "6b13c426eaa13026b64f73c6",
-  "buffer_ig_story": "6b13c437eaa13026b64f769f",
-  "buffer_x": "6b13c441a9e9f3efc013557b",
-  "x_url": "https://x.com/ThePakDaily/status/2129123362802704827",
-  "x": {
-   "views": 198,
-   "likes": 9,
-   "reposts": 0,
-   "replies": 1,
-   "quotes": 0,
-   "score": 11
-  },
-  "x_checked_h": 93.8,
-  "ig": {
-   "views": 295,
-   "likes": 3,
-   "comments": 0,
-   "score": 3
-  }
- },
- {
-  "date": "2026-12-05",
   "run": "clip-1747",
   "posted_ts": 1796475298,
   "format": "clip",
@@ -5216,6 +5185,22 @@
   "buffer_ig": "6b371a22392b2fb2d37c3408",
   "buffer_ig_story": "6b371a367dc5efb2730309d6",
   "buffer_x": "6b371a3f7dc5efb273030ebf",
+  "x_url": null
+ },
+ {
+  "date": "2027-01-01",
+  "run": "10:47",
+  "posted_ts": 1798783180,
+  "format": "card",
+  "story": "Quaid-i-Azam University shut for three weeks (Registrar notification QAU/Reg./2026-957, 31 Dec) citing damage to university buses and property; resident students told to vacate hostels by 2 PM 1 Jan; hostel utilities cut; terminal exams rescheduled (QAU notice + Dunya News + The Nation). IG caption also carried QSF's 10 demands (Dunya only; single-source slip, flagged to editor); X text left it out.",
+  "topic": "education/students",
+  "hook": "Quaid-i-Azam University has shut for three weeks, and every resident student has been told to leave the hostels by 2 PM on 1 January.",
+  "seconds": 10.6,
+  "source_account": "QAU_Official",
+  "source_heat": null,
+  "buffer_ig": "6b3740cb85d68a419c0aa17e",
+  "buffer_ig_story": "6b3740e05871fb99d541420c",
+  "buffer_x": "6b3740f45871fb99d54168ac",
   "x_url": null
  }
 ]
