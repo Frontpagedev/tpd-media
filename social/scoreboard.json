@@ -1,37 +1,6 @@
 [
  {
   "date": "2026-12-05",
-  "run": "morning-0808",
-  "posted_ts": 1796440867,
-  "format": "carousel",
-  "story": "Militants attack the camp of the Reko Diq copper-gold project in Chagai, Balochistan, and take hostages including foreign nationals; rescue operation under way; Barrick confirms (sources: Geo with Reuters, TRT World, BBC Urdu, Independent Urdu)",
-  "topic": "security-balochistan",
-  "hook": "Militants have attacked the Reko Diq mining camp in Balochistan's Chagai district and taken hostages, foreign nationals among them, the provincial government says.",
-  "seconds": 0,
-  "source_account": "MichaelKugelman",
-  "source_heat": 551.5,
-  "buffer_ig": "6b138303791eaf0af249215e",
-  "buffer_x": "6b13831f440ea31429580842",
-  "x_url": "https://twitter.com/ThePakDaily/status/2129053415846146297",
-  "ig_url": "https://www.instagram.com/p/DgjTPnwEQht/",
-  "x": {
-   "views": 444,
-   "likes": 10,
-   "reposts": 1,
-   "replies": 1,
-   "quotes": 0,
-   "score": 14
-  },
-  "x_checked_h": 95.9,
-  "ig": {
-   "views": 882,
-   "likes": 13,
-   "comments": 0,
-   "score": 13
-  }
- },
- {
-  "date": "2026-12-05",
   "run": "clip-1247",
   "posted_ts": 1796457319,
   "format": "clip",
@@ -5232,5 +5201,21 @@
    "shares": 1,
    "score": 5
   }
+ },
+ {
+  "date": "2027-01-01",
+  "run": "08:08 morning",
+  "posted_ts": 1798773334,
+  "format": "carousel",
+  "story": "Karachi New Year aerial firing (night of 31 Dec-1 Jan): 2 children killed, at least 23 wounded, 110+ arrested incl. SI Amanullah of Iqbal Market PS (Geo, Express, Dunya)",
+  "topic": "crime/human",
+  "hook": "Two children were killed and at least 23 people wounded as Karachi welcomed 2027 with gunfire.",
+  "seconds": 0,
+  "source_account": "Geo News / Express News / Dunya News (sites; X heat not measurable)",
+  "source_heat": null,
+  "buffer_ig": "6b371a22392b2fb2d37c3408",
+  "buffer_ig_story": "6b371a367dc5efb2730309d6",
+  "buffer_x": "6b371a3f7dc5efb273030ebf",
+  "x_url": null
  }
 ]
