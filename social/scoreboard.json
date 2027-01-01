@@ -1,36 +1,6 @@
 [
  {
   "date": "2026-12-06",
-  "run": "morning-0808",
-  "posted_ts": 1796526908,
-  "format": "carousel",
-  "story": "Barrick suspends all operations at Reko Diq after the camp attack; says four employees and four contractors were killed, no restart date (Barrick statement of 5 Dec). Government toll: 1 Australian, 2 South Africans, 5 Pakistanis, 1 soldier, 7 attackers; 1,000+ evacuated; BLF claim. Sources: Reuters via Arab News, AP via Korea Times, Mugglehead (Barrick release), Pakistan Times, BBC Urdu, Al Jazeera (background)",
-  "topic": "security-balochistan",
-  "hook": "Barrick has suspended all operations at Reko Diq.",
-  "seconds": 0,
-  "source_account": "BBCUrdu",
-  "source_heat": 89,
-  "buffer_ig": "6b14d3e48f3fff7d72b46737",
-  "buffer_x": "6b14d3ef1c202fc1dc4bba11",
-  "x_url": "https://x.com/ThePakDaily/status/2129415061567398205",
-  "x": {
-   "views": 247,
-   "likes": 10,
-   "reposts": 1,
-   "replies": 0,
-   "quotes": 0,
-   "score": 12
-  },
-  "x_checked_h": 95.8,
-  "ig": {
-   "views": 402,
-   "likes": 3,
-   "comments": 0,
-   "score": 3
-  }
- },
- {
-  "date": "2026-12-06",
   "run": "clip-1247",
   "posted_ts": 1796543613,
   "format": "clip",
@@ -5142,6 +5112,22 @@
   "buffer_ig": "6b37b9bc85d68a419c3d510d",
   "buffer_ig_story": "6b37b9cfbb0f54f22d77d162",
   "buffer_x": "6b37b9d85871fb99d573e8a2",
+  "x_url": null
+ },
+ {
+  "date": "2027-01-01",
+  "run": "21:13 carousel",
+  "posted_ts": 1798820297,
+  "format": "carousel",
+  "story": "Sindh High Court bars NCCIA from harassing/detaining Triple Trouble hosts Ali Gul Pir, Akbar Chaudhry, Ammar Zaidi until next hearing; exempted from appearing; summons only once inquiry officer sets legal basis; notices issued, adjourned two weeks (Samaa + 24 News). Background: NCCIA inquiry over viral clips of episode with Shehzad Ghias, alleged derogatory remarks about women incl. deceased women (Geo + Tribune); 137 complaints, 69 Karachi (Tribune + TechJuice + Samaa); Ghias summoned 31 Dec (Geo + Dawn); defended as comedy (Dawn + Daily Pakistan). Left out: Ghias appearance before NCCIA (Samaa only), apology (Dawn vs Daily Pakistan conflict), heart attack report (Daily Pakistan only), whose podcast it was (sources differ), counsel name (24 News only). 4 slides. POSTED 21:18 PKT.",
+  "topic": "courts/showbiz controversy",
+  "hook": "The Sindh High Court has barred the cybercrime agency from harassing or detaining the hosts of the comedy podcast Triple Trouble",
+  "seconds": 0,
+  "source_account": "Samaa TV, 24 News",
+  "source_heat": null,
+  "buffer_ig": "6b37d19e5491fab3503a0a9b",
+  "buffer_ig_story": "6b37d1b15871fb99d57f32c2",
+  "buffer_x": "6b37d1bc4ded4d9c91075222",
   "x_url": null
  }
 ]
