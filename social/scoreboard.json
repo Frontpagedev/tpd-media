@@ -1,37 +1,6 @@
 [
  {
   "date": "2026-12-05",
-  "run": "editor-request-2000",
-  "posted_ts": 1796482515,
-  "format": "video",
-  "story": "Second cut of the Naqvi-Bugti Quetta presser on the Reko Diq attack, ordered by the editor: Naqvi says the hostages' safety and ending the operation well is the only priority, about 950 rescued, four militants killed, constant contact with the hostages' countries, full briefing soon; Bugti: attackers 'only terrorists'; about two dozen still held (Bugti via Dunya; AA). Sources: APP videos (both), HUM English, Dunya, 24NewsHD, AA",
-  "topic": "security-balochistan",
-  "hook": "Mohsin Naqvi: the hostages' safety is the only priority now.",
-  "seconds": 61.8,
-  "source_account": "appcsocialmedia",
-  "source_heat": null,
-  "buffer_ig": "6b1425d3ad82c0e4502715d1",
-  "buffer_ig_story": "6b1425e62a341611cd684c41",
-  "buffer_x": "6b1425f0d6128a66acb3af3c",
-  "x_url": "https://twitter.com/ThePakDaily/status/2129228253147636065",
-  "x": {
-   "views": 169,
-   "likes": 8,
-   "reposts": 0,
-   "replies": 0,
-   "quotes": 0,
-   "score": 8
-  },
-  "x_checked_h": 95.5,
-  "ig": {
-   "views": 1184,
-   "likes": 26,
-   "comments": 3,
-   "score": 32
-  }
- },
- {
-  "date": "2026-12-05",
   "run": "editor-request-2150",
   "posted_ts": 1796489686,
   "format": "video",
@@ -5172,6 +5141,22 @@
    "6b378b26392b2fb2d3a602b0"
   ],
   "buffer_x": "6b378b31392b2fb2d3a607d6",
+  "x_url": null
+ },
+ {
+  "date": "2027-01-01",
+  "run": "17:47 clip",
+  "posted_ts": 1798808053,
+  "format": "clip",
+  "story": "Saim Ayub 264* off 141 balls (20 sixes, 18 fours) for Kingsmen Academy, 537-4 v Ghani Glass, President's Cup, 1 Jan: highest List A score by a Pakistani, first 500+ List A total in Pakistan (ARY + Dunya + PCB)",
+  "topic": "sport",
+  "hook": "Saim Ayub hit 264 not out off 141 balls, the highest List A score ever by a Pakistani batter.",
+  "seconds": 92.6,
+  "source_account": "TheRealPCB (video: PCB via @m_jawad_pk21)",
+  "source_heat": 475.3,
+  "buffer_ig": "6b37a1c97dc5efb2733787a0",
+  "buffer_ig_story": "6b37a1db5871fb99d5687b9f",
+  "buffer_x": "6b37a1e4bb0f54f22d6c5c66",
   "x_url": null
  }
 ]
