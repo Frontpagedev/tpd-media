@@ -1,36 +1,6 @@
 [
  {
   "date": "2026-12-05",
-  "run": "evening-1923",
-  "posted_ts": 1796481857,
-  "format": "video",
-  "story": "Balochistan CM Sarfraz Bugti, at a joint press conference in Quetta with Interior Minister Mohsin Naqvi (Sat 5 Dec), says the Reko Diq attackers have nothing to do with the Baloch and are 'only terrorists', blames an India-funded group, says over 90% of workers in Balochistan's mines are local and that Afghan soil is being used against Pakistan despite the Doha agreement; Naqvi: four militants killed so far, 950 brought to safety, some foreign nationals among the hostages, their safety first, operation continues; 5 dead and 14 injured per the Balochistan government (Express Urdu, WE News, 24NewsHD, BBC Urdu, Dawn; Bugti's own words on APP's video, transcribed). Footage: the clean inset of APP's social video, APP graphics cropped off. Left out, one source only: Naqvi 'no excuse will work' and dismissal of officers refusing Balochistan postings (Express), 'response bigger than the attack' (WE News)",
-  "topic": "security-balochistan",
-  "hook": "Balochistan Chief Minister Sarfraz Bugti says the Reko Diq attackers have nothing to do with the Baloch and are \"only terrorists\".",
-  "seconds": 68.1,
-  "source_account": "appcsocialmedia",
-  "source_heat": 225,
-  "buffer_ig": "6b142311d6128a66acb24108",
-  "buffer_x": "6b14231c2a341611cd670187",
-  "x_url": "https://x.com/ThePakDaily/status/2129225216807108777",
-  "x": {
-   "views": 320,
-   "likes": 10,
-   "reposts": 0,
-   "replies": 0,
-   "quotes": 0,
-   "score": 10
-  },
-  "x_checked_h": 95.7,
-  "ig": {
-   "views": 650,
-   "likes": 16,
-   "comments": 0,
-   "score": 16
-  }
- },
- {
-  "date": "2026-12-05",
   "run": "editor-request-2000",
   "posted_ts": 1796482515,
   "format": "video",
@@ -5184,6 +5154,24 @@
   "buffer_ig": "6b3760e7392b2fb2d3956b92",
   "buffer_ig_story": "6b3760fc5871fb99d54e1ce6",
   "buffer_x": "6b3761077dc5efb2731cd50a",
+  "x_url": null
+ },
+ {
+  "date": "2027-01-01",
+  "run": "16:13 single",
+  "posted_ts": 1798802241,
+  "format": "clip",
+  "story": "Lahore Mustafa Town scooty assault, New Year's Eve: FIR says suspect Kashif Sadiq abused a woman riding her scooter near Canal View, pulled her off by the hair, punched and slapped her and threatened her; arrested after Rescue 15 call; case registered 11:59 pm 31 Dec, station's last FIR of 2026 (ARY News + Express). Victim not named by us. CCTV 45 s cut from ARY's video. POSTED 16:17 PKT as IG Reel + video Story + X video.",
+  "topic": "crime",
+  "hook": "A man grabbed a woman by the hair, pulled her off her scooter and beat her on a Lahore street on New Year's Eve, police say.",
+  "seconds": 45.6,
+  "source_account": "ARY News",
+  "source_heat": null,
+  "buffer_ig": [
+   "6b378b115871fb99d55e6f29",
+   "6b378b26392b2fb2d3a602b0"
+  ],
+  "buffer_x": "6b378b31392b2fb2d3a607d6",
   "x_url": null
  }
 ]
