@@ -1,39 +1,6 @@
 [
  {
   "date": "2026-12-05",
-  "run": "clip-1747",
-  "posted_ts": 1796475298,
-  "format": "clip",
-  "story": "Minister of State for Religious Affairs Kheal Das Kohistani, asked by journalist Gohar Sial what flour costs now: 'I have not eaten roti for three years. I don't eat roti' (Sial's own video, posted 4 Dec 13:48 PKT, transcribed; UrduPoint and Daily Qudrat, 4 Dec). 24 s: cold open on the answer, then the question and answer; pre-cropped to remove the reporter's name tag. Instagram caption error: says 'filmed in Islamabad on Thursday', which no source supports (Sial posted it on Friday 4 Dec; Islamabad is only the reports' dateline); Buffer refused the edit, to be corrected in the Instagram app",
-  "topic": "inflation / minister gaffe",
-  "hook": "\"I have not eaten roti for three years.\"",
-  "seconds": 24,
-  "source_account": "GoharSialPk",
-  "source_heat": 6.0,
-  "source_views": 158820,
-  "buffer_ig": "6b1409861761efaf00317afc",
-  "buffer_ig_story": "6b14099df3705dcc30e0516a",
-  "buffer_x": "6b1409911761efaf00317d7b",
-  "x_url": "https://x.com/ThePakDaily/status/2129197781650669603",
-  "ig_url": "https://www.instagram.com/reel/DgkU5PzOdAj/",
-  "x": {
-   "views": 195,
-   "likes": 8,
-   "reposts": 0,
-   "replies": 1,
-   "quotes": 0,
-   "score": 10
-  },
-  "x_checked_h": 95.9,
-  "ig": {
-   "views": 3386,
-   "likes": 17,
-   "comments": 2,
-   "score": 21
-  }
- },
- {
-  "date": "2026-12-05",
   "run": "evening-1923",
   "posted_ts": 1796481857,
   "format": "video",
@@ -5201,6 +5168,22 @@
   "buffer_ig": "6b3740cb85d68a419c0aa17e",
   "buffer_ig_story": "6b3740e05871fb99d541420c",
   "buffer_x": "6b3740f45871fb99d54168ac",
+  "x_url": null
+ },
+ {
+  "date": "2027-01-01",
+  "run": "13:13 carousel",
+  "posted_ts": 1798791443,
+  "format": "carousel",
+  "story": "Aadi Khan and Maneha Khan walima, night of 30 Dec: guests Aina Asif, Haroon and Shahvir Kadwani, Emaan Khan (Express News + Reviewit.pk); nikah announced on Instagram 24 Dec (ARY, Dunya, Daily Times)",
+  "topic": "showbiz/celebrity wedding",
+  "hook": "Actor Aadi Khan and his wife Maneha Khan celebrated their walima at a star-studded reception on the night of 30 December, and the pictures are all over social media.",
+  "seconds": 0,
+  "source_account": "Express News / Reviewit.pk (photos); Dunya News (nikah photos from Aadi Khan's Instagram)",
+  "source_heat": null,
+  "buffer_ig": "6b3760e7392b2fb2d3956b92",
+  "buffer_ig_story": "6b3760fc5871fb99d54e1ce6",
+  "buffer_x": "6b3761077dc5efb2731cd50a",
   "x_url": null
  }
 ]
