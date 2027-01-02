@@ -1,37 +1,6 @@
 [
  {
   "date": "2026-12-07",
-  "run": "carousel-1313",
-  "posted_ts": 1796631851,
-  "format": "carousel",
-  "story": "Explainer before the 8 Dec 2pm joint sitting on a two-month extension of governor's rule in KP (imposed 11 Oct under Arts 232/234, approved 15 Oct, first period ends 11 Dec, six-month cap, emergency open-ended; Governor Kundi + 11-member council; PTI challenge in PHC). Sources: Dawn, Geo, Pakistan Times, Arab News, Express Tribune, ARY",
-  "topic": "KP governor's rule / parliament",
-  "hook": "Parliament meets at 2pm on Tuesday to decide whether Khyber Pakhtunkhwa stays under governor's rule for two more months.",
-  "seconds": 0,
-  "source_account": "",
-  "source_heat": null,
-  "buffer_ig": "6b166d0701dcd974a74d850d",
-  "buffer_ig_story": "6b166d19a9d84919cb383035",
-  "buffer_x": "6b166d2067d1011b3b3a76fa",
-  "x_url": "https://x.com/ThePakDaily/status/2129854427783639094",
-  "ig": {
-   "views": 155,
-   "likes": 2,
-   "comments": 0,
-   "score": 2
-  },
-  "x": {
-   "views": 217,
-   "likes": 10,
-   "reposts": 0,
-   "replies": 0,
-   "quotes": 0,
-   "score": 10
-  },
-  "x_checked_h": 93.4
- },
- {
-  "date": "2026-12-07",
   "run": "clip-1447",
   "posted_ts": 1796637288,
   "posted_hour_pkt": 14,
@@ -5132,6 +5101,22 @@
   "buffer_ig": "6b38b2707dc5efb273b09aaf",
   "buffer_story": "6b38b27b5871fb99d5e02662",
   "buffer_x": "6b38b284392b2fb2d32930c0",
+  "x_url": null
+ },
+ {
+  "date": "2027-01-02",
+  "run": "14:47 clip",
+  "posted_ts": 1767347796,
+  "format": "clip",
+  "story": "Dar-e-Nijaat finale (ARY Digital, aired 1 Jan): Zaryab slaps Zamil twice (ARY News + Filmibeat); Nameer Khan on X '2 bhi kum hain' (his post + ARY); some fans angry at Zamil's redemption ending (Filmibeat + Indiatimes/Dailyhunt; Dawn Images: fans disappointed). Photo-motion clip on ARY screengrab, 13 s. Left out: film sold-out shows (ARY only), YouTube view count. IG Reel + video Story + X video, POSTED 14:56 PKT.",
+  "topic": "entertainment",
+  "hook": "Zaryab finally slapped Zamil, twice, in the last episode of Dar-e-Nijaat.",
+  "seconds": 13.1,
+  "source_account": "ARY Digital (YouTube finale ~8M views in a day); X fan post @ashipcurser 22.6k views",
+  "source_heat": 37.7,
+  "buffer_ig": "6b38c9b65871fb99d5ea1ebd",
+  "buffer_ig_story": "6b38c9c885d68a419cb49660",
+  "buffer_x": "6b38c9d27dc5efb273ba5e38",
   "x_url": null
  }
 ]
