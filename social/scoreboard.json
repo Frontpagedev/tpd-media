@@ -1,35 +1,5 @@
 [
  {
-  "date": "2026-12-06",
-  "run": "clip-1747",
-  "posted_ts": 1796561872,
-  "format": "clip",
-  "story": "England U19 players try kulfi with Pakistan U19 players at a kulfi cart on the outfield, PCB's own video (TheRealPCB on X, 6 Dec 12:55 PKT, 217 s); first one-day at Rawalpindi Cricket Stadium abandoned in rain on Sat 5 Dec, second on Mon 7 Dec (Dawn, Arab News). 53 s: cold open on an England player's verdict, then the Pakistan player's explanation and the tasting; pre-cropped to remove the PCB star. Where and when the video was filmed is not stated and is not claimed; no player is named",
-  "topic": "cricket",
-  "hook": "\"I was actually quite pleasantly surprised.\"",
-  "seconds": 53,
-  "source_account": "TheRealPCB",
-  "source_heat": 143.9,
-  "buffer_ig": "6b155c15b4760ec00e7de20b",
-  "buffer_x": "6b155c25917a597febc1f70d",
-  "x_url": "https://x.com/ThePakDaily/status/2129561337877463312",
-  "x": {
-   "views": 189,
-   "likes": 10,
-   "reposts": 0,
-   "replies": 0,
-   "quotes": 0,
-   "score": 10
-  },
-  "x_checked_h": 95.9,
-  "ig": {
-   "views": 476,
-   "likes": 12,
-   "comments": 0,
-   "score": 12
-  }
- },
- {
   "date": "2026-12-07",
   "run": "clip-1247",
   "posted_ts": 1796630638,
@@ -5161,6 +5131,22 @@
   "source_heat": null,
   "buffer_ig": "6b386b2257624d7ef719dd58",
   "buffer_x": "6b386b4257624d7ef719e6bc",
+  "x_url": null
+ },
+ {
+  "date": "2027-01-02",
+  "run": "10:47 clip",
+  "posted_ts": 1767333590,
+  "format": "clip",
+  "story": "Salman Khan's first Instagram post of 2027 (1 Jan, no caption): photo of Iulia Vantur hugging him; long-rumoured couple, never confirmed (ARY News + Samaa)",
+  "topic": "celebrity",
+  "hook": "Salman Khan's first Instagram post of 2027: Iulia Vantur wrapping him in a hug.",
+  "seconds": 11.1,
+  "source_account": "ARY News / Samaa (Salman Khan Instagram)",
+  "source_heat": "outlet pickup: ARY 10:36, Samaa (X heat unmeasurable)",
+  "buffer_ig": "6b3892557dc5efb273a36c92",
+  "buffer_ig_story": "6b38926b6f411e80c7e1e5dd",
+  "buffer_x": "6b3892774ded4d9c915a24f5",
   "x_url": null
  }
 ]
