@@ -1,37 +1,6 @@
 [
  {
   "date": "2026-12-07",
-  "run": "clip-1247",
-  "posted_ts": 1796630638,
-  "format": "clip",
-  "story": "Shoaib Akhtar, guest of honour at the Imran Khan Cancer Appeal fundraising dinner in Croydon, London (Sun 6 Dec), appealing for Shaukat Khanum hospital while Imran Khan is in jail",
-  "topic": "Imran Khan / cricket / charity",
-  "hook": "Shoaib Akhtar takes the stage for Imran Khan's cancer hospital.",
-  "seconds": 60.6,
-  "source_account": "MurtazaViews",
-  "source_heat": 235,
-  "buffer_ig": "6b16686e66486dea50b4b5da",
-  "buffer_ig_story": "6b16687d171fd13e2f7bd5e6",
-  "buffer_x": "6b166888a5bed0ae3e4f8a31",
-  "x_url": "https://twitter.com/ThePakDaily/status/2129849514991255644",
-  "x": {
-   "views": 443,
-   "likes": 13,
-   "reposts": 0,
-   "replies": 1,
-   "quotes": 0,
-   "score": 15
-  },
-  "x_checked_h": 93.8,
-  "ig": {
-   "views": 245,
-   "likes": 6,
-   "comments": 0,
-   "score": 6
-  }
- },
- {
-  "date": "2026-12-07",
   "run": "carousel-1313",
   "posted_ts": 1796631851,
   "format": "carousel",
@@ -5147,6 +5116,22 @@
   "buffer_ig": "6b3892557dc5efb273a36c92",
   "buffer_ig_story": "6b38926b6f411e80c7e1e5dd",
   "buffer_x": "6b3892774ded4d9c915a24f5",
+  "x_url": null
+ },
+ {
+  "date": "2027-01-02",
+  "run": "13:13 carousel",
+  "posted_ts": 1798877840,
+  "format": "carousel",
+  "story": "Mahira Khan says she has turned down Bollywood and Indian OTT offers since Raees (2017), whose India promotion ban after the 2016 Uri attack left her 'burnt'; has not ruled out a return if relations change and the script is exceptional; focused on Pakistan (ARY News + Outlook India, Zeteo interview). Context: India told Netflix not to stream Jo Bachay Hain Sang Samait Lo (ARY + Khaleej Times + Business Today). Left out: 'said no to everything' quote and 'audiences crossing borders' quote (Outlook only), 'first Pakistani original' (Khaleej only). Photos via ARY, Business Today; file photo Geo. 4 slides. POSTED 13:17 PKT.",
+  "topic": "showbiz",
+  "hook": "Mahira Khan says she has turned down offers from Bollywood and Indian streaming platforms ever since Raees",
+  "seconds": 0,
+  "source_account": "ARY News",
+  "source_heat": null,
+  "buffer_ig": "6b38b2707dc5efb273b09aaf",
+  "buffer_story": "6b38b27b5871fb99d5e02662",
+  "buffer_x": "6b38b284392b2fb2d32930c0",
   "x_url": null
  }
 ]
